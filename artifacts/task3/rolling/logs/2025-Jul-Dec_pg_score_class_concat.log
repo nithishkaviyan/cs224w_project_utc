@@ -1,0 +1,40 @@
+{
+  "output": "artifacts/task3/rolling/2025-Jul-Dec/main_concat_score_class",
+  "selected_epochs": {
+    "rgcn": {
+      "42": 41,
+      "43": 44,
+      "44": 43,
+      "45": 57,
+      "46": 47
+    },
+    "sage": {
+      "42": 60,
+      "43": 40,
+      "44": 50,
+      "45": 47,
+      "46": 58
+    }
+  },
+  "rgcn": {
+    "validation": {
+      "class_log_loss": 2.3223028934777252,
+      "mae_team_a_games": 1.3127548854692375
+    },
+    "test": {
+      "class_log_loss": 2.3352881035646416,
+      "mae_team_a_games": 1.2218759998598059
+    }
+  },
+  "sage": {
+    "validation": {
+      "class_log_loss": 2.3426344274970488,
+      "mae_team_a_games": 1.330217398651325
+    },
+    "test": {
+      "class_log_loss": 2.323675272997016,
+      "mae_team_a_games": 1.230394702372964
+    }
+  }
+}
+exit=0 secs=20

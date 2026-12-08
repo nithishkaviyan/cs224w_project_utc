@@ -1,0 +1,29 @@
+{
+  "model": "hetero_gat_score",
+  "device": "cpu",
+  "runtime_seconds": 3418.0,
+  "selected_epochs": {
+    "42": 116,
+    "43": 89,
+    "44": 182,
+    "45": 82,
+    "46": 118
+  },
+  "validation": {
+    "mae_games": 1.2555969948617238,
+    "mae_share": 0.15514661283728076,
+    "rmse_games": 1.520433010898326,
+    "cold_mae_games": 1.863392104042901,
+    "total_spearman": 0.9818221131371256,
+    "per_set_spearman": 0.8811539938556067
+  },
+  "test": {
+    "mae_games": 1.30297694571304,
+    "mae_share": 0.15625982941571157,
+    "rmse_games": 1.5686763215289479,
+    "cold_mae_games": 2.2931716044743853,
+    "total_spearman": 0.9700520172147818,
+    "per_set_spearman": 0.8645010198685503
+  }
+}
+exit=0 secs=3427

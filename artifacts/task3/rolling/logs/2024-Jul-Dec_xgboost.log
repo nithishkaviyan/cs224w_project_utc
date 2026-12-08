@@ -1,0 +1,25 @@
+{
+  "output": "artifacts/task3/rolling/2024-Jul-Dec/xgboost",
+  "best_params": {
+    "colsample_bytree": 0.7879622876290423,
+    "gamma": 1.4632955105992804,
+    "learning_rate": 0.015438788343739431,
+    "max_depth": 2,
+    "min_child_weight": 20.849821022084296,
+    "n_estimators": 239,
+    "reg_lambda": 1.9627822062045872,
+    "subsample": 0.695438743916136
+  },
+  "cv_log_loss": 0.601247367312088,
+  "validation": {
+    "accuracy": 0.7596371882086168,
+    "roc_auc": 0.7896073330855938,
+    "log_loss": 0.5563424036214348
+  },
+  "test": {
+    "accuracy": 0.7272727272727273,
+    "roc_auc": 0.7455316373124592,
+    "log_loss": 0.597531909511924
+  }
+}
+exit=0 secs=9

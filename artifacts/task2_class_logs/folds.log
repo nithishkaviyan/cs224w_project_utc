@@ -1,0 +1,161 @@
+skip 2026-Jan-Jun h_gat
+skip 2026-Jan-Jun h_gat_score
+skip 2026-Jan-Jun h_gat_ntrp_weather_score_class
+skip 2026-Jan-Jun h_gat_ntrp_weather
+skip 2025-Jul-Dec h_gat
+skip 2025-Jul-Dec h_gat_ntrp_weather
+skip 2025-Jul-Dec h_gat_score
+skip 2025-Jul-Dec h_gat_ntrp_weather_score_class
+skip 2025-Jan-Jun h_gat
+skip 2025-Jan-Jun h_gat_ntrp_weather
+skip 2025-Jan-Jun h_gat_score
+skip 2025-Jan-Jun h_gat_ntrp_weather_score_class
+skip 2024-Jul-Dec h_gat
+skip 2024-Jul-Dec h_gat_ntrp_weather
+skip 2024-Jul-Dec h_gat_score
+skip 2024-Jul-Dec h_gat_ntrp_weather_score_class
+skip 2026-Jan-Jun h_rgcn
+skip 2026-Jan-Jun h_rgcn_ntrp_weather
+skip 2026-Jan-Jun h_rgcn_score
+skip 2026-Jan-Jun h_rgcn_ntrp_weather_score_class
+done 2024-Jul-Dec h_gat_score_class exit=0
+skip 2025-Jul-Dec h_rgcn
+skip 2025-Jul-Dec h_rgcn_ntrp_weather
+skip 2025-Jul-Dec h_rgcn_score
+skip 2025-Jul-Dec h_rgcn_ntrp_weather_score_class
+done 2025-Jul-Dec h_rgcn_score_class exit=0
+skip 2025-Jan-Jun h_rgcn
+skip 2025-Jan-Jun h_rgcn_ntrp_weather
+skip 2025-Jan-Jun h_rgcn_score
+skip 2025-Jan-Jun h_rgcn_ntrp_weather_score_class
+done 2026-Jan-Jun h_rgcn_score_class exit=0
+skip 2024-Jul-Dec h_rgcn
+skip 2024-Jul-Dec h_rgcn_ntrp_weather
+skip 2024-Jul-Dec h_rgcn_score
+skip 2024-Jul-Dec h_rgcn_ntrp_weather_score_class
+done 2024-Jul-Dec h_rgcn_score_class exit=0
+skip 2026-Jan-Jun h_sage
+skip 2026-Jan-Jun h_sage_ntrp_weather
+skip 2026-Jan-Jun h_sage_score
+skip 2026-Jan-Jun h_sage_ntrp_weather_score_class
+done 2025-Jan-Jun h_gat_score_class exit=0
+skip 2025-Jul-Dec h_sage
+skip 2025-Jul-Dec h_sage_ntrp_weather
+skip 2025-Jul-Dec h_sage_score
+skip 2025-Jul-Dec h_sage_ntrp_weather_score_class
+done 2025-Jan-Jun h_rgcn_score_class exit=0
+skip 2025-Jan-Jun h_sage
+skip 2025-Jan-Jun h_sage_ntrp_weather
+skip 2025-Jan-Jun h_sage_score
+skip 2025-Jan-Jun h_sage_ntrp_weather_score_class
+done 2025-Jan-Jun h_sage_score_class exit=0
+skip 2024-Jul-Dec h_sage
+skip 2024-Jul-Dec h_sage_ntrp_weather
+skip 2024-Jul-Dec h_sage_score
+skip 2024-Jul-Dec h_sage_ntrp_weather_score_class
+done 2025-Jul-Dec h_sage_score_class exit=0
+skip 2026-Jan-Jun xgboost
+skip 2026-Jan-Jun xgboost_score
+skip 2026-Jan-Jun score_baselines
+skip 2026-Jan-Jun score_class_baselines
+skip 2026-Jan-Jun pg_score_sum
+done 2024-Jul-Dec h_sage_score_class exit=0
+skip 2026-Jan-Jun train_sum_seed42
+skip 2026-Jan-Jun train_sum_seed43
+skip 2026-Jan-Jun train_sum_seed44
+skip 2026-Jan-Jun train_sum_seed45
+skip 2026-Jan-Jun train_sum_seed46
+skip 2026-Jan-Jun pg_score_concat
+done 2026-Jan-Jun pg_score_class_sum exit=0
+skip 2026-Jan-Jun train_concat_seed42
+skip 2026-Jan-Jun train_concat_seed43
+skip 2026-Jan-Jun train_concat_seed44
+skip 2026-Jan-Jun train_concat_seed45
+skip 2026-Jan-Jun train_concat_seed46
+skip 2026-Jan-Jun pg_score_mean
+done 2026-Jan-Jun pg_score_class_concat exit=0
+skip 2026-Jan-Jun train_mean_seed42
+skip 2026-Jan-Jun train_mean_seed43
+skip 2026-Jan-Jun train_mean_seed44
+skip 2026-Jan-Jun train_mean_seed45
+skip 2026-Jan-Jun train_mean_seed46
+skip 2025-Jul-Dec xgboost
+skip 2025-Jul-Dec xgboost_score
+skip 2025-Jul-Dec score_baselines
+skip 2025-Jul-Dec score_class_baselines
+skip 2025-Jul-Dec pg_score_sum
+done 2026-Jan-Jun pg_score_class_mean exit=0
+skip 2025-Jul-Dec train_sum_seed42
+skip 2025-Jul-Dec train_sum_seed43
+skip 2025-Jul-Dec train_sum_seed44
+skip 2025-Jul-Dec train_sum_seed45
+skip 2025-Jul-Dec train_sum_seed46
+skip 2025-Jul-Dec pg_score_concat
+done 2025-Jul-Dec pg_score_class_sum exit=0
+skip 2025-Jul-Dec train_concat_seed42
+skip 2025-Jul-Dec train_concat_seed43
+skip 2025-Jul-Dec train_concat_seed44
+skip 2025-Jul-Dec train_concat_seed45
+skip 2025-Jul-Dec train_concat_seed46
+skip 2025-Jul-Dec pg_score_mean
+done 2025-Jul-Dec pg_score_class_concat exit=0
+skip 2025-Jul-Dec train_mean_seed42
+skip 2025-Jul-Dec train_mean_seed43
+skip 2025-Jul-Dec train_mean_seed44
+skip 2025-Jul-Dec train_mean_seed45
+skip 2025-Jul-Dec train_mean_seed46
+skip 2025-Jan-Jun xgboost
+skip 2025-Jan-Jun xgboost_score
+skip 2025-Jan-Jun score_baselines
+skip 2025-Jan-Jun score_class_baselines
+skip 2025-Jan-Jun pg_score_sum
+done 2025-Jul-Dec pg_score_class_mean exit=0
+skip 2025-Jan-Jun train_sum_seed42
+skip 2025-Jan-Jun train_sum_seed43
+skip 2025-Jan-Jun train_sum_seed44
+skip 2025-Jan-Jun train_sum_seed45
+skip 2025-Jan-Jun train_sum_seed46
+skip 2025-Jan-Jun pg_score_concat
+done 2025-Jan-Jun pg_score_class_sum exit=0
+skip 2025-Jan-Jun train_concat_seed42
+skip 2025-Jan-Jun train_concat_seed43
+skip 2025-Jan-Jun train_concat_seed44
+skip 2025-Jan-Jun train_concat_seed45
+skip 2025-Jan-Jun train_concat_seed46
+skip 2025-Jan-Jun pg_score_mean
+done 2026-Jan-Jun h_sage_score_class exit=0
+skip 2025-Jan-Jun train_mean_seed42
+skip 2025-Jan-Jun train_mean_seed43
+skip 2025-Jan-Jun train_mean_seed44
+skip 2025-Jan-Jun train_mean_seed45
+skip 2025-Jan-Jun train_mean_seed46
+skip 2024-Jul-Dec xgboost
+skip 2024-Jul-Dec xgboost_score
+skip 2024-Jul-Dec score_baselines
+skip 2024-Jul-Dec score_class_baselines
+skip 2024-Jul-Dec pg_score_sum
+done 2025-Jan-Jun pg_score_class_concat exit=0
+skip 2024-Jul-Dec train_sum_seed42
+skip 2024-Jul-Dec train_sum_seed43
+skip 2024-Jul-Dec train_sum_seed44
+skip 2024-Jul-Dec train_sum_seed45
+skip 2024-Jul-Dec train_sum_seed46
+skip 2024-Jul-Dec pg_score_concat
+done 2024-Jul-Dec pg_score_class_sum exit=0
+skip 2024-Jul-Dec train_concat_seed42
+skip 2024-Jul-Dec train_concat_seed43
+skip 2024-Jul-Dec train_concat_seed44
+skip 2024-Jul-Dec train_concat_seed45
+skip 2024-Jul-Dec train_concat_seed46
+skip 2024-Jul-Dec pg_score_mean
+done 2025-Jan-Jun pg_score_class_mean exit=0
+skip 2024-Jul-Dec train_mean_seed42
+skip 2024-Jul-Dec train_mean_seed43
+skip 2024-Jul-Dec train_mean_seed44
+skip 2024-Jul-Dec train_mean_seed45
+skip 2024-Jul-Dec train_mean_seed46
+done 2024-Jul-Dec pg_score_class_concat exit=0
+done 2024-Jul-Dec pg_score_class_mean exit=0
+done 2025-Jul-Dec h_gat_score_class exit=0
+done 2026-Jan-Jun h_gat_score_class exit=0
+ALL_DONE

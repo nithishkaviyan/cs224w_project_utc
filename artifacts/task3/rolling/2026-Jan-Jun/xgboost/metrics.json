@@ -1,0 +1,154 @@
+{
+  "model": "xgboost",
+  "run_at": "2026-12-04 11:17",
+  "seed": 42,
+  "audit": {
+    "players": 113,
+    "raw_sets": 3563,
+    "flagged_sets": 41,
+    "flag_counts": {
+      "weekly_sets_won_mismatch": 30,
+      "incomplete_court_results": 5,
+      "weekly_games_mismatch": 3,
+      "attendance_award_with_scores": 3
+    },
+    "excluded_sets": 41,
+    "policy": "exclude_all_flagged",
+    "time_resolution": "session_date; all sets on a date predicted together",
+    "used_sets": 3117,
+    "seasons": {
+      "2023-Jul-Dec": 285,
+      "2024-Jan-Jun": 441,
+      "2024-Jul-Dec": 429,
+      "2025-Jan-Jun": 630,
+      "2025-Jul-Dec": 609,
+      "2026-Jan-Jun": 723
+    },
+    "through_season": "2026-Jan-Jun"
+  },
+  "splits": {
+    "train": [
+      "2023-Jul-Dec",
+      "2024-Jan-Jun",
+      "2024-Jul-Dec",
+      "2025-Jan-Jun"
+    ],
+    "validation": [
+      "2025-Jul-Dec"
+    ],
+    "test": [
+      "2026-Jan-Jun"
+    ]
+  },
+  "features": [
+    "team_a_sum_log_sets",
+    "team_a_sum_smoothed_win_rate",
+    "team_a_sum_game_share",
+    "team_a_sum_elo_scaled",
+    "team_a_sum_log_games_per_set",
+    "team_a_min_log_sets",
+    "team_a_min_smoothed_win_rate",
+    "team_a_min_game_share",
+    "team_a_min_elo_scaled",
+    "team_a_min_log_games_per_set",
+    "team_a_max_log_sets",
+    "team_a_max_smoothed_win_rate",
+    "team_a_max_game_share",
+    "team_a_max_elo_scaled",
+    "team_a_max_log_games_per_set",
+    "team_b_sum_log_sets",
+    "team_b_sum_smoothed_win_rate",
+    "team_b_sum_game_share",
+    "team_b_sum_elo_scaled",
+    "team_b_sum_log_games_per_set",
+    "team_b_min_log_sets",
+    "team_b_min_smoothed_win_rate",
+    "team_b_min_game_share",
+    "team_b_min_elo_scaled",
+    "team_b_min_log_games_per_set",
+    "team_b_max_log_sets",
+    "team_b_max_smoothed_win_rate",
+    "team_b_max_game_share",
+    "team_b_max_elo_scaled",
+    "team_b_max_log_games_per_set",
+    "diff_sum_log_sets",
+    "diff_sum_smoothed_win_rate",
+    "diff_sum_game_share",
+    "diff_sum_elo_scaled",
+    "diff_sum_log_games_per_set"
+  ],
+  "tuning": {
+    "method": "RandomizedSearchCV",
+    "n_iter": 60,
+    "cv": "GroupKFold(3) by session date",
+    "scoring": "log loss on swap-augmented training rows",
+    "best_cv_log_loss": 0.5303633247432519,
+    "cv_log_loss_std": 0.02478322203034181,
+    "best_params": {
+      "colsample_bytree": 0.8899377729288119,
+      "gamma": 1.2840632923085755,
+      "learning_rate": 0.013313275850595153,
+      "max_depth": 5,
+      "min_child_weight": 33.62146348225421,
+      "n_estimators": 303,
+      "reg_lambda": 0.10499356728091463,
+      "subsample": 0.6405886171464128
+    }
+  },
+  "metrics": {
+    "train": {
+      "n": 1785,
+      "accuracy": 0.7663865546218488,
+      "roc_auc": 0.8532480544820364,
+      "log_loss": 0.48213468603766707,
+      "cold_start": {
+        "n": 159,
+        "accuracy": 0.6855345911949685,
+        "roc_auc": 0.7510353615801211,
+        "log_loss": 0.5934520760324818
+      },
+      "established": {
+        "n": 1626,
+        "accuracy": 0.7742927429274292,
+        "roc_auc": 0.8619422413271174,
+        "log_loss": 0.4712494062042258
+      }
+    },
+    "validation": {
+      "n": 609,
+      "accuracy": 0.7307060755336617,
+      "roc_auc": 0.8140791886934944,
+      "log_loss": 0.527420155725509,
+      "cold_start": {
+        "n": 3,
+        "accuracy": 0.0,
+        "roc_auc": 0.0,
+        "log_loss": 1.6837523330151338
+      },
+      "established": {
+        "n": 606,
+        "accuracy": 0.7343234323432343,
+        "roc_auc": 0.8187266407331132,
+        "log_loss": 0.5216957390062535
+      }
+    },
+    "test": {
+      "n": 723,
+      "accuracy": 0.7302904564315352,
+      "roc_auc": 0.8123067740059382,
+      "log_loss": 0.5289638069969277,
+      "cold_start": {
+        "n": 24,
+        "accuracy": 0.6666666666666666,
+        "roc_auc": 0.5804195804195804,
+        "log_loss": 0.7860642490334696
+      },
+      "established": {
+        "n": 699,
+        "accuracy": 0.7324749642346209,
+        "roc_auc": 0.8192618185986343,
+        "log_loss": 0.5201363240085486
+      }
+    }
+  }
+}

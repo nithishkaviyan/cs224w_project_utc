@@ -1,0 +1,15 @@
+{
+  "selected_epochs": {
+    "42": 86,
+    "43": 36,
+    "44": 47,
+    "45": 61,
+    "46": 11
+  },
+  "masked_sets": {
+    "train": 1050,
+    "validation": 372
+  },
+  "train_sets": 2394,
+  "validation_sets": 723
+}

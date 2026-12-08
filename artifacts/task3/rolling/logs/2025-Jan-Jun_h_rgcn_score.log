@@ -1,0 +1,29 @@
+{
+  "model": "hetero_rgcn_score",
+  "device": "cpu",
+  "runtime_seconds": 162.1,
+  "selected_epochs": {
+    "42": 10,
+    "43": 31,
+    "44": 29,
+    "45": 31,
+    "46": 38
+  },
+  "validation": {
+    "mae_games": 1.2158821215857438,
+    "mae_share": 0.1468368875414546,
+    "rmse_games": 1.4971103766425267,
+    "cold_mae_games": 1.5607959340919149,
+    "total_spearman": 0.9787370977996017,
+    "per_set_spearman": 0.8546697837521918
+  },
+  "test": {
+    "mae_games": 1.2561481773522165,
+    "mae_share": 0.15551174135673626,
+    "rmse_games": 1.5056241757130706,
+    "cold_mae_games": 1.846416622731421,
+    "total_spearman": 0.9839248243458038,
+    "per_set_spearman": 0.8813844086021506
+  }
+}
+exit=0 secs=170

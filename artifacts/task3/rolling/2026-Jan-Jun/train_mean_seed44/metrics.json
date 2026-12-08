@@ -1,0 +1,339 @@
+{
+  "seed": 44,
+  "epochs_requested": 60,
+  "decoder": "mean",
+  "audit": {
+    "players": 113,
+    "raw_sets": 3563,
+    "flagged_sets": 41,
+    "flag_counts": {
+      "weekly_sets_won_mismatch": 30,
+      "incomplete_court_results": 5,
+      "weekly_games_mismatch": 3,
+      "attendance_award_with_scores": 3
+    },
+    "excluded_sets": 41,
+    "policy": "exclude_all_flagged",
+    "time_resolution": "session_date; all sets on a date predicted together",
+    "used_sets": 3117,
+    "seasons": {
+      "2023-Jul-Dec": 285,
+      "2024-Jan-Jun": 441,
+      "2024-Jul-Dec": 429,
+      "2025-Jan-Jun": 630,
+      "2025-Jul-Dec": 609,
+      "2026-Jan-Jun": 723
+    },
+    "through_season": "2026-Jan-Jun"
+  },
+  "splits": {
+    "train": [
+      "2023-Jul-Dec",
+      "2024-Jan-Jun",
+      "2024-Jul-Dec",
+      "2025-Jan-Jun"
+    ],
+    "validation": [
+      "2025-Jul-Dec"
+    ],
+    "test": [
+      "2026-Jan-Jun"
+    ]
+  },
+  "protocol": "Frozen model weights; session-batched online history updates after all predictions on a date. Earlier validation/test results may inform later sessions, never the same session.",
+  "features": [
+    "log_sets",
+    "smoothed_win_rate",
+    "game_share",
+    "elo_scaled",
+    "log_games_per_set"
+  ],
+  "models": {
+    "rgcn": {
+      "selected_epoch": 60,
+      "train": {
+        "n": 1785,
+        "accuracy": 0.769187675070028,
+        "roc_auc": 0.8453203355908624,
+        "log_loss": 0.48864029889842925,
+        "cold_start": {
+          "n": 159,
+          "accuracy": 0.6792452830188679,
+          "roc_auc": 0.7188595093978974,
+          "log_loss": 0.636642244851372
+        },
+        "established": {
+          "n": 1626,
+          "accuracy": 0.7779827798277983,
+          "roc_auc": 0.8562420536417026,
+          "log_loss": 0.47416778388827063
+        }
+      },
+      "validation": {
+        "n": 609,
+        "accuracy": 0.7651888341543513,
+        "roc_auc": 0.8365843133024059,
+        "log_loss": 0.5121724792891151,
+        "cold_start": {
+          "n": 3,
+          "accuracy": 0.0,
+          "roc_auc": 0.0,
+          "log_loss": 2.665910197525767
+        },
+        "established": {
+          "n": 606,
+          "accuracy": 0.768976897689769,
+          "roc_auc": 0.8423174572041885,
+          "log_loss": 0.5015104113770524
+        }
+      },
+      "test": {
+        "n": 723,
+        "accuracy": 0.7385892116182573,
+        "roc_auc": 0.8153830848816922,
+        "log_loss": 0.5358755334902182,
+        "cold_start": {
+          "n": 24,
+          "accuracy": 0.5833333333333334,
+          "roc_auc": 0.6153846153846153,
+          "log_loss": 0.9149787219843736
+        },
+        "established": {
+          "n": 699,
+          "accuracy": 0.7439198855507868,
+          "roc_auc": 0.8228151762760156,
+          "log_loss": 0.5228591150011486
+        }
+      }
+    },
+    "sage": {
+      "selected_epoch": 43,
+      "train": {
+        "n": 1785,
+        "accuracy": 0.7635854341736694,
+        "roc_auc": 0.8407600766404753,
+        "log_loss": 0.4943605429395152,
+        "cold_start": {
+          "n": 159,
+          "accuracy": 0.6855345911949685,
+          "roc_auc": 0.7214080917489646,
+          "log_loss": 0.6317864693041622
+        },
+        "established": {
+          "n": 1626,
+          "accuracy": 0.7712177121771218,
+          "roc_auc": 0.8514500211902887,
+          "log_loss": 0.48092221434666227
+        }
+      },
+      "validation": {
+        "n": 609,
+        "accuracy": 0.7487684729064039,
+        "roc_auc": 0.8303053188046176,
+        "log_loss": 0.5088327238928164,
+        "cold_start": {
+          "n": 3,
+          "accuracy": 0.0,
+          "roc_auc": 0.0,
+          "log_loss": 2.2166205011792
+        },
+        "established": {
+          "n": 606,
+          "accuracy": 0.7524752475247525,
+          "roc_auc": 0.835790483039674,
+          "log_loss": 0.5003783289557551
+        }
+      },
+      "test": {
+        "n": 723,
+        "accuracy": 0.73582295988935,
+        "roc_auc": 0.8136842266368728,
+        "log_loss": 0.5246112344200873,
+        "cold_start": {
+          "n": 24,
+          "accuracy": 0.5833333333333334,
+          "roc_auc": 0.5804195804195804,
+          "log_loss": 0.8717284302280522
+        },
+        "established": {
+          "n": 699,
+          "accuracy": 0.7410586552217453,
+          "roc_auc": 0.8218490559858521,
+          "log_loss": 0.5126930474395563
+        }
+      }
+    },
+    "elo": {
+      "train": {
+        "n": 1785,
+        "accuracy": 0.726610644257703,
+        "roc_auc": 0.7970050700235797,
+        "log_loss": 0.5722518081642238,
+        "cold_start": {
+          "n": 159,
+          "accuracy": 0.5974842767295597,
+          "roc_auc": 0.6439949028352979,
+          "log_loss": 0.6735570692356976
+        },
+        "established": {
+          "n": 1626,
+          "accuracy": 0.7392373923739237,
+          "roc_auc": 0.8089998183689532,
+          "log_loss": 0.5623455741480096
+        }
+      },
+      "validation": {
+        "n": 609,
+        "accuracy": 0.7241379310344828,
+        "roc_auc": 0.7995792426367461,
+        "log_loss": 0.5480878282316518,
+        "cold_start": {
+          "n": 3,
+          "accuracy": 0.3333333333333333,
+          "roc_auc": 0.0,
+          "log_loss": 0.9915491836938005
+        },
+        "established": {
+          "n": 606,
+          "accuracy": 0.7260726072607261,
+          "roc_auc": 0.8025127216065728,
+          "log_loss": 0.5458924749867898
+        }
+      },
+      "test": {
+        "n": 723,
+        "accuracy": 0.7233748271092669,
+        "roc_auc": 0.8033762894487129,
+        "log_loss": 0.5426814313043316,
+        "cold_start": {
+          "n": 24,
+          "accuracy": 0.5,
+          "roc_auc": 0.6083916083916084,
+          "log_loss": 0.7236751872339179
+        },
+        "established": {
+          "n": 699,
+          "accuracy": 0.7310443490701002,
+          "roc_auc": 0.8102556125038891,
+          "log_loss": 0.5364670534183372
+        }
+      }
+    },
+    "tabular": {
+      "train": {
+        "n": 1785,
+        "accuracy": 0.7327731092436974,
+        "roc_auc": 0.8173460598709767,
+        "log_loss": 0.5224678762810507,
+        "cold_start": {
+          "n": 159,
+          "accuracy": 0.6540880503144654,
+          "roc_auc": 0.6989487097801848,
+          "log_loss": 0.6381815391008465
+        },
+        "established": {
+          "n": 1626,
+          "accuracy": 0.7404674046740467,
+          "roc_auc": 0.8277713870557606,
+          "log_loss": 0.5111527026104803
+        }
+      },
+      "validation": {
+        "n": 609,
+        "accuracy": 0.7192118226600985,
+        "roc_auc": 0.8037005070665659,
+        "log_loss": 0.5465356979454161,
+        "cold_start": {
+          "n": 3,
+          "accuracy": 0.0,
+          "roc_auc": 0.0,
+          "log_loss": 1.8274608566890918
+        },
+        "established": {
+          "n": 606,
+          "accuracy": 0.7227722772277227,
+          "roc_auc": 0.8082333583951706,
+          "log_loss": 0.5401944842882692
+        }
+      },
+      "test": {
+        "n": 723,
+        "accuracy": 0.7302904564315352,
+        "roc_auc": 0.8106079157611192,
+        "log_loss": 0.529083975167584,
+        "cold_start": {
+          "n": 24,
+          "accuracy": 0.625,
+          "roc_auc": 0.6083916083916084,
+          "log_loss": 0.8107601560456715
+        },
+        "established": {
+          "n": 699,
+          "accuracy": 0.7339055793991416,
+          "roc_auc": 0.8176652638818386,
+          "log_loss": 0.5194126899872205
+        }
+      }
+    },
+    "historical_games": {
+      "train": {
+        "n": 1785,
+        "accuracy": 0.5478991596638656,
+        "roc_auc": 0.568486752397526,
+        "log_loss": 0.6855194975596391,
+        "cold_start": {
+          "n": 159,
+          "accuracy": 0.5471698113207547,
+          "roc_auc": 0.5619624084103216,
+          "log_loss": 0.6877310665744919
+        },
+        "established": {
+          "n": 1626,
+          "accuracy": 0.5479704797047971,
+          "roc_auc": 0.569123478839983,
+          "log_loss": 0.6853032371209172
+        }
+      },
+      "validation": {
+        "n": 609,
+        "accuracy": 0.5123152709359606,
+        "roc_auc": 0.496714855971518,
+        "log_loss": 0.7149396524445436,
+        "cold_start": {
+          "n": 3,
+          "accuracy": 0.3333333333333333,
+          "roc_auc": 0.0,
+          "log_loss": 0.8949310992472048
+        },
+        "established": {
+          "n": 606,
+          "accuracy": 0.5132013201320133,
+          "roc_auc": 0.49929173068331645,
+          "log_loss": 0.7140486056781938
+        }
+      },
+      "test": {
+        "n": 723,
+        "accuracy": 0.47717842323651455,
+        "roc_auc": 0.45638066668707333,
+        "log_loss": 0.7526968738841148,
+        "cold_start": {
+          "n": 24,
+          "accuracy": 0.4583333333333333,
+          "roc_auc": 0.4825174825174825,
+          "log_loss": 0.7646571096049368
+        },
+        "established": {
+          "n": 699,
+          "accuracy": 0.47782546494992845,
+          "roc_auc": 0.45642633742160504,
+          "log_loss": 0.7522862220138719
+        }
+      }
+    }
+  },
+  "ranking_evaluation": {
+    "status": "unavailable",
+    "reason": "Official standings and attendance awards were not supplied; no official Spearman/top-four claim."
+  }
+}

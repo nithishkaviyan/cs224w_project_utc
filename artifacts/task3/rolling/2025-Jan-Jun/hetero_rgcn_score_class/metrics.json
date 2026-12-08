@@ -1,0 +1,1557 @@
+{
+  "task": "score",
+  "splits": {
+    "train": [
+      "2023-Jul-Dec",
+      "2024-Jan-Jun"
+    ],
+    "validation": [
+      "2024-Jul-Dec"
+    ],
+    "test": [
+      "2025-Jan-Jun"
+    ]
+  },
+  "audit": {
+    "players": 113,
+    "raw_sets": 3563,
+    "flagged_sets": 41,
+    "flag_counts": {
+      "weekly_sets_won_mismatch": 30,
+      "incomplete_court_results": 5,
+      "weekly_games_mismatch": 3,
+      "attendance_award_with_scores": 3
+    },
+    "excluded_sets": 41,
+    "policy": "exclude_all_flagged",
+    "time_resolution": "session_date; all sets on a date predicted together",
+    "used_sets": 1785,
+    "seasons": {
+      "2023-Jul-Dec": 285,
+      "2024-Jan-Jun": 441,
+      "2024-Jul-Dec": 429,
+      "2025-Jan-Jun": 630
+    },
+    "through_season": "2025-Jan-Jun"
+  },
+  "metrics_n": {
+    "train": 726,
+    "validation": 429,
+    "test": 630
+  },
+  "players_ranked": {
+    "train": 65,
+    "validation": 59,
+    "test": 63
+  },
+  "formulation": "14-class",
+  "model": "hetero_rgcn_score_class",
+  "run_at": "2026-12-05 01:28",
+  "device": "cpu",
+  "classes": [
+    "A 6-0",
+    "A 6-1",
+    "A 6-2",
+    "A 6-3",
+    "A 6-4",
+    "A 7-5",
+    "A 7-6",
+    "B 6-0",
+    "B 6-1",
+    "B 6-2",
+    "B 6-3",
+    "B 6-4",
+    "B 7-5",
+    "B 7-6"
+  ],
+  "config": {
+    "kind": "rgcn",
+    "task": "score_class",
+    "hidden": 32,
+    "layers": 4,
+    "dropout": 0.1,
+    "heads": 4,
+    "lr": 0.005,
+    "weight_decay": 0.001,
+    "epochs": 200,
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ]
+  },
+  "node_features": {
+    "player": [
+      "log_sets",
+      "smoothed_win_rate",
+      "game_share",
+      "elo_scaled",
+      "log_games_per_set"
+    ],
+    "past_set": [
+      "winner_games",
+      "loser_games",
+      "weeks_before",
+      "week_of_season",
+      "court"
+    ],
+    "target": [
+      "week_of_season",
+      "court"
+    ]
+  },
+  "selected_epochs": {
+    "42": 14,
+    "43": 31,
+    "44": 21,
+    "45": 31,
+    "46": 22
+  },
+  "summary": {
+    "train": {
+      "mae_games": {
+        "mean": 1.3121066641220955,
+        "std": 0.01611845875880658
+      },
+      "mae_share": {
+        "mean": 0.16112194429810173,
+        "std": 0.0024498113420124844
+      },
+      "rmse_games": {
+        "mean": 1.5816277273696346,
+        "std": 0.02256305627031521
+      },
+      "cold_mae_games": {
+        "mean": 1.554569882571686,
+        "std": 0.014844227942155688
+      },
+      "total_spearman": {
+        "mean": 0.9937452214465651,
+        "std": 0.000656860106547001
+      },
+      "per_set_spearman": {
+        "mean": 0.8578146853146853,
+        "std": 0.017146317148160926
+      }
+    },
+    "validation": {
+      "mae_games": {
+        "mean": 1.2513235093374373,
+        "std": 0.01158507977018319
+      },
+      "mae_share": {
+        "mean": 0.1476603358376943,
+        "std": 0.0009744449052297109
+      },
+      "rmse_games": {
+        "mean": 1.5635505227772015,
+        "std": 0.021646644158064183
+      },
+      "cold_mae_games": {
+        "mean": 1.6655491687528656,
+        "std": 0.030436816617027785
+      },
+      "total_spearman": {
+        "mean": 0.9759312698249024,
+        "std": 0.0011720140826150334
+      },
+      "per_set_spearman": {
+        "mean": 0.849105786090006,
+        "std": 0.00985946611701409
+      }
+    },
+    "test": {
+      "mae_games": {
+        "mean": 1.2730933258713817,
+        "std": 0.018475004593746052
+      },
+      "mae_share": {
+        "mean": 0.15437819465746722,
+        "std": 0.001348169242718394
+      },
+      "rmse_games": {
+        "mean": 1.5530139995764687,
+        "std": 0.03168747424265023
+      },
+      "cold_mae_games": {
+        "mean": 1.848031557880096,
+        "std": 0.03329574646766781
+      },
+      "total_spearman": {
+        "mean": 0.9754467695637811,
+        "std": 0.004649893965143123
+      },
+      "per_set_spearman": {
+        "mean": 0.8549251152073734,
+        "std": 0.009363498507194432
+      }
+    }
+  },
+  "class_summary": {
+    "train": {
+      "class_log_loss": {
+        "mean": 2.29741379440435,
+        "std": 0.02977159030305576
+      },
+      "rps": {
+        "mean": 0.13212156453385196,
+        "std": 0.002888160966970301
+      },
+      "class_accuracy": {
+        "mean": 0.1873278236914601,
+        "std": 0.011391775828173741
+      },
+      "within_one": {
+        "mean": 0.4002754820936639,
+        "std": 0.015791637077649055
+      },
+      "win_accuracy": {
+        "mean": 0.7542699724517907,
+        "std": 0.007422696190252062
+      },
+      "win_roc_auc": {
+        "mean": 0.8455395136778115,
+        "std": 0.008219171453449258
+      },
+      "win_log_loss": {
+        "mean": 0.48376676161047294,
+        "std": 0.011820237792304565
+      },
+      "mae_team_a_games": {
+        "mean": 1.3166720523021045,
+        "std": 0.019801778627989697
+      },
+      "cold_class_log_loss": {
+        "mean": 2.4288667653609965,
+        "std": 0.03271076644282698
+      },
+      "points_rho": {
+        "mean": 0.9938531815702568,
+        "std": 0.0006556629842066519
+      },
+      "points_rho_top": {
+        "mean": 0.9906628238184785,
+        "std": 0.0030260157267414317
+      },
+      "points_rho_min_sets": {
+        "mean": 0.9926000414716405,
+        "std": 0.0007720081936005339
+      }
+    },
+    "validation": {
+      "class_log_loss": {
+        "mean": 2.359759332041469,
+        "std": 0.010440253298497335
+      },
+      "rps": {
+        "mean": 0.1255102493792592,
+        "std": 0.0005163075000919675
+      },
+      "class_accuracy": {
+        "mean": 0.18181818181818182,
+        "std": 0.014369263410184097
+      },
+      "within_one": {
+        "mean": 0.4554778554778555,
+        "std": 0.02416160096941713
+      },
+      "win_accuracy": {
+        "mean": 0.7874125874125875,
+        "std": 0.0045199812190362156
+      },
+      "win_roc_auc": {
+        "mean": 0.8392824527071102,
+        "std": 0.002263267131288623
+      },
+      "win_log_loss": {
+        "mean": 0.5033372066048111,
+        "std": 0.001224799447496976
+      },
+      "mae_team_a_games": {
+        "mean": 1.2880105240662467,
+        "std": 0.021792249072581735
+      },
+      "cold_class_log_loss": {
+        "mean": 2.540884627786797,
+        "std": 0.020856664361829053
+      },
+      "points_rho": {
+        "mean": 0.9761922245497603,
+        "std": 0.0012384881379434486
+      },
+      "points_rho_top": {
+        "mean": 0.9600851381707571,
+        "std": 0.006385557211209793
+      },
+      "points_rho_min_sets": {
+        "mean": 0.9725701217302104,
+        "std": 0.0014551593414338078
+      }
+    },
+    "test": {
+      "class_log_loss": {
+        "mean": 2.3490005434358183,
+        "std": 0.009743076870282218
+      },
+      "rps": {
+        "mean": 0.12899074612485878,
+        "std": 0.0011017456461819928
+      },
+      "class_accuracy": {
+        "mean": 0.1568253968253968,
+        "std": 0.007605808603625998
+      },
+      "within_one": {
+        "mean": 0.42507936507936506,
+        "std": 0.010500212957803937
+      },
+      "win_accuracy": {
+        "mean": 0.7714285714285714,
+        "std": 0.004814524091461314
+      },
+      "win_roc_auc": {
+        "mean": 0.8538343697402768,
+        "std": 0.003105761012065071
+      },
+      "win_log_loss": {
+        "mean": 0.47746049148534186,
+        "std": 0.005210655591011598
+      },
+      "mae_team_a_games": {
+        "mean": 1.313791344375203,
+        "std": 0.021186872785352338
+      },
+      "cold_class_log_loss": {
+        "mean": 2.6631453918240124,
+        "std": 0.044400564961223195
+      },
+      "points_rho": {
+        "mean": 0.9752979322237699,
+        "std": 0.0022832144554830675
+      },
+      "points_rho_top": {
+        "mean": 0.947956179959237,
+        "std": 0.016933536236820486
+      },
+      "points_rho_min_sets": {
+        "mean": 0.974102570617594,
+        "std": 0.0023937018565942394
+      }
+    }
+  },
+  "seed_mean_model": {
+    "train": {
+      "n": 726,
+      "mae_games": 1.300662269621018,
+      "mae_share": 0.1599771651166522,
+      "rmse_games": 1.564350336458836,
+      "cold_start": {
+        "n": 108,
+        "mae_games": 1.5431029417642175,
+        "mae_share": 0.19487715452955462,
+        "rmse_games": 1.7955737166417645
+      },
+      "established": {
+        "n": 618,
+        "mae_games": 1.2582939968192937,
+        "mae_share": 0.153878137840611,
+        "rmse_games": 1.5203368926047078
+      },
+      "standings": {
+        "players": 65,
+        "min_sets": 5,
+        "total_spearman": 0.9937277377828259,
+        "per_set_spearman": 0.8600524475524476
+      },
+      "class": {
+        "n": 726,
+        "class_log_loss": 2.282407467770105,
+        "rps": 0.13077193866278905,
+        "class_accuracy": 0.1928374655647383,
+        "within_one": 0.384297520661157
+      },
+      "class_cold_start": {
+        "n": 108,
+        "class_log_loss": 2.4103559034607147,
+        "rps": 0.15921213171078652,
+        "class_accuracy": 0.2037037037037037,
+        "within_one": 0.28703703703703703
+      },
+      "class_established": {
+        "n": 618,
+        "class_log_loss": 2.2600475469698043,
+        "rps": 0.12580180783886716,
+        "class_accuracy": 0.19093851132686085,
+        "within_one": 0.40129449838187703
+      },
+      "win": {
+        "n": 726,
+        "accuracy": 0.7534435261707989,
+        "roc_auc": 0.8501937689969605,
+        "log_loss": 0.4788788021581796
+      },
+      "mae_team_a_games": 1.3119635284272504,
+      "points": {
+        "players": 70,
+        "players_min_sets": 65,
+        "min_sets": 5,
+        "points_rho": 0.9938496820995452,
+        "points_rho_top": 0.9916708225442326,
+        "points_rho_min_sets": 0.9925912996397709,
+        "attendance_rho": 0.9684551582959906,
+        "attendance_rho_min_sets": 0.9612435952097323
+      }
+    },
+    "validation": {
+      "n": 429,
+      "mae_games": 1.2412035129917736,
+      "mae_share": 0.14668458270285803,
+      "rmse_games": 1.5507303140127096,
+      "cold_start": {
+        "n": 33,
+        "mae_games": 1.651604100828251,
+        "mae_share": 0.19438934616423287,
+        "rmse_games": 1.9602429645668433
+      },
+      "established": {
+        "n": 396,
+        "mae_games": 1.2070034640054004,
+        "mae_share": 0.14270918574774347,
+        "rmse_games": 1.51160472424285
+      },
+      "standings": {
+        "players": 59,
+        "min_sets": 5,
+        "total_spearman": 0.9749959938333359,
+        "per_set_spearman": 0.8475160724722386
+      },
+      "class": {
+        "n": 429,
+        "class_log_loss": 2.341296557807619,
+        "rps": 0.12444554265712493,
+        "class_accuracy": 0.19813519813519814,
+        "within_one": 0.4522144522144522
+      },
+      "class_cold_start": {
+        "n": 33,
+        "class_log_loss": 2.5237108719720296,
+        "rps": 0.1734064733072162,
+        "class_accuracy": 0.30303030303030304,
+        "within_one": 0.45454545454545453
+      },
+      "class_established": {
+        "n": 396,
+        "class_log_loss": 2.326095364960585,
+        "rps": 0.12036546510295064,
+        "class_accuracy": 0.1893939393939394,
+        "within_one": 0.45202020202020204
+      },
+      "win": {
+        "n": 429,
+        "accuracy": 0.7902097902097902,
+        "roc_auc": 0.8413568166992824,
+        "log_loss": 0.49873183726327025
+      },
+      "mae_team_a_games": 1.2837540939880072,
+      "points": {
+        "players": 62,
+        "players_min_sets": 59,
+        "min_sets": 5,
+        "points_rho": 0.9779501674208902,
+        "points_rho_top": 0.9616871749777204,
+        "points_rho_min_sets": 0.9745868105870255,
+        "attendance_rho": 0.9492518524310498,
+        "attendance_rho_min_sets": 0.9411411416592542
+      }
+    },
+    "test": {
+      "n": 630,
+      "mae_games": 1.261121383655575,
+      "mae_share": 0.153227422104048,
+      "rmse_games": 1.5402074104525743,
+      "cold_start": {
+        "n": 18,
+        "mae_games": 1.8480315649761323,
+        "mae_share": 0.2552375115740568,
+        "rmse_games": 2.1347579543625197
+      },
+      "established": {
+        "n": 612,
+        "mae_games": 1.243859319499088,
+        "mae_share": 0.1502271253549301,
+        "rmse_games": 1.5192022754677943
+      },
+      "standings": {
+        "players": 63,
+        "min_sets": 5,
+        "total_spearman": 0.9788408719029035,
+        "per_set_spearman": 0.8629032258064516
+      },
+      "class": {
+        "n": 630,
+        "class_log_loss": 2.327462455473334,
+        "rps": 0.12786768929609263,
+        "class_accuracy": 0.17142857142857143,
+        "within_one": 0.42857142857142855
+      },
+      "class_cold_start": {
+        "n": 18,
+        "class_log_loss": 2.6251572736676914,
+        "rps": 0.18725755905965638,
+        "class_accuracy": 0.2222222222222222,
+        "within_one": 0.3888888888888889
+      },
+      "class_established": {
+        "n": 612,
+        "class_log_loss": 2.318706725526441,
+        "rps": 0.1261209284206937,
+        "class_accuracy": 0.16993464052287582,
+        "within_one": 0.4297385620915033
+      },
+      "win": {
+        "n": 630,
+        "accuracy": 0.773015873015873,
+        "roc_auc": 0.8556202819967547,
+        "log_loss": 0.4729153407998989
+      },
+      "mae_team_a_games": 1.309697259553829,
+      "points": {
+        "players": 64,
+        "players_min_sets": 63,
+        "min_sets": 5,
+        "points_rho": 0.9756963157951611,
+        "points_rho_top": 0.9523520595434724,
+        "points_rho_min_sets": 0.9745202324330163,
+        "attendance_rho": 0.9621195849060663,
+        "attendance_rho_min_sets": 0.9602830318586402
+      }
+    }
+  },
+  "per_seed": {
+    "42": {
+      "train": {
+        "n": 726,
+        "mae_games": 1.3319076705141393,
+        "mae_share": 0.16371726428574265,
+        "rmse_games": 1.6039952290825386,
+        "cold_start": {
+          "n": 108,
+          "mae_games": 1.5773771792606492,
+          "mae_share": 0.198490196577921,
+          "rmse_games": 1.8500183238483079
+        },
+        "established": {
+          "n": 618,
+          "mae_games": 1.289010086461351,
+          "mae_share": 0.1576404411667212,
+          "rmse_games": 1.5570156408756144
+        },
+        "standings": {
+          "players": 65,
+          "min_sets": 5,
+          "total_spearman": 0.9932032278706466,
+          "per_set_spearman": 0.8641608391608392
+        },
+        "class": {
+          "n": 726,
+          "class_log_loss": 2.3208444164143947,
+          "rps": 0.13492214063755983,
+          "class_accuracy": 0.18181818181818182,
+          "within_one": 0.384297520661157
+        },
+        "class_cold_start": {
+          "n": 108,
+          "class_log_loss": 2.457137512564639,
+          "rps": 0.1637470678980088,
+          "class_accuracy": 0.17592592592592593,
+          "within_one": 0.3148148148148148
+        },
+        "class_established": {
+          "n": 618,
+          "class_log_loss": 2.297026205436682,
+          "rps": 0.12988477470854937,
+          "class_accuracy": 0.18284789644012944,
+          "within_one": 0.3964401294498382
+        },
+        "win": {
+          "n": 726,
+          "accuracy": 0.7479338842975206,
+          "roc_auc": 0.8364247720364743,
+          "log_loss": 0.4965000044024506
+        },
+        "mae_team_a_games": 1.325487622263849,
+        "points": {
+          "players": 70,
+          "players_min_sets": 65,
+          "min_sets": 5,
+          "points_rho": 0.9939021741602194,
+          "points_rho_top": 0.9903497875494693,
+          "points_rho_min_sets": 0.9926131542194452,
+          "attendance_rho": 0.9684551582959906,
+          "attendance_rho_min_sets": 0.9612435952097323
+        }
+      },
+      "validation": {
+        "n": 429,
+        "mae_games": 1.2629078397357811,
+        "mae_share": 0.14833538817968228,
+        "rmse_games": 1.571752975888246,
+        "cold_start": {
+          "n": 33,
+          "mae_games": 1.70069152810708,
+          "mae_share": 0.19913828983486034,
+          "rmse_games": 1.9823292406466975
+        },
+        "established": {
+          "n": 396,
+          "mae_games": 1.2264258657048397,
+          "mae_share": 0.1441018130417508,
+          "rmse_games": 1.5325813519857419
+        },
+        "standings": {
+          "players": 59,
+          "min_sets": 5,
+          "total_spearman": 0.9736807619701955,
+          "per_set_spearman": 0.8560490940970195
+        },
+        "class": {
+          "n": 429,
+          "class_log_loss": 2.3517509419573264,
+          "rps": 0.1256298412158099,
+          "class_accuracy": 0.19347319347319347,
+          "within_one": 0.47086247086247085
+        },
+        "class_cold_start": {
+          "n": 33,
+          "class_log_loss": 2.56013673325497,
+          "rps": 0.17479307198848282,
+          "class_accuracy": 0.15151515151515152,
+          "within_one": 0.42424242424242425
+        },
+        "class_established": {
+          "n": 396,
+          "class_log_loss": 2.334385459349189,
+          "rps": 0.12153290531808712,
+          "class_accuracy": 0.19696969696969696,
+          "within_one": 0.47474747474747475
+        },
+        "win": {
+          "n": 429,
+          "accuracy": 0.7855477855477856,
+          "roc_auc": 0.8373776908023483,
+          "log_loss": 0.5033820677263294
+        },
+        "mae_team_a_games": 1.2768941403793923,
+        "points": {
+          "players": 62,
+          "players_min_sets": 59,
+          "min_sets": 5,
+          "points_rho": 0.9755575517653409,
+          "points_rho_top": 0.9595602128934999,
+          "points_rho_min_sets": 0.9718102099870625,
+          "attendance_rho": 0.9492518524310498,
+          "attendance_rho_min_sets": 0.9411411416592542
+        }
+      },
+      "test": {
+        "n": 630,
+        "mae_games": 1.2763676504277375,
+        "mae_share": 0.15402802657814457,
+        "rmse_games": 1.5653399267457433,
+        "cold_start": {
+          "n": 18,
+          "mae_games": 1.8405450301163464,
+          "mae_share": 0.25576900370863115,
+          "rmse_games": 2.149167338825428
+        },
+        "established": {
+          "n": 612,
+          "mae_games": 1.2597741980839545,
+          "mae_share": 0.15103564489783616,
+          "rmse_games": 1.544831970388584
+        },
+        "standings": {
+          "players": 63,
+          "min_sets": 5,
+          "total_spearman": 0.9695514970426463,
+          "per_set_spearman": 0.8634792626728112
+        },
+        "class": {
+          "n": 630,
+          "class_log_loss": 2.348846522046573,
+          "rps": 0.12899602044332076,
+          "class_accuracy": 0.15873015873015872,
+          "within_one": 0.4253968253968254
+        },
+        "class_cold_start": {
+          "n": 18,
+          "class_log_loss": 2.6951629699381754,
+          "rps": 0.19195417583068422,
+          "class_accuracy": 0.05555555555555555,
+          "within_one": 0.3333333333333333
+        },
+        "class_established": {
+          "n": 612,
+          "class_log_loss": 2.338660744167408,
+          "rps": 0.12714430999075124,
+          "class_accuracy": 0.16176470588235295,
+          "within_one": 0.42810457516339867
+        },
+        "win": {
+          "n": 630,
+          "accuracy": 0.7698412698412699,
+          "roc_auc": 0.8557513026476249,
+          "log_loss": 0.47513471286601366
+        },
+        "mae_team_a_games": 1.2974854701224796,
+        "points": {
+          "players": 64,
+          "players_min_sets": 63,
+          "min_sets": 5,
+          "points_rho": 0.973269381394732,
+          "points_rho_top": 0.9469225135290646,
+          "points_rho_min_sets": 0.9719758558563052,
+          "attendance_rho": 0.9621195849060663,
+          "attendance_rho_min_sets": 0.9602830318586402
+        }
+      }
+    },
+    "43": {
+      "train": {
+        "n": 726,
+        "mae_games": 1.290990785970457,
+        "mae_share": 0.15845091182862064,
+        "rmse_games": 1.5516357106866734,
+        "cold_start": {
+          "n": 108,
+          "mae_games": 1.5467392798221054,
+          "mae_share": 0.19584015811672334,
+          "rmse_games": 1.7828023819130634
+        },
+        "established": {
+          "n": 618,
+          "mae_games": 1.246296874423567,
+          "mae_share": 0.15191686878798133,
+          "rmse_games": 1.5076035791006703
+        },
+        "standings": {
+          "players": 65,
+          "min_sets": 5,
+          "total_spearman": 0.9946456301291394,
+          "per_set_spearman": 0.879458041958042
+        },
+        "class": {
+          "n": 726,
+          "class_log_loss": 2.2674423308425,
+          "rps": 0.1289276644604691,
+          "class_accuracy": 0.19146005509641872,
+          "within_one": 0.40771349862258954
+        },
+        "class_cold_start": {
+          "n": 108,
+          "class_log_loss": 2.390309345360817,
+          "rps": 0.1589860605903898,
+          "class_accuracy": 0.23148148148148148,
+          "within_one": 0.35185185185185186
+        },
+        "class_established": {
+          "n": 618,
+          "class_log_loss": 2.245970425392697,
+          "rps": 0.123674740864949,
+          "class_accuracy": 0.18446601941747573,
+          "within_one": 0.4174757281553398
+        },
+        "win": {
+          "n": 726,
+          "accuracy": 0.7658402203856749,
+          "roc_auc": 0.8556344984802432,
+          "log_loss": 0.4699219203782727
+        },
+        "mae_team_a_games": 1.3058256581529495,
+        "points": {
+          "players": 70,
+          "players_min_sets": 65,
+          "min_sets": 5,
+          "points_rho": 0.9938671794531033,
+          "points_rho_top": 0.9913643762345146,
+          "points_rho_min_sets": 0.9925257359007486,
+          "attendance_rho": 0.9684551582959906,
+          "attendance_rho_min_sets": 0.9612435952097323
+        }
+      },
+      "validation": {
+        "n": 429,
+        "mae_games": 1.236231347199693,
+        "mae_share": 0.14681230786787375,
+        "rmse_games": 1.5437598961356576,
+        "cold_start": {
+          "n": 33,
+          "mae_games": 1.6218571636271004,
+          "mae_share": 0.19093000949693598,
+          "rmse_games": 1.9489294656013498
+        },
+        "established": {
+          "n": 396,
+          "mae_games": 1.2040958624974094,
+          "mae_share": 0.14313583273211855,
+          "rmse_games": 1.5050803953617928
+        },
+        "standings": {
+          "players": 59,
+          "min_sets": 5,
+          "total_spearman": 0.9766619541933138,
+          "per_set_spearman": 0.8436586791350089
+        },
+        "class": {
+          "n": 429,
+          "class_log_loss": 2.367294641626107,
+          "rps": 0.12490959249859457,
+          "class_accuracy": 0.20046620046620048,
+          "within_one": 0.47785547785547783
+        },
+        "class_cold_start": {
+          "n": 33,
+          "class_log_loss": 2.563625654742984,
+          "rps": 0.1741903268513108,
+          "class_accuracy": 0.2727272727272727,
+          "within_one": 0.5151515151515151
+        },
+        "class_established": {
+          "n": 396,
+          "class_log_loss": 2.3509337238663672,
+          "rps": 0.12080286463586822,
+          "class_accuracy": 0.19444444444444445,
+          "within_one": 0.47474747474747475
+        },
+        "win": {
+          "n": 429,
+          "accuracy": 0.7925407925407926,
+          "roc_auc": 0.8422265709936944,
+          "log_loss": 0.5042617169084312
+        },
+        "mae_team_a_games": 1.2773605456741386,
+        "points": {
+          "players": 62,
+          "players_min_sets": 59,
+          "min_sets": 5,
+          "points_rho": 0.9750538432062777,
+          "points_rho_top": 0.9702511401350182,
+          "points_rho_min_sets": 0.9712256624923334,
+          "attendance_rho": 0.9492518524310498,
+          "attendance_rho_min_sets": 0.9411411416592542
+        }
+      },
+      "test": {
+        "n": 630,
+        "mae_games": 1.2484452285653125,
+        "mae_share": 0.15330291375089125,
+        "rmse_games": 1.5051723113715432,
+        "cold_start": {
+          "n": 18,
+          "mae_games": 1.7864997513050629,
+          "mae_share": 0.24897917886184784,
+          "rmse_games": 2.064314960225797
+        },
+        "established": {
+          "n": 612,
+          "mae_games": 1.232620095543555,
+          "mae_share": 0.1504889059535102,
+          "rmse_games": 1.4855443920661497
+        },
+        "standings": {
+          "players": 63,
+          "min_sets": 5,
+          "total_spearman": 0.9813852484796146,
+          "per_set_spearman": 0.8674635176651305
+        },
+        "class": {
+          "n": 630,
+          "class_log_loss": 2.3362182820803663,
+          "rps": 0.12701538018101716,
+          "class_accuracy": 0.1492063492063492,
+          "within_one": 0.4142857142857143
+        },
+        "class_cold_start": {
+          "n": 18,
+          "class_log_loss": 2.603735893086599,
+          "rps": 0.18214060850844052,
+          "class_accuracy": 0.1111111111111111,
+          "within_one": 0.3333333333333333
+        },
+        "class_established": {
+          "n": 612,
+          "class_log_loss": 2.328350117050771,
+          "rps": 0.12539404993609288,
+          "class_accuracy": 0.1503267973856209,
+          "within_one": 0.4166666666666667
+        },
+        "win": {
+          "n": 630,
+          "accuracy": 0.7777777777777778,
+          "roc_auc": 0.8586639925015873,
+          "log_loss": 0.4683152054018448
+        },
+        "mae_team_a_games": 1.3113605782186288,
+        "points": {
+          "players": 64,
+          "players_min_sets": 63,
+          "min_sets": 5,
+          "points_rho": 0.9783522062711023,
+          "points_rho_top": 0.9742389042881391,
+          "points_rho_min_sets": 0.9773046445358324,
+          "attendance_rho": 0.9621195849060663,
+          "attendance_rho_min_sets": 0.9602830318586402
+        }
+      }
+    },
+    "44": {
+      "train": {
+        "n": 726,
+        "mae_games": 1.329239648336837,
+        "mae_share": 0.16399269148788048,
+        "rmse_games": 1.6115000234710954,
+        "cold_start": {
+          "n": 108,
+          "mae_games": 1.5668112696655054,
+          "mae_share": 0.20018478021785302,
+          "rmse_games": 1.821690072451886
+        },
+        "established": {
+          "n": 618,
+          "mae_games": 1.2877222776192054,
+          "mae_share": 0.15766786044769115,
+          "rmse_games": 1.5718853513186084
+        },
+        "standings": {
+          "players": 65,
+          "min_sets": 5,
+          "total_spearman": 0.9933780645080398,
+          "per_set_spearman": 0.8411276223776224
+        },
+        "class": {
+          "n": 726,
+          "class_log_loss": 2.3431193071835805,
+          "rps": 0.1358076305522806,
+          "class_accuracy": 0.16942148760330578,
+          "within_one": 0.4118457300275482
+        },
+        "class_cold_start": {
+          "n": 108,
+          "class_log_loss": 2.476683303196416,
+          "rps": 0.1655860640644036,
+          "class_accuracy": 0.1574074074074074,
+          "within_one": 0.3611111111111111
+        },
+        "class_established": {
+          "n": 618,
+          "class_log_loss": 2.3197780263269685,
+          "rps": 0.13060363246278334,
+          "class_accuracy": 0.1715210355987055,
+          "within_one": 0.42071197411003236
+        },
+        "win": {
+          "n": 726,
+          "accuracy": 0.7479338842975206,
+          "roc_auc": 0.836451367781155,
+          "log_loss": 0.4975875693236365
+        },
+        "mae_team_a_games": 1.3462133056477108,
+        "points": {
+          "players": 70,
+          "players_min_sets": 65,
+          "min_sets": 5,
+          "points_rho": 0.9933422588463606,
+          "points_rho_top": 0.9940769388983038,
+          "points_rho_min_sets": 0.99211049888694,
+          "attendance_rho": 0.9684551582959906,
+          "attendance_rho_min_sets": 0.9612435952097323
+        }
+      },
+      "validation": {
+        "n": 429,
+        "mae_games": 1.2667384874035599,
+        "mae_share": 0.14766489693080023,
+        "rmse_games": 1.5966137760170025,
+        "cold_start": {
+          "n": 33,
+          "mae_games": 1.646024118651931,
+          "mae_share": 0.1939621373521981,
+          "rmse_games": 1.967182577242242
+        },
+        "established": {
+          "n": 396,
+          "mae_games": 1.2351313514661952,
+          "mae_share": 0.14380679356235038,
+          "rmse_games": 1.561769158539152
+        },
+        "standings": {
+          "players": 59,
+          "min_sets": 5,
+          "total_spearman": 0.976106634073321,
+          "per_set_spearman": 0.8646405610753947
+        },
+        "class": {
+          "n": 429,
+          "class_log_loss": 2.3665303230286496,
+          "rps": 0.12579213547768903,
+          "class_accuracy": 0.16783216783216784,
+          "within_one": 0.4405594405594406
+        },
+        "class_cold_start": {
+          "n": 33,
+          "class_log_loss": 2.5482430389106927,
+          "rps": 0.17314024058255426,
+          "class_accuracy": 0.24242424242424243,
+          "within_one": 0.5151515151515151
+        },
+        "class_established": {
+          "n": 396,
+          "class_log_loss": 2.351387596705146,
+          "rps": 0.12184646005228358,
+          "class_accuracy": 0.16161616161616163,
+          "within_one": 0.43434343434343436
+        },
+        "win": {
+          "n": 429,
+          "accuracy": 0.7855477855477856,
+          "roc_auc": 0.8401826484018264,
+          "log_loss": 0.5012085547908254
+        },
+        "mae_team_a_games": 1.2753179643827839,
+        "points": {
+          "players": 62,
+          "players_min_sets": 59,
+          "min_sets": 5,
+          "points_rho": 0.976086445752357,
+          "points_rho_top": 0.9514753857401218,
+          "points_rho_min_sets": 0.9724239848565281,
+          "attendance_rho": 0.9492518524310498,
+          "attendance_rho_min_sets": 0.9411411416592542
+        }
+      },
+      "test": {
+        "n": 630,
+        "mae_games": 1.3047352049632983,
+        "mae_share": 0.15600848005813175,
+        "rmse_games": 1.6014906151799413,
+        "cold_start": {
+          "n": 18,
+          "mae_games": 1.8656869254740576,
+          "mae_share": 0.2577586439364238,
+          "rmse_games": 2.176674171212486
+        },
+        "established": {
+          "n": 612,
+          "mae_games": 1.288236624948276,
+          "mae_share": 0.15301582817935847,
+          "rmse_games": 1.5814096115231608
+        },
+        "standings": {
+          "players": 63,
+          "min_sets": 5,
+          "total_spearman": 0.9704876355944552,
+          "per_set_spearman": 0.8497983870967741
+        },
+        "class": {
+          "n": 630,
+          "class_log_loss": 2.3618384500672924,
+          "rps": 0.13022764932810119,
+          "class_accuracy": 0.14761904761904762,
+          "within_one": 0.4174603174603175
+        },
+        "class_cold_start": {
+          "n": 18,
+          "class_log_loss": 2.642464676719408,
+          "rps": 0.19212926968239008,
+          "class_accuracy": 0.16666666666666666,
+          "within_one": 0.3888888888888889
+        },
+        "class_established": {
+          "n": 612,
+          "class_log_loss": 2.353584737518701,
+          "rps": 0.12840701343532798,
+          "class_accuracy": 0.14705882352941177,
+          "within_one": 0.41830065359477125
+        },
+        "win": {
+          "n": 630,
+          "accuracy": 0.765079365079365,
+          "roc_auc": 0.8535239515828303,
+          "log_loss": 0.48216548614402754
+        },
+        "mae_team_a_games": 1.3239788503041858,
+        "points": {
+          "players": 64,
+          "players_min_sets": 63,
+          "min_sets": 5,
+          "points_rho": 0.9737730847608589,
+          "points_rho_top": 0.9208311867338855,
+          "points_rho_min_sets": 0.9725039340137358,
+          "attendance_rho": 0.9621195849060663,
+          "attendance_rho_min_sets": 0.9602830318586402
+        }
+      }
+    },
+    "45": {
+      "train": {
+        "n": 726,
+        "mae_games": 1.2995922897394032,
+        "mae_share": 0.1583118975056638,
+        "rmse_games": 1.568801575559221,
+        "cold_start": {
+          "n": 108,
+          "mae_games": 1.5409816839304076,
+          "mae_share": 0.19197507451594314,
+          "rmse_games": 1.8116677456000017
+        },
+        "established": {
+          "n": 618,
+          "mae_games": 1.2574077354147615,
+          "mae_share": 0.1524290122028966,
+          "rmse_games": 1.5223870628881724
+        },
+        "standings": {
+          "players": 65,
+          "min_sets": 5,
+          "total_spearman": 0.9944270843323982,
+          "per_set_spearman": 0.8697552447552447
+        },
+        "class": {
+          "n": 726,
+          "class_log_loss": 2.269815049511553,
+          "rps": 0.1289495810304671,
+          "class_accuracy": 0.19008264462809918,
+          "within_one": 0.418732782369146
+        },
+        "class_cold_start": {
+          "n": 108,
+          "class_log_loss": 2.4040439971563092,
+          "rps": 0.15703322580507365,
+          "class_accuracy": 0.2222222222222222,
+          "within_one": 0.32407407407407407
+        },
+        "class_established": {
+          "n": 618,
+          "class_log_loss": 2.2463575635153816,
+          "rps": 0.12404175961354556,
+          "class_accuracy": 0.18446601941747573,
+          "within_one": 0.43527508090614886
+        },
+        "win": {
+          "n": 726,
+          "accuracy": 0.7603305785123967,
+          "roc_auc": 0.8539133738601823,
+          "log_loss": 0.471370705138024
+        },
+        "mae_team_a_games": 1.2868841190061613,
+        "points": {
+          "players": 70,
+          "players_min_sets": 65,
+          "min_sets": 5,
+          "points_rho": 0.9950220047879373,
+          "points_rho_top": 0.9851346980023905,
+          "points_rho_min_sets": 0.9940118473185895,
+          "attendance_rho": 0.9684551582959906,
+          "attendance_rho_min_sets": 0.9612435952097323
+        }
+      },
+      "validation": {
+        "n": 429,
+        "mae_games": 1.2448274041309897,
+        "mae_share": 0.14641062692828805,
+        "rmse_games": 1.569548702769121,
+        "cold_start": {
+          "n": 33,
+          "mae_games": 1.698463757488441,
+          "mae_share": 0.19742639732602293,
+          "rmse_games": 2.048446112978285
+        },
+        "established": {
+          "n": 396,
+          "mae_games": 1.2070243746845355,
+          "mae_share": 0.14215931272847676,
+          "rmse_games": 1.522857763574763
+        },
+        "standings": {
+          "players": 59,
+          "min_sets": 5,
+          "total_spearman": 0.9761943161975304,
+          "per_set_spearman": 0.8438924605493864
+        },
+        "class": {
+          "n": 429,
+          "class_log_loss": 2.343223796106433,
+          "rps": 0.12495467460593584,
+          "class_accuracy": 0.18414918414918416,
+          "within_one": 0.4731934731934732
+        },
+        "class_cold_start": {
+          "n": 33,
+          "class_log_loss": 2.5134456395929603,
+          "rps": 0.17877091998220443,
+          "class_accuracy": 0.24242424242424243,
+          "within_one": 0.48484848484848486
+        },
+        "class_established": {
+          "n": 396,
+          "class_log_loss": 2.3290386424825553,
+          "rps": 0.12046998749124681,
+          "class_accuracy": 0.17929292929292928,
+          "within_one": 0.4722222222222222
+        },
+        "win": {
+          "n": 429,
+          "accuracy": 0.7925407925407926,
+          "roc_auc": 0.8406175255490324,
+          "log_loss": 0.5030680792939504
+        },
+        "mae_team_a_games": 1.2789464034459912,
+        "points": {
+          "players": 62,
+          "players_min_sets": 59,
+          "min_sets": 5,
+          "points_rho": 0.9785798031197193,
+          "points_rho_top": 0.955992192839751,
+          "points_rho_min_sets": 0.9753759497049097,
+          "attendance_rho": 0.9492518524310498,
+          "attendance_rho_min_sets": 0.9411411416592542
+        }
+      },
+      "test": {
+        "n": 630,
+        "mae_games": 1.263808757359385,
+        "mae_share": 0.1526741920225236,
+        "rmse_games": 1.5550702687432518,
+        "cold_start": {
+          "n": 18,
+          "mae_games": 1.87963052232804,
+          "mae_share": 0.25426750742669413,
+          "rmse_games": 2.2373848984991023
+        },
+        "established": {
+          "n": 612,
+          "mae_games": 1.2456963525073657,
+          "mae_share": 0.14968615333416568,
+          "rmse_games": 1.5304039522631474
+        },
+        "standings": {
+          "players": 63,
+          "min_sets": 5,
+          "total_spearman": 0.9770646090097277,
+          "per_set_spearman": 0.8521505376344086
+        },
+        "class": {
+          "n": 630,
+          "class_log_loss": 2.3576057562979518,
+          "rps": 0.12892815113026698,
+          "class_accuracy": 0.16825396825396827,
+          "within_one": 0.4444444444444444
+        },
+        "class_cold_start": {
+          "n": 18,
+          "class_log_loss": 2.730305113227679,
+          "rps": 0.1900807331954488,
+          "class_accuracy": 0.2777777777777778,
+          "within_one": 0.3888888888888889
+        },
+        "class_established": {
+          "n": 612,
+          "class_log_loss": 2.3466440105059005,
+          "rps": 0.12712954577540872,
+          "class_accuracy": 0.1650326797385621,
+          "within_one": 0.44607843137254904
+        },
+        "win": {
+          "n": 630,
+          "accuracy": 0.7761904761904762,
+          "roc_auc": 0.8510748732627167,
+          "log_loss": 0.48176067645322435
+        },
+        "mae_team_a_games": 1.287797953263122,
+        "points": {
+          "players": 64,
+          "players_min_sets": 63,
+          "min_sets": 5,
+          "points_rho": 0.9778027116898731,
+          "points_rho_top": 0.9474196377327132,
+          "points_rho_min_sets": 0.9767285592731808,
+          "attendance_rho": 0.9621195849060663,
+          "attendance_rho_min_sets": 0.9602830318586402
+        }
+      }
+    },
+    "46": {
+      "train": {
+        "n": 726,
+        "mae_games": 1.3088029260496423,
+        "mae_share": 0.16113695638260106,
+        "rmse_games": 1.5722060980486445,
+        "cold_start": {
+          "n": 108,
+          "mae_games": 1.5409400001797622,
+          "mae_share": 0.1937112989756271,
+          "rmse_games": 1.812646222398938
+        },
+        "established": {
+          "n": 618,
+          "mae_games": 1.2682352820269027,
+          "mae_share": 0.15544435282265476,
+          "rmse_games": 1.5263043757552592
+        },
+        "standings": {
+          "players": 65,
+          "min_sets": 5,
+          "total_spearman": 0.9930721003926019,
+          "per_set_spearman": 0.8345716783216783
+        },
+        "class": {
+          "n": 726,
+          "class_log_loss": 2.2858478680697223,
+          "rps": 0.13200080598848324,
+          "class_accuracy": 0.20385674931129477,
+          "within_one": 0.3787878787878788
+        },
+        "class_cold_start": {
+          "n": 108,
+          "class_log_loss": 2.4161596685268,
+          "rps": 0.1593083345821199,
+          "class_accuracy": 0.18518518518518517,
+          "within_one": 0.25925925925925924
+        },
+        "class_established": {
+          "n": 618,
+          "class_log_loss": 2.263074932067515,
+          "rps": 0.1272286165255176,
+          "class_accuracy": 0.20711974110032363,
+          "within_one": 0.39967637540453077
+        },
+        "win": {
+          "n": 726,
+          "accuracy": 0.7493112947658402,
+          "roc_auc": 0.845273556231003,
+          "log_loss": 0.4834536088099808
+        },
+        "mae_team_a_games": 1.3189495564398515,
+        "points": {
+          "players": 70,
+          "players_min_sets": 65,
+          "min_sets": 5,
+          "points_rho": 0.9931322906036635,
+          "points_rho_top": 0.9923883184077142,
+          "points_rho_min_sets": 0.9917389710324797,
+          "attendance_rho": 0.9684551582959906,
+          "attendance_rho_min_sets": 0.9612435952097323
+        }
+      },
+      "validation": {
+        "n": 429,
+        "mae_games": 1.245912468217162,
+        "mae_share": 0.14907845928182728,
+        "rmse_games": 1.5360772630759807,
+        "cold_start": {
+          "n": 33,
+          "mae_games": 1.6607092758897748,
+          "mae_share": 0.19746243089889642,
+          "rmse_games": 1.9306171571073782
+        },
+        "established": {
+          "n": 396,
+          "mae_games": 1.2113460675777776,
+          "mae_share": 0.14504646164707152,
+          "rmse_games": 1.4985173519318344
+        },
+        "standings": {
+          "players": 59,
+          "min_sets": 5,
+          "total_spearman": 0.9770126826901511,
+          "per_set_spearman": 0.8372881355932205
+        },
+        "class": {
+          "n": 429,
+          "class_log_loss": 2.369996957488829,
+          "rps": 0.12626500309826658,
+          "class_accuracy": 0.16317016317016317,
+          "within_one": 0.4149184149184149
+        },
+        "class_cold_start": {
+          "n": 33,
+          "class_log_loss": 2.5189720724323776,
+          "rps": 0.17381949685267278,
+          "class_accuracy": 0.2727272727272727,
+          "within_one": 0.45454545454545453
+        },
+        "class_established": {
+          "n": 396,
+          "class_log_loss": 2.357582364576867,
+          "rps": 0.12230212861873269,
+          "class_accuracy": 0.15404040404040403,
+          "within_one": 0.4116161616161616
+        },
+        "win": {
+          "n": 429,
+          "accuracy": 0.7808857808857809,
+          "roc_auc": 0.8360078277886498,
+          "log_loss": 0.504765614304519
+        },
+        "mae_team_a_games": 1.3315335664489278,
+        "points": {
+          "players": 62,
+          "players_min_sets": 59,
+          "min_sets": 5,
+          "points_rho": 0.9756834789051068,
+          "points_rho_top": 0.9631467592453951,
+          "points_rho_min_sets": 0.9720148016102177,
+          "attendance_rho": 0.9492518524310498,
+          "attendance_rho_min_sets": 0.9411411416592542
+        }
+      },
+      "test": {
+        "n": 630,
+        "mae_games": 1.2721097880411751,
+        "mae_share": 0.15587736087764476,
+        "rmse_games": 1.5379968758418638,
+        "cold_start": {
+          "n": 18,
+          "mae_games": 1.8677955601769751,
+          "mae_share": 0.25941321671382817,
+          "rmse_games": 2.102533711495185
+        },
+        "established": {
+          "n": 612,
+          "mae_games": 1.254589618272475,
+          "mae_share": 0.1528321886471688,
+          "rmse_games": 1.5182183409345595
+        },
+        "standings": {
+          "players": 63,
+          "min_sets": 5,
+          "total_spearman": 0.9787448576924616,
+          "per_set_spearman": 0.841733870967742
+        },
+        "class": {
+          "n": 630,
+          "class_log_loss": 2.3404937066869063,
+          "rps": 0.1297865295415879,
+          "class_accuracy": 0.16031746031746033,
+          "within_one": 0.4238095238095238
+        },
+        "class_cold_start": {
+          "n": 18,
+          "class_log_loss": 2.644058306148201,
+          "rps": 0.18635127521215622,
+          "class_accuracy": 0.2222222222222222,
+          "within_one": 0.3333333333333333
+        },
+        "class_established": {
+          "n": 612,
+          "class_log_loss": 2.3315653361145157,
+          "rps": 0.12812286055127706,
+          "class_accuracy": 0.15849673202614378,
+          "within_one": 0.4264705882352941
+        },
+        "win": {
+          "n": 630,
+          "accuracy": 0.7682539682539683,
+          "roc_auc": 0.8501577287066245,
+          "log_loss": 0.47992637656159937
+        },
+        "mae_team_a_games": 1.3483338699675982,
+        "points": {
+          "players": 64,
+          "players_min_sets": 63,
+          "min_sets": 5,
+          "points_rho": 0.9732922770022832,
+          "points_rho_top": 0.9503686575123822,
+          "points_rho_min_sets": 0.9719998594089158,
+          "attendance_rho": 0.9621195849060663,
+          "attendance_rho_min_sets": 0.9602830318586402
+        }
+      }
+    }
+  },
+  "rows": {
+    "Player\u2013set R-GCN, 14-class": {
+      "train": {
+        "mae_games": {
+          "mean": 1.3121066641220955,
+          "std": 0.01611845875880658
+        },
+        "mae_share": {
+          "mean": 0.16112194429810173,
+          "std": 0.0024498113420124844
+        },
+        "rmse_games": {
+          "mean": 1.5816277273696346,
+          "std": 0.02256305627031521
+        },
+        "cold_mae_games": {
+          "mean": 1.554569882571686,
+          "std": 0.014844227942155688
+        },
+        "total_spearman": {
+          "mean": 0.9937452214465651,
+          "std": 0.000656860106547001
+        },
+        "per_set_spearman": {
+          "mean": 0.8578146853146853,
+          "std": 0.017146317148160926
+        }
+      },
+      "validation": {
+        "mae_games": {
+          "mean": 1.2513235093374373,
+          "std": 0.01158507977018319
+        },
+        "mae_share": {
+          "mean": 0.1476603358376943,
+          "std": 0.0009744449052297109
+        },
+        "rmse_games": {
+          "mean": 1.5635505227772015,
+          "std": 0.021646644158064183
+        },
+        "cold_mae_games": {
+          "mean": 1.6655491687528656,
+          "std": 0.030436816617027785
+        },
+        "total_spearman": {
+          "mean": 0.9759312698249024,
+          "std": 0.0011720140826150334
+        },
+        "per_set_spearman": {
+          "mean": 0.849105786090006,
+          "std": 0.00985946611701409
+        }
+      },
+      "test": {
+        "mae_games": {
+          "mean": 1.2730933258713817,
+          "std": 0.018475004593746052
+        },
+        "mae_share": {
+          "mean": 0.15437819465746722,
+          "std": 0.001348169242718394
+        },
+        "rmse_games": {
+          "mean": 1.5530139995764687,
+          "std": 0.03168747424265023
+        },
+        "cold_mae_games": {
+          "mean": 1.848031557880096,
+          "std": 0.03329574646766781
+        },
+        "total_spearman": {
+          "mean": 0.9754467695637811,
+          "std": 0.004649893965143123
+        },
+        "per_set_spearman": {
+          "mean": 0.8549251152073734,
+          "std": 0.009363498507194432
+        }
+      }
+    }
+  },
+  "runtime_seconds": 173.1
+}

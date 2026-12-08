@@ -1,0 +1,666 @@
+{
+  "task": "score",
+  "splits": {
+    "train": [
+      "2023-Jul-Dec",
+      "2024-Jan-Jun",
+      "2024-Jul-Dec"
+    ],
+    "validation": [
+      "2025-Jan-Jun"
+    ],
+    "test": [
+      "2025-Jul-Dec"
+    ]
+  },
+  "audit": {
+    "players": 113,
+    "raw_sets": 3563,
+    "flagged_sets": 41,
+    "flag_counts": {
+      "weekly_sets_won_mismatch": 30,
+      "incomplete_court_results": 5,
+      "weekly_games_mismatch": 3,
+      "attendance_award_with_scores": 3
+    },
+    "excluded_sets": 41,
+    "policy": "exclude_all_flagged",
+    "time_resolution": "session_date; all sets on a date predicted together",
+    "used_sets": 2394,
+    "seasons": {
+      "2023-Jul-Dec": 285,
+      "2024-Jan-Jun": 441,
+      "2024-Jul-Dec": 429,
+      "2025-Jan-Jun": 630,
+      "2025-Jul-Dec": 609
+    },
+    "through_season": "2025-Jul-Dec"
+  },
+  "metrics_n": {
+    "train": 1155,
+    "validation": 630,
+    "test": 609
+  },
+  "players_ranked": {
+    "train": 80,
+    "validation": 63,
+    "test": 62
+  },
+  "model": "player_graph_score_concat",
+  "run_at": "2026-12-04 22:48",
+  "decoder": "concat",
+  "epochs": 60,
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "selected_epochs": {
+    "rgcn": {
+      "42": 60,
+      "43": 44,
+      "44": 60,
+      "45": 60,
+      "46": 57
+    },
+    "sage": {
+      "42": 60,
+      "43": 60,
+      "44": 57,
+      "45": 60,
+      "46": 60
+    }
+  },
+  "summary": {
+    "rgcn": {
+      "train": {
+        "mae_games": {
+          "mean": 1.2666237231005322,
+          "std": 0.0060513745980570665
+        },
+        "mae_share": {
+          "mean": 0.1572382153222091,
+          "std": 0.0008180503635345409
+        },
+        "rmse_games": {
+          "mean": 1.5232734661507132,
+          "std": 0.004707972633992093
+        },
+        "cold_mae_games": {
+          "mean": 1.526677131124422,
+          "std": 0.008164345551689335
+        },
+        "total_spearman": {
+          "mean": 0.9961460932698166,
+          "std": 0.0003767865037037074
+        },
+        "per_set_spearman": {
+          "mean": 0.8897140178152838,
+          "std": 0.009165625302574275
+        }
+      },
+      "validation": {
+        "mae_games": {
+          "mean": 1.2495964260706827,
+          "std": 0.0037025962372186586
+        },
+        "mae_share": {
+          "mean": 0.1544814004877659,
+          "std": 0.00036216774975019123
+        },
+        "rmse_games": {
+          "mean": 1.5001952064059172,
+          "std": 0.004429432740447478
+        },
+        "cold_mae_games": {
+          "mean": 1.7832666112316982,
+          "std": 0.026267949185370065
+        },
+        "total_spearman": {
+          "mean": 0.9830126893466055,
+          "std": 0.0003250332749639189
+        },
+        "per_set_spearman": {
+          "mean": 0.8720142089093702,
+          "std": 0.007344275521253533
+        }
+      },
+      "test": {
+        "mae_games": {
+          "mean": 1.2500225657606359,
+          "std": 0.003927156271216043
+        },
+        "mae_share": {
+          "mean": 0.14918184631521636,
+          "std": 0.00033775391991247783
+        },
+        "rmse_games": {
+          "mean": 1.5212515017184725,
+          "std": 0.011363935298368908
+        },
+        "cold_mae_games": {
+          "mean": 3.0632884025573732,
+          "std": 0.09752131153535518
+        },
+        "total_spearman": {
+          "mean": 0.974917841895331,
+          "std": 0.0013704761181120297
+        },
+        "per_set_spearman": {
+          "mean": 0.8917075873183753,
+          "std": 0.007322665539267687
+        }
+      }
+    },
+    "sage": {
+      "train": {
+        "mae_games": {
+          "mean": 1.269557171003385,
+          "std": 0.011332576502393218
+        },
+        "mae_share": {
+          "mean": 0.15768033711993762,
+          "std": 0.001469326673953567
+        },
+        "rmse_games": {
+          "mean": 1.5275257887223805,
+          "std": 0.008716944765308893
+        },
+        "cold_mae_games": {
+          "mean": 1.5308111485225937,
+          "std": 0.00492898181226915
+        },
+        "total_spearman": {
+          "mean": 0.9961203067819081,
+          "std": 0.0003569079537546944
+        },
+        "per_set_spearman": {
+          "mean": 0.888776371308017,
+          "std": 0.013759011237246415
+        }
+      },
+      "validation": {
+        "mae_games": {
+          "mean": 1.262969115821142,
+          "std": 0.00921065406826731
+        },
+        "mae_share": {
+          "mean": 0.15595371139635564,
+          "std": 0.0013643889054885032
+        },
+        "rmse_games": {
+          "mean": 1.5177440598436414,
+          "std": 0.008308285848621182
+        },
+        "cold_mae_games": {
+          "mean": 1.8011887864934075,
+          "std": 0.051597877164744885
+        },
+        "total_spearman": {
+          "mean": 0.983487959688293,
+          "std": 0.0008417823794549415
+        },
+        "per_set_spearman": {
+          "mean": 0.8524385560675883,
+          "std": 0.010184980505876204
+        }
+      },
+      "test": {
+        "mae_games": {
+          "mean": 1.251463205968022,
+          "std": 0.003733253462576527
+        },
+        "mae_share": {
+          "mean": 0.14950907345503786,
+          "std": 0.0008905024993959593
+        },
+        "rmse_games": {
+          "mean": 1.517815444241678,
+          "std": 0.00708465384516198
+        },
+        "cold_mae_games": {
+          "mean": 3.0286051591237384,
+          "std": 0.12321946790430334
+        },
+        "total_spearman": {
+          "mean": 0.9809170108337716,
+          "std": 0.0017883711129549273
+        },
+        "per_set_spearman": {
+          "mean": 0.8941451990632319,
+          "std": 0.004908491658432295
+        }
+      }
+    }
+  },
+  "per_seed": {
+    "rgcn": [
+      {
+        "train": {
+          "mae_games": 1.2714127436215743,
+          "mae_share": 0.1578663088241383,
+          "rmse_games": 1.5259736987038035,
+          "cold_mae_games": 1.5137195569192263,
+          "total_spearman": 0.9959327686880265,
+          "per_set_spearman": 0.8854430379746836
+        },
+        "validation": {
+          "mae_games": 1.25182547022899,
+          "mae_share": 0.15450383349588578,
+          "rmse_games": 1.5003460751183113,
+          "cold_mae_games": 1.757553529408243,
+          "total_spearman": 0.9828494651888541,
+          "per_set_spearman": 0.8787442396313365
+        },
+        "test": {
+          "mae_games": 1.2554155676969754,
+          "mae_share": 0.14971043229711836,
+          "rmse_games": 1.531265684562884,
+          "cold_mae_games": 2.9572317798932395,
+          "total_spearman": 0.9736182738129483,
+          "per_set_spearman": 0.8919694794893103
+        }
+      },
+      {
+        "train": {
+          "mae_games": 1.2630108892143548,
+          "mae_share": 0.15649997020543074,
+          "rmse_games": 1.523355964319661,
+          "cold_mae_games": 1.5320291092209781,
+          "total_spearman": 0.9968821802883013,
+          "per_set_spearman": 0.885560243788092
+        },
+        "validation": {
+          "mae_games": 1.2458482233777879,
+          "mae_share": 0.15413558574130115,
+          "rmse_games": 1.4985856445003445,
+          "cold_mae_games": 1.8101789007584255,
+          "total_spearman": 0.9833535397936743,
+          "per_set_spearman": 0.8694796466973886
+        },
+        "test": {
+          "mae_games": 1.2495888773663877,
+          "mae_share": 0.1488151773413069,
+          "rmse_games": 1.529598940745224,
+          "cold_mae_games": 3.2388645807902017,
+          "total_spearman": 0.9750286577783247,
+          "per_set_spearman": 0.8893505577799602
+        }
+      },
+      {
+        "train": {
+          "mae_games": 1.2717544822981863,
+          "mae_share": 0.15800404431883225,
+          "rmse_games": 1.52717785516368,
+          "cold_mae_games": 1.5307817508776982,
+          "total_spearman": 0.9958272785102181,
+          "per_set_spearman": 0.8814814814814816
+        },
+        "validation": {
+          "mae_games": 1.2473050730332496,
+          "mae_share": 0.15403059989927856,
+          "rmse_games": 1.496416102067529,
+          "cold_mae_games": 1.7892377691136465,
+          "total_spearman": 0.9829214758466858,
+          "per_set_spearman": 0.876776113671275
+        },
+        "test": {
+          "mae_games": 1.2513102165290289,
+          "mae_share": 0.14941753790347984,
+          "rmse_games": 1.5196908002480727,
+          "cold_mae_games": 2.991249759991964,
+          "total_spearman": 0.975079028634231,
+          "per_set_spearman": 0.8796303291279496
+        }
+      },
+      {
+        "train": {
+          "mae_games": 1.2705728874965148,
+          "mae_share": 0.15780622098728703,
+          "rmse_games": 1.52567115750066,
+          "cold_mae_games": 1.535969634005364,
+          "total_spearman": 0.9960499799967024,
+          "per_set_spearman": 0.888607594936709
+        },
+        "validation": {
+          "mae_games": 1.255803898449928,
+          "mae_share": 0.15499662441026335,
+          "rmse_games": 1.5086230220252639,
+          "cold_mae_games": 1.8113297306829028,
+          "total_spearman": 0.982537419004918,
+          "per_set_spearman": 0.8587269585253456
+        },
+        "test": {
+          "mae_games": 1.250550788709487,
+          "mae_share": 0.14887829839507827,
+          "rmse_games": 1.5257382498803553,
+          "cold_mae_games": 3.0526254773139954,
+          "total_spearman": 0.9735427175290887,
+          "per_set_spearman": 0.8959482259323615
+        }
+      },
+      {
+        "train": {
+          "mae_games": 1.256367612872031,
+          "mae_share": 0.1560145322753572,
+          "rmse_games": 1.5141886550657617,
+          "cold_mae_games": 1.5208856045988435,
+          "total_spearman": 0.9960382588658349,
+          "per_set_spearman": 0.9074777308954525
+        },
+        "validation": {
+          "mae_games": 1.2471994652634575,
+          "mae_share": 0.15474035889210067,
+          "rmse_games": 1.4970051883181374,
+          "cold_mae_games": 1.7480331261952717,
+          "total_spearman": 0.9834015468988953,
+          "per_set_spearman": 0.8763440860215054
+        },
+        "test": {
+          "mae_games": 1.243247378501301,
+          "mae_share": 0.14908778563909836,
+          "rmse_games": 1.4999638331558265,
+          "cold_mae_games": 3.076470414797465,
+          "total_spearman": 0.9773205317220617,
+          "per_set_spearman": 0.9016393442622951
+        }
+      }
+    ],
+    "sage": [
+      {
+        "train": {
+          "mae_games": 1.2701158438926134,
+          "mae_share": 0.15773125747375064,
+          "rmse_games": 1.5273285550430769,
+          "cold_mae_games": 1.5239075538537181,
+          "total_spearman": 0.9960734222584376,
+          "per_set_spearman": 0.8839662447257385
+        },
+        "validation": {
+          "mae_games": 1.2591433851491838,
+          "mae_share": 0.15508604162471906,
+          "rmse_games": 1.5138190646134315,
+          "cold_mae_games": 1.7951712591780558,
+          "total_spearman": 0.9828494651888541,
+          "per_set_spearman": 0.853494623655914
+        },
+        "test": {
+          "mae_games": 1.2461358491325223,
+          "mae_share": 0.14874707363593442,
+          "rmse_games": 1.5115596713306938,
+          "cold_mae_games": 3.091791788736979,
+          "total_spearman": 0.9823072464567855,
+          "per_set_spearman": 0.9009342499559315
+        }
+      },
+      {
+        "train": {
+          "mae_games": 1.2681227952886969,
+          "mae_share": 0.15775029730548615,
+          "rmse_games": 1.5274506307905413,
+          "cold_mae_games": 1.5291935519335118,
+          "total_spearman": 0.9961320279127756,
+          "per_set_spearman": 0.901218940459447
+        },
+        "validation": {
+          "mae_games": 1.261232301521869,
+          "mae_share": 0.1557331746619963,
+          "rmse_games": 1.5142046828788394,
+          "cold_mae_games": 1.7578617218467925,
+          "total_spearman": 0.9842416712402622,
+          "per_set_spearman": 0.8563748079877113
+        },
+        "test": {
+          "mae_games": 1.251361165532142,
+          "mae_share": 0.1493944840361498,
+          "rmse_games": 1.5301896605977487,
+          "cold_mae_games": 3.1168224016825357,
+          "total_spearman": 0.9814005710504722,
+          "per_set_spearman": 0.8893505577799602
+        }
+      },
+      {
+        "train": {
+          "mae_games": 1.2837194455843983,
+          "mae_share": 0.15954975356760379,
+          "rmse_games": 1.5385770194033734,
+          "cold_mae_games": 1.5392272245165304,
+          "total_spearman": 0.996319566006657,
+          "per_set_spearman": 0.8725035161744024
+        },
+        "validation": {
+          "mae_games": 1.2749281623297268,
+          "mae_share": 0.15802960434332997,
+          "rmse_games": 1.5261793822951615,
+          "cold_mae_games": 1.877755128675037,
+          "total_spearman": 0.9844096961085357,
+          "per_set_spearman": 0.8430299539170507
+        },
+        "test": {
+          "mae_games": 1.257670616721872,
+          "mae_share": 0.15116781258659862,
+          "rmse_games": 1.510337859525181,
+          "cold_mae_games": 2.7843655745188394,
+          "total_spearman": 0.983188736435146,
+          "per_set_spearman": 0.8877389136511294
+        }
+      },
+      {
+        "train": {
+          "mae_games": 1.2761602126545721,
+          "mae_share": 0.15831487543082398,
+          "rmse_games": 1.5321278579393103,
+          "cold_mae_games": 1.5312892709006654,
+          "total_spearman": 0.9954990868459259,
+          "per_set_spearman": 0.8778246601031412
+        },
+        "validation": {
+          "mae_games": 1.2707947389947043,
+          "mae_share": 0.1568217059714835,
+          "rmse_games": 1.528339632833558,
+          "cold_mae_games": 1.838397901919153,
+          "total_spearman": 0.9837375966354421,
+          "per_set_spearman": 0.8404377880184333
+        },
+        "test": {
+          "mae_games": 1.2521832896693195,
+          "mae_share": 0.14951417038594103,
+          "rmse_games": 1.5175286376999901,
+          "cold_mae_games": 3.065585196018219,
+          "total_spearman": 0.979033140822876,
+          "per_set_spearman": 0.8969051396338545
+        }
+      },
+      {
+        "train": {
+          "mae_games": 1.2496675575966443,
+          "mae_share": 0.15505550182202357,
+          "rmse_games": 1.5121448804356008,
+          "cold_mae_games": 1.5304381414085415,
+          "total_spearman": 0.9965774308857439,
+          "per_set_spearman": 0.908368495077356
+        },
+        "validation": {
+          "mae_games": 1.2487469911102265,
+          "mae_share": 0.15409803038024925,
+          "rmse_games": 1.5061775365972165,
+          "cold_mae_games": 1.7367579208479986,
+          "total_spearman": 0.9822013692683711,
+          "per_set_spearman": 0.8688556067588327
+        },
+        "test": {
+          "mae_games": 1.2499651087842552,
+          "mae_share": 0.14872182663056543,
+          "rmse_games": 1.5194613920547773,
+          "cold_mae_games": 3.0844608346621194,
+          "total_spearman": 0.9786553594035786,
+          "per_set_spearman": 0.8957971342952833
+        }
+      }
+    ]
+  },
+  "rows": {
+    "Player-graph R-GCN (concat decoder)": {
+      "train": {
+        "mae_games": {
+          "mean": 1.2666237231005322,
+          "std": 0.0060513745980570665
+        },
+        "mae_share": {
+          "mean": 0.1572382153222091,
+          "std": 0.0008180503635345409
+        },
+        "rmse_games": {
+          "mean": 1.5232734661507132,
+          "std": 0.004707972633992093
+        },
+        "cold_mae_games": {
+          "mean": 1.526677131124422,
+          "std": 0.008164345551689335
+        },
+        "total_spearman": {
+          "mean": 0.9961460932698166,
+          "std": 0.0003767865037037074
+        },
+        "per_set_spearman": {
+          "mean": 0.8897140178152838,
+          "std": 0.009165625302574275
+        }
+      },
+      "validation": {
+        "mae_games": {
+          "mean": 1.2495964260706827,
+          "std": 0.0037025962372186586
+        },
+        "mae_share": {
+          "mean": 0.1544814004877659,
+          "std": 0.00036216774975019123
+        },
+        "rmse_games": {
+          "mean": 1.5001952064059172,
+          "std": 0.004429432740447478
+        },
+        "cold_mae_games": {
+          "mean": 1.7832666112316982,
+          "std": 0.026267949185370065
+        },
+        "total_spearman": {
+          "mean": 0.9830126893466055,
+          "std": 0.0003250332749639189
+        },
+        "per_set_spearman": {
+          "mean": 0.8720142089093702,
+          "std": 0.007344275521253533
+        }
+      },
+      "test": {
+        "mae_games": {
+          "mean": 1.2500225657606359,
+          "std": 0.003927156271216043
+        },
+        "mae_share": {
+          "mean": 0.14918184631521636,
+          "std": 0.00033775391991247783
+        },
+        "rmse_games": {
+          "mean": 1.5212515017184725,
+          "std": 0.011363935298368908
+        },
+        "cold_mae_games": {
+          "mean": 3.0632884025573732,
+          "std": 0.09752131153535518
+        },
+        "total_spearman": {
+          "mean": 0.974917841895331,
+          "std": 0.0013704761181120297
+        },
+        "per_set_spearman": {
+          "mean": 0.8917075873183753,
+          "std": 0.007322665539267687
+        }
+      }
+    },
+    "Player-graph GraphSAGE (concat decoder)": {
+      "train": {
+        "mae_games": {
+          "mean": 1.269557171003385,
+          "std": 0.011332576502393218
+        },
+        "mae_share": {
+          "mean": 0.15768033711993762,
+          "std": 0.001469326673953567
+        },
+        "rmse_games": {
+          "mean": 1.5275257887223805,
+          "std": 0.008716944765308893
+        },
+        "cold_mae_games": {
+          "mean": 1.5308111485225937,
+          "std": 0.00492898181226915
+        },
+        "total_spearman": {
+          "mean": 0.9961203067819081,
+          "std": 0.0003569079537546944
+        },
+        "per_set_spearman": {
+          "mean": 0.888776371308017,
+          "std": 0.013759011237246415
+        }
+      },
+      "validation": {
+        "mae_games": {
+          "mean": 1.262969115821142,
+          "std": 0.00921065406826731
+        },
+        "mae_share": {
+          "mean": 0.15595371139635564,
+          "std": 0.0013643889054885032
+        },
+        "rmse_games": {
+          "mean": 1.5177440598436414,
+          "std": 0.008308285848621182
+        },
+        "cold_mae_games": {
+          "mean": 1.8011887864934075,
+          "std": 0.051597877164744885
+        },
+        "total_spearman": {
+          "mean": 0.983487959688293,
+          "std": 0.0008417823794549415
+        },
+        "per_set_spearman": {
+          "mean": 0.8524385560675883,
+          "std": 0.010184980505876204
+        }
+      },
+      "test": {
+        "mae_games": {
+          "mean": 1.251463205968022,
+          "std": 0.003733253462576527
+        },
+        "mae_share": {
+          "mean": 0.14950907345503786,
+          "std": 0.0008905024993959593
+        },
+        "rmse_games": {
+          "mean": 1.517815444241678,
+          "std": 0.00708465384516198
+        },
+        "cold_mae_games": {
+          "mean": 3.0286051591237384,
+          "std": 0.12321946790430334
+        },
+        "total_spearman": {
+          "mean": 0.9809170108337716,
+          "std": 0.0017883711129549273
+        },
+        "per_set_spearman": {
+          "mean": 0.8941451990632319,
+          "std": 0.004908491658432295
+        }
+      }
+    }
+  }
+}

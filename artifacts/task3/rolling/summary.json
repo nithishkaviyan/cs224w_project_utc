@@ -1,0 +1,3568 @@
+{
+  "folds": {
+    "2024-Jul-Dec": {
+      "sets": 429,
+      "no_history": 33,
+      "first_3_days": 105,
+      "established": 324,
+      "new_players": 14
+    },
+    "2025-Jan-Jun": {
+      "sets": 630,
+      "no_history": 18,
+      "first_3_days": 57,
+      "established": 573,
+      "new_players": 11
+    },
+    "2025-Jul-Dec": {
+      "sets": 609,
+      "no_history": 3,
+      "first_3_days": 9,
+      "established": 600,
+      "new_players": 1
+    },
+    "2026-Jan-Jun": {
+      "sets": 723,
+      "no_history": 24,
+      "first_3_days": 75,
+      "established": 648,
+      "new_players": 10
+    }
+  },
+  "tasks": {
+    "1": {
+      "Cumulative games won | Baseline | base": {
+        "model": "Cumulative games won",
+        "architecture": "Baseline",
+        "details": [
+          "base"
+        ],
+        "seeds": 1,
+        "no_history": {
+          "n": 78,
+          "seeds": 1,
+          "log_loss": {
+            "mean": 1.0047521324950224,
+            "std": null
+          },
+          "accuracy": {
+            "mean": 0.4230769230769231,
+            "std": null
+          },
+          "roc_auc": {
+            "mean": 0.46605141727092947,
+            "std": null
+          },
+          "brier": {
+            "mean": 0.32780410479024424,
+            "std": null
+          }
+        },
+        "first_3_days": {
+          "n": 246,
+          "seeds": 1,
+          "log_loss": {
+            "mean": 1.1349847037999667,
+            "std": null
+          },
+          "accuracy": {
+            "mean": 0.4146341463414634,
+            "std": null
+          },
+          "roc_auc": {
+            "mean": 0.42626255949233216,
+            "std": null
+          },
+          "brier": {
+            "mean": 0.3449497114607086,
+            "std": null
+          }
+        },
+        "established": {
+          "n": 2145,
+          "seeds": 1,
+          "log_loss": {
+            "mean": 0.8305388241331565,
+            "std": null
+          },
+          "accuracy": {
+            "mean": 0.46153846153846156,
+            "std": null
+          },
+          "roc_auc": {
+            "mean": 0.44833715277294794,
+            "std": null
+          },
+          "brier": {
+            "mean": 0.2887146597906792,
+            "std": null
+          }
+        },
+        "vs_best": {
+          "no_history": {
+            "better_share": 0.99475,
+            "ci95": [
+              -0.5466127586014207,
+              -0.06894792059853871
+            ],
+            "mean_diff": -0.30327811986794,
+            "sessions": 12
+          },
+          "first_3_days": {
+            "better_share": 1.0,
+            "ci95": [
+              -0.7785268935901596,
+              -0.3014456067042906
+            ],
+            "mean_diff": -0.5307669245575402,
+            "sessions": 29
+          },
+          "established": {
+            "better_share": 1.0,
+            "ci95": [
+              -0.40085765208648494,
+              -0.2812912687859915
+            ],
+            "mean_diff": -0.33888073169286087,
+            "sessions": 91
+          }
+        },
+        "is_best": {
+          "no_history": false,
+          "first_3_days": false,
+          "established": false
+        }
+      },
+      "Doubles Elo | Baseline | base": {
+        "model": "Doubles Elo",
+        "architecture": "Baseline",
+        "details": [
+          "base"
+        ],
+        "seeds": 1,
+        "no_history": {
+          "n": 78,
+          "seeds": 1,
+          "log_loss": {
+            "mean": 0.703525180506209,
+            "std": null
+          },
+          "accuracy": {
+            "mean": 0.5512820512820513,
+            "std": null
+          },
+          "roc_auc": {
+            "mean": 0.5903098220171391,
+            "std": null
+          },
+          "brier": {
+            "mean": 0.2514278675341512,
+            "std": null
+          }
+        },
+        "first_3_days": {
+          "n": 246,
+          "seeds": 1,
+          "log_loss": {
+            "mean": 0.6588865289321432,
+            "std": null
+          },
+          "accuracy": {
+            "mean": 0.6341463414634146,
+            "std": null
+          },
+          "roc_auc": {
+            "mean": 0.6711726599682707,
+            "std": null
+          },
+          "brier": {
+            "mean": 0.2308536963882331,
+            "std": null
+          }
+        },
+        "established": {
+          "n": 2145,
+          "seeds": 1,
+          "log_loss": {
+            "mean": 0.536806603448953,
+            "std": null
+          },
+          "accuracy": {
+            "mean": 0.7407925407925408,
+            "std": null
+          },
+          "roc_auc": {
+            "mean": 0.8167729618450152,
+            "std": null
+          },
+          "brier": {
+            "mean": 0.1793954352255511,
+            "std": null
+          }
+        },
+        "vs_best": {
+          "no_history": {
+            "better_share": 0.529,
+            "ci95": [
+              -0.1122647427322616,
+              0.08631342845209852
+            ],
+            "mean_diff": -0.0020511678791268217,
+            "sessions": 12
+          },
+          "first_3_days": {
+            "better_share": 0.9595,
+            "ci95": [
+              -0.11762350437324441,
+              0.00887432903724825
+            ],
+            "mean_diff": -0.05466874968971649,
+            "sessions": 29
+          },
+          "established": {
+            "better_share": 1.0,
+            "ci95": [
+              -0.0591838535468063,
+              -0.030499334950352234
+            ],
+            "mean_diff": -0.0451485110086576,
+            "sessions": 91
+          }
+        },
+        "is_best": {
+          "no_history": false,
+          "first_3_days": false,
+          "established": false
+        }
+      },
+      "Logistic regression | Baseline | base": {
+        "model": "Logistic regression",
+        "architecture": "Baseline",
+        "details": [
+          "base"
+        ],
+        "seeds": 1,
+        "no_history": {
+          "n": 78,
+          "seeds": 1,
+          "log_loss": {
+            "mean": 0.8695668572788077,
+            "std": null
+          },
+          "accuracy": {
+            "mean": 0.6025641025641025,
+            "std": null
+          },
+          "roc_auc": {
+            "mean": 0.6067897165458142,
+            "std": null
+          },
+          "brier": {
+            "mean": 0.2888779014731594,
+            "std": null
+          }
+        },
+        "first_3_days": {
+          "n": 246,
+          "seeds": 1,
+          "log_loss": {
+            "mean": 0.8365460634322524,
+            "std": null
+          },
+          "accuracy": {
+            "mean": 0.6219512195121951,
+            "std": null
+          },
+          "roc_auc": {
+            "mean": 0.6327009518773136,
+            "std": null
+          },
+          "brier": {
+            "mean": 0.2735131033584255,
+            "std": null
+          }
+        },
+        "established": {
+          "n": 2145,
+          "seeds": 1,
+          "log_loss": {
+            "mean": 0.5400036528656342,
+            "std": null
+          },
+          "accuracy": {
+            "mean": 0.7202797202797203,
+            "std": null
+          },
+          "roc_auc": {
+            "mean": 0.8027360865755101,
+            "std": null
+          },
+          "brier": {
+            "mean": 0.18215726266119578,
+            "std": null
+          }
+        },
+        "vs_best": {
+          "no_history": {
+            "better_share": 0.99925,
+            "ci95": [
+              -0.30883438209757047,
+              -0.05601033408800487
+            ],
+            "mean_diff": -0.16809284465172525,
+            "sessions": 12
+          },
+          "first_3_days": {
+            "better_share": 1.0,
+            "ci95": [
+              -0.3515495228365822,
+              -0.12140082297914631
+            ],
+            "mean_diff": -0.2323282841898257,
+            "sessions": 29
+          },
+          "established": {
+            "better_share": 1.0,
+            "ci95": [
+              -0.06575549602940879,
+              -0.033074569954414754
+            ],
+            "mean_diff": -0.04834556042533867,
+            "sessions": 91
+          }
+        },
+        "is_best": {
+          "no_history": false,
+          "first_3_days": false,
+          "established": false
+        }
+      },
+      "XGBoost | Baseline | base": {
+        "model": "XGBoost",
+        "architecture": "Baseline",
+        "details": [
+          "base"
+        ],
+        "seeds": 1,
+        "no_history": {
+          "n": 78,
+          "seeds": 1,
+          "log_loss": {
+            "mean": 0.7014740126270824,
+            "std": null
+          },
+          "accuracy": {
+            "mean": 0.6538461538461539,
+            "std": null
+          },
+          "roc_auc": {
+            "mean": 0.6390903098220171,
+            "std": null
+          },
+          "brier": {
+            "mean": 0.2459491809981511,
+            "std": null
+          }
+        },
+        "first_3_days": {
+          "n": 246,
+          "seeds": 1,
+          "log_loss": {
+            "mean": 0.6289892304473832,
+            "std": null
+          },
+          "accuracy": {
+            "mean": 0.6910569105691057,
+            "std": null
+          },
+          "roc_auc": {
+            "mean": 0.7126850872554205,
+            "std": null
+          },
+          "brier": {
+            "mean": 0.21801644404330478,
+            "std": null
+          }
+        },
+        "established": {
+          "n": 2145,
+          "seeds": 1,
+          "log_loss": {
+            "mean": 0.528632569508067,
+            "std": null
+          },
+          "accuracy": {
+            "mean": 0.7389277389277389,
+            "std": null
+          },
+          "roc_auc": {
+            "mean": 0.8132154928989721,
+            "std": null
+          },
+          "brier": {
+            "mean": 0.17670257997746788,
+            "std": null
+          }
+        },
+        "vs_best": {
+          "no_history": null,
+          "first_3_days": {
+            "better_share": 0.824,
+            "ci95": [
+              -0.07563288741334762,
+              0.03151425130814446
+            ],
+            "mean_diff": -0.024771451204956604,
+            "sessions": 29
+          },
+          "established": {
+            "better_share": 1.0,
+            "ci95": [
+              -0.051621951547857946,
+              -0.0228040928184095
+            ],
+            "mean_diff": -0.03697447706777144,
+            "sessions": 91
+          }
+        },
+        "is_best": {
+          "no_history": true,
+          "first_3_days": false,
+          "established": false
+        }
+      },
+      "R-GCN | GNN: player graph | base": {
+        "model": "R-GCN",
+        "architecture": "GNN: player graph",
+        "details": [
+          "base"
+        ],
+        "seeds": 5,
+        "no_history": {
+          "n": 78,
+          "seeds": 5,
+          "log_loss": {
+            "mean": 0.8390522240636468,
+            "std": 0.03260059000765754
+          },
+          "accuracy": {
+            "mean": 0.582051282051282,
+            "std": 0.022353327915593205
+          },
+          "roc_auc": {
+            "mean": 0.6224785761371127,
+            "std": 0.011305928318796754
+          },
+          "brier": {
+            "mean": 0.2781652100167763,
+            "std": 0.006361101306086223
+          }
+        },
+        "first_3_days": {
+          "n": 246,
+          "seeds": 5,
+          "log_loss": {
+            "mean": 0.6744379696589244,
+            "std": 0.016343783393972494
+          },
+          "accuracy": {
+            "mean": 0.6642276422764227,
+            "std": 0.012222192177538968
+          },
+          "roc_auc": {
+            "mean": 0.733256213643575,
+            "std": 0.005996259289272474
+          },
+          "brier": {
+            "mean": 0.22135980699268631,
+            "std": 0.005399084802447332
+          }
+        },
+        "established": {
+          "n": 2145,
+          "seeds": 5,
+          "log_loss": {
+            "mean": 0.4959189694355204,
+            "std": 0.010254261770511223
+          },
+          "accuracy": {
+            "mean": 0.7603729603729604,
+            "std": 0.005208108174832233
+          },
+          "roc_auc": {
+            "mean": 0.8424206437523474,
+            "std": 0.00620360879727194
+          },
+          "brier": {
+            "mean": 0.1623215268082086,
+            "std": 0.003463972900907455
+          }
+        },
+        "vs_best": {
+          "no_history": {
+            "better_share": 0.999,
+            "ci95": [
+              -0.2664686196948835,
+              -0.04116272865869235
+            ],
+            "mean_diff": -0.13757821143656435,
+            "sessions": 12
+          },
+          "first_3_days": {
+            "better_share": 0.99975,
+            "ci95": [
+              -0.10782544316227499,
+              -0.032221053784375155
+            ],
+            "mean_diff": -0.07022019041649785,
+            "sessions": 29
+          },
+          "established": {
+            "better_share": 0.86525,
+            "ci95": [
+              -0.011801639604236937,
+              0.0030288390988733845
+            ],
+            "mean_diff": -0.0042608769952248195,
+            "sessions": 91
+          }
+        },
+        "is_best": {
+          "no_history": false,
+          "first_3_days": false,
+          "established": false
+        }
+      },
+      "GraphSAGE | GNN: player graph | base": {
+        "model": "GraphSAGE",
+        "architecture": "GNN: player graph",
+        "details": [
+          "base"
+        ],
+        "seeds": 5,
+        "no_history": {
+          "n": 78,
+          "seeds": 5,
+          "log_loss": {
+            "mean": 0.7980382852335808,
+            "std": 0.01736331265449705
+          },
+          "accuracy": {
+            "mean": 0.5923076923076923,
+            "std": 0.014951158704731566
+          },
+          "roc_auc": {
+            "mean": 0.6307844429795649,
+            "std": 0.008101406194192364
+          },
+          "brier": {
+            "mean": 0.2718125563658592,
+            "std": 0.0047480386540901896
+          }
+        },
+        "first_3_days": {
+          "n": 246,
+          "seeds": 5,
+          "log_loss": {
+            "mean": 0.6449764482149275,
+            "std": 0.008730712425702688
+          },
+          "accuracy": {
+            "mean": 0.6682926829268293,
+            "std": 0.010474877013597662
+          },
+          "roc_auc": {
+            "mean": 0.7356623479640401,
+            "std": 0.008884306299737086
+          },
+          "brier": {
+            "mean": 0.21796605921610576,
+            "std": 0.004174227446943353
+          }
+        },
+        "established": {
+          "n": 2145,
+          "seeds": 5,
+          "log_loss": {
+            "mean": 0.49165809244029557,
+            "std": 0.003095204895118163
+          },
+          "accuracy": {
+            "mean": 0.7597202797202798,
+            "std": 0.0038736742336300074
+          },
+          "roc_auc": {
+            "mean": 0.8425765220959509,
+            "std": 0.002318518315935181
+          },
+          "brier": {
+            "mean": 0.16206772480513326,
+            "std": 0.0012825828332220389
+          }
+        },
+        "vs_best": {
+          "no_history": {
+            "better_share": 0.98125,
+            "ci95": [
+              -0.21957380326869305,
+              -0.004597585440554325
+            ],
+            "mean_diff": -0.09656427260649861,
+            "sessions": 12
+          },
+          "first_3_days": {
+            "better_share": 0.98075,
+            "ci95": [
+              -0.08080240117302691,
+              -0.0023135318942824655
+            ],
+            "mean_diff": -0.040758668972500925,
+            "sessions": 29
+          },
+          "established": null
+        },
+        "is_best": {
+          "no_history": false,
+          "first_3_days": false,
+          "established": true
+        }
+      },
+      "R-GCN (concat decoder) | GNN: player graph | base": {
+        "model": "R-GCN (concat decoder)",
+        "architecture": "GNN: player graph",
+        "details": [
+          "base"
+        ],
+        "seeds": 5,
+        "no_history": {
+          "n": 78,
+          "seeds": 5,
+          "log_loss": {
+            "mean": 0.890277710928707,
+            "std": 0.05344832772858762
+          },
+          "accuracy": {
+            "mean": 0.5871794871794872,
+            "std": 0.009593993299420376
+          },
+          "roc_auc": {
+            "mean": 0.6050758075148319,
+            "std": 0.01600963864982352
+          },
+          "brier": {
+            "mean": 0.29414755853426067,
+            "std": 0.010187809833946376
+          }
+        },
+        "first_3_days": {
+          "n": 246,
+          "seeds": 5,
+          "log_loss": {
+            "mean": 0.6887534298202092,
+            "std": 0.017364724946074203
+          },
+          "accuracy": {
+            "mean": 0.6747967479674797,
+            "std": 0.0096196419237392
+          },
+          "roc_auc": {
+            "mean": 0.7247950819672131,
+            "std": 0.005326310374851535
+          },
+          "brier": {
+            "mean": 0.22549735077583488,
+            "std": 0.004025449811922045
+          }
+        },
+        "established": {
+          "n": 2145,
+          "seeds": 5,
+          "log_loss": {
+            "mean": 0.4940220500501006,
+            "std": 0.006571997713570507
+          },
+          "accuracy": {
+            "mean": 0.7631701631701632,
+            "std": 0.0032700564879720602
+          },
+          "roc_auc": {
+            "mean": 0.8439509987341948,
+            "std": 0.004086266892075543
+          },
+          "brier": {
+            "mean": 0.16136952589079717,
+            "std": 0.0023091062524942894
+          }
+        },
+        "vs_best": {
+          "no_history": {
+            "better_share": 0.998,
+            "ci95": [
+              -0.34970883395616054,
+              -0.06254504726093721
+            ],
+            "mean_diff": -0.18880369830162466,
+            "sessions": 12
+          },
+          "first_3_days": {
+            "better_share": 0.99925,
+            "ci95": [
+              -0.12983148438495523,
+              -0.03846983345251016
+            ],
+            "mean_diff": -0.08453565057778249,
+            "sessions": 29
+          },
+          "established": {
+            "better_share": 0.70525,
+            "ci95": [
+              -0.010503024515737315,
+              0.0057446614573414745
+            ],
+            "mean_diff": -0.0023639576098051407,
+            "sessions": 91
+          }
+        },
+        "is_best": {
+          "no_history": false,
+          "first_3_days": false,
+          "established": false
+        }
+      },
+      "GraphSAGE (concat decoder) | GNN: player graph | base": {
+        "model": "GraphSAGE (concat decoder)",
+        "architecture": "GNN: player graph",
+        "details": [
+          "base"
+        ],
+        "seeds": 5,
+        "no_history": {
+          "n": 78,
+          "seeds": 5,
+          "log_loss": {
+            "mean": 0.8458092813828884,
+            "std": 0.021850535804795936
+          },
+          "accuracy": {
+            "mean": 0.5871794871794872,
+            "std": 0.027377123723157194
+          },
+          "roc_auc": {
+            "mean": 0.6065260382333554,
+            "std": 0.004908242707708992
+          },
+          "brier": {
+            "mean": 0.2838022324178715,
+            "std": 0.0051902423062153424
+          }
+        },
+        "first_3_days": {
+          "n": 246,
+          "seeds": 5,
+          "log_loss": {
+            "mean": 0.6797392249784722,
+            "std": 0.016726546220327446
+          },
+          "accuracy": {
+            "mean": 0.6617886178861789,
+            "std": 0.013209818544123498
+          },
+          "roc_auc": {
+            "mean": 0.7169949762030672,
+            "std": 0.009962640802482213
+          },
+          "brier": {
+            "mean": 0.22747190138068749,
+            "std": 0.005158419340551599
+          }
+        },
+        "established": {
+          "n": 2145,
+          "seeds": 5,
+          "log_loss": {
+            "mean": 0.49272238121432527,
+            "std": 0.002496710331229182
+          },
+          "accuracy": {
+            "mean": 0.759067599067599,
+            "std": 0.0026602037515500413
+          },
+          "roc_auc": {
+            "mean": 0.8411312786023284,
+            "std": 0.0018040205680966803
+          },
+          "brier": {
+            "mean": 0.16280287558290912,
+            "std": 0.0009406473579648805
+          }
+        },
+        "vs_best": {
+          "no_history": {
+            "better_share": 0.99375,
+            "ci95": [
+              -0.2863260336037889,
+              -0.030504001005997972
+            ],
+            "mean_diff": -0.14433526875580605,
+            "sessions": 12
+          },
+          "first_3_days": {
+            "better_share": 0.9995,
+            "ci95": [
+              -0.11186943669062435,
+              -0.031558589541338486
+            ],
+            "mean_diff": -0.07552144573604558,
+            "sessions": 29
+          },
+          "established": {
+            "better_share": 0.726,
+            "ci95": [
+              -0.004402919145529605,
+              0.0023579815894874396
+            ],
+            "mean_diff": -0.0010642887740297715,
+            "sessions": 91
+          }
+        },
+        "is_best": {
+          "no_history": false,
+          "first_3_days": false,
+          "established": false
+        }
+      },
+      "R-GCN (mean decoder) | GNN: player graph | base": {
+        "model": "R-GCN (mean decoder)",
+        "architecture": "GNN: player graph",
+        "details": [
+          "base"
+        ],
+        "seeds": 5,
+        "no_history": {
+          "n": 78,
+          "seeds": 5,
+          "log_loss": {
+            "mean": 0.8657127583178148,
+            "std": 0.04476707829614363
+          },
+          "accuracy": {
+            "mean": 0.5769230769230769,
+            "std": 0.02564102564102566
+          },
+          "roc_auc": {
+            "mean": 0.5887277521423863,
+            "std": 0.011467733277775949
+          },
+          "brier": {
+            "mean": 0.28956605808763286,
+            "std": 0.00906999381888363
+          }
+        },
+        "first_3_days": {
+          "n": 246,
+          "seeds": 5,
+          "log_loss": {
+            "mean": 0.6859233354322191,
+            "std": 0.020074330964311413
+          },
+          "accuracy": {
+            "mean": 0.6682926829268292,
+            "std": 0.007539527232110316
+          },
+          "roc_auc": {
+            "mean": 0.725799841353781,
+            "std": 0.005502436234373751
+          },
+          "brier": {
+            "mean": 0.22378379427410708,
+            "std": 0.003863615210771758
+          }
+        },
+        "established": {
+          "n": 2145,
+          "seeds": 5,
+          "log_loss": {
+            "mean": 0.49816647295235306,
+            "std": 0.004033348764782749
+          },
+          "accuracy": {
+            "mean": 0.764102564102564,
+            "std": 0.0015320910699445065
+          },
+          "roc_auc": {
+            "mean": 0.8422474649121586,
+            "std": 0.0019158303188428225
+          },
+          "brier": {
+            "mean": 0.16234562754099013,
+            "std": 0.0011223191240719564
+          }
+        },
+        "vs_best": {
+          "no_history": {
+            "better_share": 0.99925,
+            "ci95": [
+              -0.3131829836837017,
+              -0.049673625010515754
+            ],
+            "mean_diff": -0.1642387456907325,
+            "sessions": 12
+          },
+          "first_3_days": {
+            "better_share": 0.9995,
+            "ci95": [
+              -0.12446553246621173,
+              -0.03667748520146727
+            ],
+            "mean_diff": -0.08170555618979253,
+            "sessions": 29
+          },
+          "established": {
+            "better_share": 0.93,
+            "ci95": [
+              -0.015433901171857499,
+              0.0020303702501958294
+            ],
+            "mean_diff": -0.006508380512057528,
+            "sessions": 91
+          }
+        },
+        "is_best": {
+          "no_history": false,
+          "first_3_days": false,
+          "established": false
+        }
+      },
+      "GraphSAGE (mean decoder) | GNN: player graph | base": {
+        "model": "GraphSAGE (mean decoder)",
+        "architecture": "GNN: player graph",
+        "details": [
+          "base"
+        ],
+        "seeds": 5,
+        "no_history": {
+          "n": 78,
+          "seeds": 5,
+          "log_loss": {
+            "mean": 0.8124980159101991,
+            "std": 0.02236372511928592
+          },
+          "accuracy": {
+            "mean": 0.5897435897435898,
+            "std": 0.008108404256842006
+          },
+          "roc_auc": {
+            "mean": 0.6207646671061304,
+            "std": 0.018208128263521604
+          },
+          "brier": {
+            "mean": 0.2774265617162378,
+            "std": 0.004420518914324053
+          }
+        },
+        "first_3_days": {
+          "n": 246,
+          "seeds": 5,
+          "log_loss": {
+            "mean": 0.6583242811416044,
+            "std": 0.011744637538773871
+          },
+          "accuracy": {
+            "mean": 0.6682926829268293,
+            "std": 0.008370431008932536
+          },
+          "roc_auc": {
+            "mean": 0.727558170280275,
+            "std": 0.005388070828216502
+          },
+          "brier": {
+            "mean": 0.22216451513855442,
+            "std": 0.002692172779084367
+          }
+        },
+        "established": {
+          "n": 2145,
+          "seeds": 5,
+          "log_loss": {
+            "mean": 0.4932799394614954,
+            "std": 0.0035615186930900663
+          },
+          "accuracy": {
+            "mean": 0.7605594405594406,
+            "std": 0.00274385808290201
+          },
+          "roc_auc": {
+            "mean": 0.8412549901934874,
+            "std": 0.0017375618107713566
+          },
+          "brier": {
+            "mean": 0.16275558476945512,
+            "std": 0.000998774011492368
+          }
+        },
+        "vs_best": {
+          "no_history": {
+            "better_share": 0.99625,
+            "ci95": [
+              -0.21313913481104776,
+              -0.02792613439107574
+            ],
+            "mean_diff": -0.11102400328311678,
+            "sessions": 12
+          },
+          "first_3_days": {
+            "better_share": 0.99825,
+            "ci95": [
+              -0.08931995492392387,
+              -0.016624745885853505
+            ],
+            "mean_diff": -0.054106501899177865,
+            "sessions": 29
+          },
+          "established": {
+            "better_share": 0.8835,
+            "ci95": [
+              -0.004426520285687566,
+              0.0010018660186219743
+            ],
+            "mean_diff": -0.0016218470211999444,
+            "sessions": 91
+          }
+        },
+        "is_best": {
+          "no_history": false,
+          "first_3_days": false,
+          "established": false
+        }
+      },
+      "R-GCN | GNN: player\u2013set graph | base": {
+        "model": "R-GCN",
+        "architecture": "GNN: player\u2013set graph",
+        "details": [
+          "base"
+        ],
+        "seeds": 5,
+        "no_history": {
+          "n": 78,
+          "seeds": 5,
+          "log_loss": {
+            "mean": 0.7569746715491044,
+            "std": 0.028134362438195743
+          },
+          "accuracy": {
+            "mean": 0.594871794871795,
+            "std": 0.023778508962809492
+          },
+          "roc_auc": {
+            "mean": 0.6328938694792353,
+            "std": 0.009024965637508153
+          },
+          "brier": {
+            "mean": 0.26490989933256975,
+            "std": 0.007699181938972251
+          }
+        },
+        "first_3_days": {
+          "n": 246,
+          "seeds": 5,
+          "log_loss": {
+            "mean": 0.6042177792424266,
+            "std": 0.020392305911764184
+          },
+          "accuracy": {
+            "mean": 0.7016260162601625,
+            "std": 0.0066049092720617784
+          },
+          "roc_auc": {
+            "mean": 0.760913537810682,
+            "std": 0.010844742040389129
+          },
+          "brier": {
+            "mean": 0.204880081026202,
+            "std": 0.0061016106723269965
+          }
+        },
+        "established": {
+          "n": 2145,
+          "seeds": 5,
+          "log_loss": {
+            "mean": 0.49199183155910975,
+            "std": 0.004161445412499509
+          },
+          "accuracy": {
+            "mean": 0.7614918414918413,
+            "std": 0.0035332951648478165
+          },
+          "roc_auc": {
+            "mean": 0.8431689119639454,
+            "std": 0.003361031696456419
+          },
+          "brier": {
+            "mean": 0.1616042047467633,
+            "std": 0.0017700759356819972
+          }
+        },
+        "vs_best": {
+          "no_history": {
+            "better_share": 0.849,
+            "ci95": [
+              -0.17174187747822056,
+              0.03910587019947565
+            ],
+            "mean_diff": -0.05550065892202202,
+            "sessions": 12
+          },
+          "first_3_days": null,
+          "established": {
+            "better_share": 0.533,
+            "ci95": [
+              -0.0067550432823279246,
+              0.006720796412384153
+            ],
+            "mean_diff": -0.00033373911881410715,
+            "sessions": 91
+          }
+        },
+        "is_best": {
+          "no_history": false,
+          "first_3_days": true,
+          "established": false
+        }
+      },
+      "GraphSAGE | GNN: player\u2013set graph | base": {
+        "model": "GraphSAGE",
+        "architecture": "GNN: player\u2013set graph",
+        "details": [
+          "base"
+        ],
+        "seeds": 5,
+        "no_history": {
+          "n": 78,
+          "seeds": 5,
+          "log_loss": {
+            "mean": 0.7922075581396613,
+            "std": 0.0424501290160561
+          },
+          "accuracy": {
+            "mean": 0.5974358974358975,
+            "std": 0.013074409009212288
+          },
+          "roc_auc": {
+            "mean": 0.6350032959789058,
+            "std": 0.005329303343812175
+          },
+          "brier": {
+            "mean": 0.2701923159529419,
+            "std": 0.008146261319601637
+          }
+        },
+        "first_3_days": {
+          "n": 246,
+          "seeds": 5,
+          "log_loss": {
+            "mean": 0.6303847249321702,
+            "std": 0.025294394816028413
+          },
+          "accuracy": {
+            "mean": 0.6983739837398374,
+            "std": 0.00829108863998825
+          },
+          "roc_auc": {
+            "mean": 0.7509056054997355,
+            "std": 0.01306488242402828
+          },
+          "brier": {
+            "mean": 0.21134536323388145,
+            "std": 0.006466801007768669
+          }
+        },
+        "established": {
+          "n": 2145,
+          "seeds": 5,
+          "log_loss": {
+            "mean": 0.4954000373596238,
+            "std": 0.0023932353811379104
+          },
+          "accuracy": {
+            "mean": 0.7651282051282051,
+            "std": 0.0035797396401776394
+          },
+          "roc_auc": {
+            "mean": 0.8418346872348417,
+            "std": 0.0024555460553636783
+          },
+          "brier": {
+            "mean": 0.16247471940802938,
+            "std": 0.0013144098236063718
+          }
+        },
+        "vs_best": {
+          "no_history": {
+            "better_share": 0.957,
+            "ci95": [
+              -0.21153195734837507,
+              0.010979450636075609
+            ],
+            "mean_diff": -0.0907335455125789,
+            "sessions": 12
+          },
+          "first_3_days": {
+            "better_share": 0.996,
+            "ci95": [
+              -0.04899381407092324,
+              -0.006027247747830688
+            ],
+            "mean_diff": -0.02616694568974356,
+            "sessions": 29
+          },
+          "established": {
+            "better_share": 0.8255,
+            "ci95": [
+              -0.011146524834552408,
+              0.004067176135197684
+            ],
+            "mean_diff": -0.0037419449193282824,
+            "sessions": 91
+          }
+        },
+        "is_best": {
+          "no_history": false,
+          "first_3_days": false,
+          "established": false
+        }
+      },
+      "GATv2 | GNN: player\u2013set graph | base": {
+        "model": "GATv2",
+        "architecture": "GNN: player\u2013set graph",
+        "details": [
+          "base"
+        ],
+        "seeds": 5,
+        "no_history": {
+          "n": 78,
+          "seeds": 5,
+          "log_loss": {
+            "mean": 0.7911939765791807,
+            "std": 0.03702143280633072
+          },
+          "accuracy": {
+            "mean": 0.5897435897435898,
+            "std": 0.008108404256842006
+          },
+          "roc_auc": {
+            "mean": 0.6299934080421886,
+            "std": 0.008887171810864994
+          },
+          "brier": {
+            "mean": 0.27067376804815624,
+            "std": 0.007307016908631762
+          }
+        },
+        "first_3_days": {
+          "n": 246,
+          "seeds": 5,
+          "log_loss": {
+            "mean": 0.6266352885457934,
+            "std": 0.029122664680946323
+          },
+          "accuracy": {
+            "mean": 0.6878048780487804,
+            "std": 0.013457679152233202
+          },
+          "roc_auc": {
+            "mean": 0.7488167636171338,
+            "std": 0.013850005723033694
+          },
+          "brier": {
+            "mean": 0.21141865267902324,
+            "std": 0.007565939909864495
+          }
+        },
+        "established": {
+          "n": 2145,
+          "seeds": 5,
+          "log_loss": {
+            "mean": 0.4973102261802258,
+            "std": 0.0024921664364629306
+          },
+          "accuracy": {
+            "mean": 0.7613986013986014,
+            "std": 0.0025602853552906058
+          },
+          "roc_auc": {
+            "mean": 0.8391887545033454,
+            "std": 0.0019670735936293316
+          },
+          "brier": {
+            "mean": 0.1638557130228008,
+            "std": 0.0009072760399843389
+          }
+        },
+        "vs_best": {
+          "no_history": {
+            "better_share": 0.96725,
+            "ci95": [
+              -0.20900778011014856,
+              0.005193520923080342
+            ],
+            "mean_diff": -0.08971996395209834,
+            "sessions": 12
+          },
+          "first_3_days": {
+            "better_share": 0.929,
+            "ci95": [
+              -0.054870209207766536,
+              0.007434451790914871
+            ],
+            "mean_diff": -0.02241750930336681,
+            "sessions": 29
+          },
+          "established": {
+            "better_share": 0.90575,
+            "ci95": [
+              -0.01329181373030035,
+              0.002795388601182965
+            ],
+            "mean_diff": -0.005652133739930251,
+            "sessions": 91
+          }
+        },
+        "is_best": {
+          "no_history": false,
+          "first_3_days": false,
+          "established": false
+        }
+      },
+      "R-GCN | GNN: player\u2013set graph | + NTRP + weather": {
+        "model": "R-GCN",
+        "architecture": "GNN: player\u2013set graph",
+        "details": [
+          "+ NTRP + weather"
+        ],
+        "seeds": 5,
+        "no_history": {
+          "n": 78,
+          "seeds": 5,
+          "log_loss": {
+            "mean": 0.7826007932630081,
+            "std": 0.0487753889862248
+          },
+          "accuracy": {
+            "mean": 0.6076923076923078,
+            "std": 0.03202563076101742
+          },
+          "roc_auc": {
+            "mean": 0.636058009228741,
+            "std": 0.0068327797072379225
+          },
+          "brier": {
+            "mean": 0.26480098386242495,
+            "std": 0.005292052607188668
+          }
+        },
+        "first_3_days": {
+          "n": 246,
+          "seeds": 5,
+          "log_loss": {
+            "mean": 0.6398076350757229,
+            "std": 0.06133707501669865
+          },
+          "accuracy": {
+            "mean": 0.6813008130081301,
+            "std": 0.013008130081300816
+          },
+          "roc_auc": {
+            "mean": 0.7497686409307244,
+            "std": 0.02077527780181819
+          },
+          "brier": {
+            "mean": 0.21389806479705728,
+            "std": 0.012204113833905092
+          }
+        },
+        "established": {
+          "n": 2145,
+          "seeds": 5,
+          "log_loss": {
+            "mean": 0.5000989032493565,
+            "std": 0.010590952429374727
+          },
+          "accuracy": {
+            "mean": 0.7569230769230769,
+            "std": 0.008674836997380305
+          },
+          "roc_auc": {
+            "mean": 0.8391050340098204,
+            "std": 0.0065972714564907385
+          },
+          "brier": {
+            "mean": 0.1641154532742981,
+            "std": 0.003991845250609623
+          }
+        },
+        "vs_best": {
+          "no_history": {
+            "better_share": 0.9145,
+            "ci95": [
+              -0.19939075329700484,
+              0.03383136629600681
+            ],
+            "mean_diff": -0.08112678063592589,
+            "sessions": 12
+          },
+          "first_3_days": {
+            "better_share": 0.99975,
+            "ci95": [
+              -0.0572996401252394,
+              -0.014947334654830783
+            ],
+            "mean_diff": -0.03558985583329639,
+            "sessions": 29
+          },
+          "established": {
+            "better_share": 0.9785,
+            "ci95": [
+              -0.016419722912545863,
+              -0.0003373424923697861
+            ],
+            "mean_diff": -0.008440810809060976,
+            "sessions": 91
+          }
+        },
+        "is_best": {
+          "no_history": false,
+          "first_3_days": false,
+          "established": false
+        }
+      },
+      "GraphSAGE | GNN: player\u2013set graph | + NTRP + weather": {
+        "model": "GraphSAGE",
+        "architecture": "GNN: player\u2013set graph",
+        "details": [
+          "+ NTRP + weather"
+        ],
+        "seeds": 5,
+        "no_history": {
+          "n": 78,
+          "seeds": 5,
+          "log_loss": {
+            "mean": 0.7513431204239629,
+            "std": 0.019300475334022654
+          },
+          "accuracy": {
+            "mean": 0.5846153846153846,
+            "std": 0.026399051643556402
+          },
+          "roc_auc": {
+            "mean": 0.6477916941331576,
+            "std": 0.007427589200265444
+          },
+          "brier": {
+            "mean": 0.2624781004985951,
+            "std": 0.004791191289857603
+          }
+        },
+        "first_3_days": {
+          "n": 246,
+          "seeds": 5,
+          "log_loss": {
+            "mean": 0.6359332707008957,
+            "std": 0.029137874619394603
+          },
+          "accuracy": {
+            "mean": 0.6658536585365853,
+            "std": 0.003041997875425979
+          },
+          "roc_auc": {
+            "mean": 0.7404878371232153,
+            "std": 0.014818343358543535
+          },
+          "brier": {
+            "mean": 0.21683297684543096,
+            "std": 0.00897083117664907
+          }
+        },
+        "established": {
+          "n": 2145,
+          "seeds": 5,
+          "log_loss": {
+            "mean": 0.49886629483058076,
+            "std": 0.003019658208559934
+          },
+          "accuracy": {
+            "mean": 0.7596270396270397,
+            "std": 0.0034080497682977997
+          },
+          "roc_auc": {
+            "mean": 0.8384015384401385,
+            "std": 0.0016697455639225378
+          },
+          "brier": {
+            "mean": 0.16426057004323003,
+            "std": 0.0009918441762521465
+          }
+        },
+        "vs_best": {
+          "no_history": {
+            "better_share": 0.86175,
+            "ci95": [
+              -0.13690780141656683,
+              0.044401706328453874
+            ],
+            "mean_diff": -0.049869107796880516,
+            "sessions": 12
+          },
+          "first_3_days": {
+            "better_share": 0.9515,
+            "ci95": [
+              -0.07030004665420826,
+              0.0060589173196242425
+            ],
+            "mean_diff": -0.03171549145846903,
+            "sessions": 29
+          },
+          "established": {
+            "better_share": 0.94725,
+            "ci95": [
+              -0.015674949989393765,
+              0.0014941267765811725
+            ],
+            "mean_diff": -0.007208202390285267,
+            "sessions": 91
+          }
+        },
+        "is_best": {
+          "no_history": false,
+          "first_3_days": false,
+          "established": false
+        }
+      },
+      "GATv2 | GNN: player\u2013set graph | + NTRP + weather": {
+        "model": "GATv2",
+        "architecture": "GNN: player\u2013set graph",
+        "details": [
+          "+ NTRP + weather"
+        ],
+        "seeds": 5,
+        "no_history": {
+          "n": 78,
+          "seeds": 5,
+          "log_loss": {
+            "mean": 0.7481965716067035,
+            "std": 0.0378178313562505
+          },
+          "accuracy": {
+            "mean": 0.6000000000000001,
+            "std": 0.012561485860426564
+          },
+          "roc_auc": {
+            "mean": 0.6580751483190508,
+            "std": 0.01287306578640384
+          },
+          "brier": {
+            "mean": 0.2574425354948315,
+            "std": 0.008461235882390544
+          }
+        },
+        "first_3_days": {
+          "n": 246,
+          "seeds": 5,
+          "log_loss": {
+            "mean": 0.6344477971245708,
+            "std": 0.03390774943265135
+          },
+          "accuracy": {
+            "mean": 0.6731707317073171,
+            "std": 0.016780298732154728
+          },
+          "roc_auc": {
+            "mean": 0.7435153358011635,
+            "std": 0.019524722716000458
+          },
+          "brier": {
+            "mean": 0.21517831489734998,
+            "std": 0.009760013211861807
+          }
+        },
+        "established": {
+          "n": 2145,
+          "seeds": 5,
+          "log_loss": {
+            "mean": 0.5017735982415676,
+            "std": 0.0049377489040024125
+          },
+          "accuracy": {
+            "mean": 0.7573892773892774,
+            "std": 0.005536608984355631
+          },
+          "roc_auc": {
+            "mean": 0.8346978411762251,
+            "std": 0.003884683211241325
+          },
+          "brier": {
+            "mean": 0.16600229664695565,
+            "std": 0.0019666356893305215
+          }
+        },
+        "vs_best": {
+          "no_history": {
+            "better_share": 0.8045,
+            "ci95": [
+              -0.15405266894811723,
+              0.06215731661199294
+            ],
+            "mean_diff": -0.046722558979621236,
+            "sessions": 12
+          },
+          "first_3_days": {
+            "better_share": 0.913,
+            "ci95": [
+              -0.07672922549442607,
+              0.01285192267144053
+            ],
+            "mean_diff": -0.03023001788214431,
+            "sessions": 29
+          },
+          "established": {
+            "better_share": 0.98375,
+            "ci95": [
+              -0.01896426074651025,
+              -0.0008741278995083079
+            ],
+            "mean_diff": -0.01011550580127209,
+            "sessions": 91
+          }
+        },
+        "is_best": {
+          "no_history": false,
+          "first_3_days": false,
+          "established": false
+        }
+      }
+    },
+    "2": {
+      "Logistic regression (multinomial) | Baseline | 14-class score | + NTRP + weather": {
+        "model": "Logistic regression (multinomial)",
+        "architecture": "Baseline",
+        "details": [
+          "14-class score",
+          "+ NTRP + weather"
+        ],
+        "seeds": 1,
+        "no_history": {
+          "n": 78,
+          "seeds": 1,
+          "mae_score": {
+            "mean": 1.7131310548679506,
+            "std": null
+          },
+          "mae_team_a_games": {
+            "mean": 1.828236752845748,
+            "std": null
+          },
+          "mae_team_b_games": {
+            "mean": 1.5980253568901541,
+            "std": null
+          },
+          "a_games_spearman": {
+            "mean": 0.2038572348866655,
+            "std": null
+          },
+          "winner_accuracy": {
+            "mean": 0.5897435897435898,
+            "std": null
+          },
+          "winner_auc": {
+            "mean": 0.6437046802900461,
+            "std": null
+          },
+          "win_log_loss": {
+            "mean": 0.7092533478627391,
+            "std": null
+          }
+        },
+        "first_3_days": {
+          "n": 246,
+          "seeds": 1,
+          "mae_score": {
+            "mean": 1.5985477937941708,
+            "std": null
+          },
+          "mae_team_a_games": {
+            "mean": 1.6540447250193273,
+            "std": null
+          },
+          "mae_team_b_games": {
+            "mean": 1.5430508625690147,
+            "std": null
+          },
+          "a_games_spearman": {
+            "mean": 0.325438759273029,
+            "std": null
+          },
+          "winner_accuracy": {
+            "mean": 0.6382113821138211,
+            "std": null
+          },
+          "winner_auc": {
+            "mean": 0.7027696985721841,
+            "std": null
+          },
+          "win_log_loss": {
+            "mean": 0.6445321183658399,
+            "std": null
+          }
+        },
+        "established": {
+          "n": 2145,
+          "seeds": 1,
+          "mae_score": {
+            "mean": 1.3865514852929335,
+            "std": null
+          },
+          "mae_team_a_games": {
+            "mean": 1.4054939976299272,
+            "std": null
+          },
+          "mae_team_b_games": {
+            "mean": 1.3676089729559393,
+            "std": null
+          },
+          "a_games_spearman": {
+            "mean": 0.5114438887553299,
+            "std": null
+          },
+          "winner_accuracy": {
+            "mean": 0.73006993006993,
+            "std": null
+          },
+          "winner_auc": {
+            "mean": 0.8125304280090693,
+            "std": null
+          },
+          "win_log_loss": {
+            "mean": 0.5288288096653055,
+            "std": null
+          }
+        },
+        "vs_best": {
+          "no_history": {
+            "better_share": 0.99,
+            "ci95": [
+              -0.16354820918208396,
+              -0.015989373954038426
+            ],
+            "mean_diff": -0.082429536327641,
+            "sessions": 12
+          },
+          "first_3_days": {
+            "better_share": 0.99975,
+            "ci95": [
+              -0.18962867728209823,
+              -0.05282962306219113
+            ],
+            "mean_diff": -0.11746153184142522,
+            "sessions": 29
+          },
+          "established": {
+            "better_share": 1.0,
+            "ci95": [
+              -0.15860640677662047,
+              -0.114700453878208
+            ],
+            "mean_diff": -0.1360780830162091,
+            "sessions": 91
+          }
+        },
+        "is_best": {
+          "no_history": false,
+          "first_3_days": false,
+          "established": false
+        }
+      },
+      "XGBoost | Baseline | 14-class score | + NTRP + weather": {
+        "model": "XGBoost",
+        "architecture": "Baseline",
+        "details": [
+          "14-class score",
+          "+ NTRP + weather"
+        ],
+        "seeds": 1,
+        "no_history": {
+          "n": 78,
+          "seeds": 1,
+          "mae_score": {
+            "mean": 1.7121438030810214,
+            "std": null
+          },
+          "mae_team_a_games": {
+            "mean": 1.8237642631149635,
+            "std": null
+          },
+          "mae_team_b_games": {
+            "mean": 1.6005233430470793,
+            "std": null
+          },
+          "a_games_spearman": {
+            "mean": 0.19796766648487568,
+            "std": null
+          },
+          "winner_accuracy": {
+            "mean": 0.6282051282051282,
+            "std": null
+          },
+          "winner_auc": {
+            "mean": 0.6601845748187212,
+            "std": null
+          },
+          "win_log_loss": {
+            "mean": 0.6587668632387291,
+            "std": null
+          }
+        },
+        "first_3_days": {
+          "n": 246,
+          "seeds": 1,
+          "mae_score": {
+            "mean": 1.5953447294773584,
+            "std": null
+          },
+          "mae_team_a_games": {
+            "mean": 1.6570849862154124,
+            "std": null
+          },
+          "mae_team_b_games": {
+            "mean": 1.533604472739304,
+            "std": null
+          },
+          "a_games_spearman": {
+            "mean": 0.356269781570799,
+            "std": null
+          },
+          "winner_accuracy": {
+            "mean": 0.6788617886178862,
+            "std": null
+          },
+          "winner_auc": {
+            "mean": 0.7278225806451613,
+            "std": null
+          },
+          "win_log_loss": {
+            "mean": 0.6053358654721378,
+            "std": null
+          }
+        },
+        "established": {
+          "n": 2145,
+          "seeds": 1,
+          "mae_score": {
+            "mean": 1.4226841175053837,
+            "std": null
+          },
+          "mae_team_a_games": {
+            "mean": 1.449375320649717,
+            "std": null
+          },
+          "mae_team_b_games": {
+            "mean": 1.3959929143610506,
+            "std": null
+          },
+          "a_games_spearman": {
+            "mean": 0.509361088977704,
+            "std": null
+          },
+          "winner_accuracy": {
+            "mean": 0.737062937062937,
+            "std": null
+          },
+          "winner_auc": {
+            "mean": 0.8137101653892699,
+            "std": null
+          },
+          "win_log_loss": {
+            "mean": 0.5378184408010118,
+            "std": null
+          }
+        },
+        "vs_best": {
+          "no_history": {
+            "better_share": 0.90125,
+            "ci95": [
+              -0.19478942761161241,
+              0.04766292124458318
+            ],
+            "mean_diff": -0.08144228454071162,
+            "sessions": 12
+          },
+          "first_3_days": {
+            "better_share": 0.9985,
+            "ci95": [
+              -0.18740059963830566,
+              -0.04096165969220229
+            ],
+            "mean_diff": -0.11425846752461265,
+            "sessions": 29
+          },
+          "established": {
+            "better_share": 1.0,
+            "ci95": [
+              -0.19384900513334002,
+              -0.15134932342701468
+            ],
+            "mean_diff": -0.17221071522865963,
+            "sessions": 91
+          }
+        },
+        "is_best": {
+          "no_history": false,
+          "first_3_days": false,
+          "established": false
+        }
+      },
+      "R-GCN | GNN: player graph | 14-class score | base": {
+        "model": "R-GCN",
+        "architecture": "GNN: player graph",
+        "details": [
+          "14-class score",
+          "base"
+        ],
+        "seeds": 5,
+        "no_history": {
+          "n": 78,
+          "seeds": 5,
+          "mae_score": {
+            "mean": 1.7763309758386736,
+            "std": 0.04302009036587928
+          },
+          "mae_team_a_games": {
+            "mean": 1.9220134645563658,
+            "std": 0.04421808571902022
+          },
+          "mae_team_b_games": {
+            "mean": 1.6306484871209808,
+            "std": 0.07008125849846182
+          },
+          "a_games_spearman": {
+            "mean": 0.13201643866861199,
+            "std": 0.019784684456708643
+          },
+          "winner_accuracy": {
+            "mean": 0.5641025641025641,
+            "std": 0.026892534568465434
+          },
+          "winner_auc": {
+            "mean": 0.5987475280158205,
+            "std": 0.018553287469745328
+          },
+          "win_log_loss": {
+            "mean": 0.8468370594005654,
+            "std": 0.05183598460709082
+          }
+        },
+        "first_3_days": {
+          "n": 246,
+          "seeds": 5,
+          "mae_score": {
+            "mean": 1.5449117886248556,
+            "std": 0.029452608915295508
+          },
+          "mae_team_a_games": {
+            "mean": 1.598056849016974,
+            "std": 0.025582900246377643
+          },
+          "mae_team_b_games": {
+            "mean": 1.491766728232737,
+            "std": 0.035026921757948165
+          },
+          "a_games_spearman": {
+            "mean": 0.34807577159338676,
+            "std": 0.01542063159618982
+          },
+          "winner_accuracy": {
+            "mean": 0.6666666666666666,
+            "std": 0.02104419366755251
+          },
+          "winner_auc": {
+            "mean": 0.723697778952935,
+            "std": 0.014968382619922819
+          },
+          "win_log_loss": {
+            "mean": 0.6632729646917518,
+            "std": 0.01780713925767665
+          }
+        },
+        "established": {
+          "n": 2145,
+          "seeds": 5,
+          "mae_score": {
+            "mean": 1.278885914698258,
+            "std": 0.027385259368688287
+          },
+          "mae_team_a_games": {
+            "mean": 1.29727264196646,
+            "std": 0.030007663110170998
+          },
+          "mae_team_b_games": {
+            "mean": 1.260499187430056,
+            "std": 0.02488605372153192
+          },
+          "a_games_spearman": {
+            "mean": 0.5394088926904382,
+            "std": 0.014126512933339492
+          },
+          "winner_accuracy": {
+            "mean": 0.7587878787878788,
+            "std": 0.006570615544036493
+          },
+          "winner_auc": {
+            "mean": 0.8388174458555312,
+            "std": 0.008947205083202193
+          },
+          "win_log_loss": {
+            "mean": 0.4978880872570297,
+            "std": 0.01127304919361588
+          }
+        },
+        "vs_best": {
+          "no_history": {
+            "better_share": 0.99975,
+            "ci95": [
+              -0.24656123266445107,
+              -0.0494624030785098
+            ],
+            "mean_diff": -0.14562945729836338,
+            "sessions": 12
+          },
+          "first_3_days": {
+            "better_share": 0.98225,
+            "ci95": [
+              -0.12520173325178158,
+              -0.004810164590625742
+            ],
+            "mean_diff": -0.06382552667210993,
+            "sessions": 29
+          },
+          "established": {
+            "better_share": 1.0,
+            "ci95": [
+              -0.036514962481412144,
+              -0.021307576802613998
+            ],
+            "mean_diff": -0.028412512421533687,
+            "sessions": 91
+          }
+        },
+        "is_best": {
+          "no_history": false,
+          "first_3_days": false,
+          "established": false
+        }
+      },
+      "GraphSAGE | GNN: player graph | 14-class score | base": {
+        "model": "GraphSAGE",
+        "architecture": "GNN: player graph",
+        "details": [
+          "14-class score",
+          "base"
+        ],
+        "seeds": 5,
+        "no_history": {
+          "n": 78,
+          "seeds": 5,
+          "mae_score": {
+            "mean": 1.7363431712088313,
+            "std": 0.015516760463543168
+          },
+          "mae_team_a_games": {
+            "mean": 1.9277021873287967,
+            "std": 0.03736694632311958
+          },
+          "mae_team_b_games": {
+            "mean": 1.544984155088866,
+            "std": 0.025405508746365647
+          },
+          "a_games_spearman": {
+            "mean": 0.1194472952322346,
+            "std": 0.031042462460545105
+          },
+          "winner_accuracy": {
+            "mean": 0.5897435897435896,
+            "std": 0.014044168141158097
+          },
+          "winner_auc": {
+            "mean": 0.6322346736980884,
+            "std": 0.0175331208076841
+          },
+          "win_log_loss": {
+            "mean": 0.7806029398073202,
+            "std": 0.027627257947969087
+          }
+        },
+        "first_3_days": {
+          "n": 246,
+          "seeds": 5,
+          "mae_score": {
+            "mean": 1.5300585754095122,
+            "std": 0.024038863809637157
+          },
+          "mae_team_a_games": {
+            "mean": 1.5995925607815606,
+            "std": 0.028711201037615864
+          },
+          "mae_team_b_games": {
+            "mean": 1.4605245900374644,
+            "std": 0.02142359286511175
+          },
+          "a_games_spearman": {
+            "mean": 0.3426314785198761,
+            "std": 0.016935068455199112
+          },
+          "winner_accuracy": {
+            "mean": 0.6609756097560975,
+            "std": 0.01512282539653518
+          },
+          "winner_auc": {
+            "mean": 0.7271351136964568,
+            "std": 0.011307183953522634
+          },
+          "win_log_loss": {
+            "mean": 0.6466826176582543,
+            "std": 0.011536586891308409
+          }
+        },
+        "established": {
+          "n": 2145,
+          "seeds": 5,
+          "mae_score": {
+            "mean": 1.2862342806490044,
+            "std": 0.01721659942363391
+          },
+          "mae_team_a_games": {
+            "mean": 1.3042427555605078,
+            "std": 0.01565232735456528
+          },
+          "mae_team_b_games": {
+            "mean": 1.2682258057375007,
+            "std": 0.018910021470891516
+          },
+          "a_games_spearman": {
+            "mean": 0.5413992836993493,
+            "std": 0.003899204339629409
+          },
+          "winner_accuracy": {
+            "mean": 0.755058275058275,
+            "std": 0.0028065113180964817
+          },
+          "winner_auc": {
+            "mean": 0.8371232143105536,
+            "std": 0.0033722080795584634
+          },
+          "win_log_loss": {
+            "mean": 0.4971428591350854,
+            "std": 0.00419813604141455
+          }
+        },
+        "vs_best": {
+          "no_history": {
+            "better_share": 0.92825,
+            "ci95": [
+              -0.24349286971799886,
+              0.037449707348262515
+            ],
+            "mean_diff": -0.10564165266852144,
+            "sessions": 12
+          },
+          "first_3_days": {
+            "better_share": 0.933,
+            "ci95": [
+              -0.11057478751949866,
+              0.013767858710010105
+            ],
+            "mean_diff": -0.04897231345676682,
+            "sessions": 29
+          },
+          "established": {
+            "better_share": 1.0,
+            "ci95": [
+              -0.0450682842901709,
+              -0.026587719548793808
+            ],
+            "mean_diff": -0.03576087837228015,
+            "sessions": 91
+          }
+        },
+        "is_best": {
+          "no_history": false,
+          "first_3_days": false,
+          "established": false
+        }
+      },
+      "R-GCN (concat decoder) | GNN: player graph | 14-class score | base": {
+        "model": "R-GCN (concat decoder)",
+        "architecture": "GNN: player graph",
+        "details": [
+          "14-class score",
+          "base"
+        ],
+        "seeds": 5,
+        "no_history": {
+          "n": 78,
+          "seeds": 5,
+          "mae_score": {
+            "mean": 1.7760250814124514,
+            "std": 0.015082185094823078
+          },
+          "mae_team_a_games": {
+            "mean": 1.9479461776875049,
+            "std": 0.029467090281882897
+          },
+          "mae_team_b_games": {
+            "mean": 1.6041039851373984,
+            "std": 0.03568945976578122
+          },
+          "a_games_spearman": {
+            "mean": 0.0982445521316779,
+            "std": 0.009464421016292662
+          },
+          "winner_accuracy": {
+            "mean": 0.5769230769230769,
+            "std": 0.025641025641025664
+          },
+          "winner_auc": {
+            "mean": 0.5996704021094266,
+            "std": 0.016229608974000453
+          },
+          "win_log_loss": {
+            "mean": 0.8870240657051,
+            "std": 0.03796690074344077
+          }
+        },
+        "first_3_days": {
+          "n": 246,
+          "seeds": 5,
+          "mae_score": {
+            "mean": 1.522983238264084,
+            "std": 0.01079615480414737
+          },
+          "mae_team_a_games": {
+            "mean": 1.5763340198733282,
+            "std": 0.016352735629475805
+          },
+          "mae_team_b_games": {
+            "mean": 1.4696324566548395,
+            "std": 0.009504191334939653
+          },
+          "a_games_spearman": {
+            "mean": 0.35656769254275095,
+            "std": 0.012921478272943637
+          },
+          "winner_accuracy": {
+            "mean": 0.667479674796748,
+            "std": 0.01551120652710481
+          },
+          "winner_auc": {
+            "mean": 0.7236977789529349,
+            "std": 0.008931201312153187
+          },
+          "win_log_loss": {
+            "mean": 0.6829782486042066,
+            "std": 0.021832579694701846
+          }
+        },
+        "established": {
+          "n": 2145,
+          "seeds": 5,
+          "mae_score": {
+            "mean": 1.2597404281794697,
+            "std": 0.004280764734046183
+          },
+          "mae_team_a_games": {
+            "mean": 1.274415085558548,
+            "std": 0.004508062372151015
+          },
+          "mae_team_b_games": {
+            "mean": 1.245065770800391,
+            "std": 0.004565059801840813
+          },
+          "a_games_spearman": {
+            "mean": 0.5466098530030528,
+            "std": 0.0020440489612364968
+          },
+          "winner_accuracy": {
+            "mean": 0.7623310023310024,
+            "std": 0.003722604154345388
+          },
+          "winner_auc": {
+            "mean": 0.8419197117858982,
+            "std": 0.0026552468100313705
+          },
+          "win_log_loss": {
+            "mean": 0.4947425222331729,
+            "std": 0.005365752517084941
+          }
+        },
+        "vs_best": {
+          "no_history": {
+            "better_share": 0.99125,
+            "ci95": [
+              -0.3112966211778465,
+              -0.018894831658066304
+            ],
+            "mean_diff": -0.1453235628721417,
+            "sessions": 12
+          },
+          "first_3_days": {
+            "better_share": 0.872,
+            "ci95": [
+              -0.11382430005665596,
+              0.029925763102710112
+            ],
+            "mean_diff": -0.041896976311338256,
+            "sessions": 29
+          },
+          "established": {
+            "better_share": 1.0,
+            "ci95": [
+              -0.014246881093521246,
+              -0.00431579530184189
+            ],
+            "mean_diff": -0.00926702590274542,
+            "sessions": 91
+          }
+        },
+        "is_best": {
+          "no_history": false,
+          "first_3_days": false,
+          "established": false
+        }
+      },
+      "GraphSAGE (concat decoder) | GNN: player graph | 14-class score | base": {
+        "model": "GraphSAGE (concat decoder)",
+        "architecture": "GNN: player graph",
+        "details": [
+          "14-class score",
+          "base"
+        ],
+        "seeds": 5,
+        "no_history": {
+          "n": 78,
+          "seeds": 5,
+          "mae_score": {
+            "mean": 1.7794601469769895,
+            "std": 0.05124688286532159
+          },
+          "mae_team_a_games": {
+            "mean": 1.9694438552780738,
+            "std": 0.05501643834890343
+          },
+          "mae_team_b_games": {
+            "mean": 1.5894764386759048,
+            "std": 0.05932445908329809
+          },
+          "a_games_spearman": {
+            "mean": 0.07376697372112678,
+            "std": 0.02978379443140925
+          },
+          "winner_accuracy": {
+            "mean": 0.5769230769230769,
+            "std": 0.02293403053845935
+          },
+          "winner_auc": {
+            "mean": 0.6074489123269611,
+            "std": 0.02528082426956943
+          },
+          "win_log_loss": {
+            "mean": 0.8123097284394735,
+            "std": 0.038449488376230974
+          }
+        },
+        "first_3_days": {
+          "n": 246,
+          "seeds": 5,
+          "mae_score": {
+            "mean": 1.5661018743236235,
+            "std": 0.031848893136431494
+          },
+          "mae_team_a_games": {
+            "mean": 1.6302341328484258,
+            "std": 0.032142030696071945
+          },
+          "mae_team_b_games": {
+            "mean": 1.5019696157988212,
+            "std": 0.03527619612587703
+          },
+          "a_games_spearman": {
+            "mean": 0.3160555615686522,
+            "std": 0.013360716549783642
+          },
+          "winner_accuracy": {
+            "mean": 0.6292682926829268,
+            "std": 0.01843216918496688
+          },
+          "winner_auc": {
+            "mean": 0.7027035959809624,
+            "std": 0.015063966924761292
+          },
+          "win_log_loss": {
+            "mean": 0.6733019345448881,
+            "std": 0.02047613802492908
+          }
+        },
+        "established": {
+          "n": 2145,
+          "seeds": 5,
+          "mae_score": {
+            "mean": 1.2921962329293226,
+            "std": 0.01750582561545967
+          },
+          "mae_team_a_games": {
+            "mean": 1.3071926814033656,
+            "std": 0.015195367336887608
+          },
+          "mae_team_b_games": {
+            "mean": 1.2771997844552798,
+            "std": 0.0203112336579101
+          },
+          "a_games_spearman": {
+            "mean": 0.5346407206571435,
+            "std": 0.006169530180347626
+          },
+          "winner_accuracy": {
+            "mean": 0.7504895104895105,
+            "std": 0.004173991475170026
+          },
+          "winner_auc": {
+            "mean": 0.831892726488712,
+            "std": 0.004272230487834385
+          },
+          "win_log_loss": {
+            "mean": 0.5032069257139764,
+            "std": 0.004906635897893551
+          }
+        },
+        "vs_best": {
+          "no_history": {
+            "better_share": 0.99075,
+            "ci95": [
+              -0.2977630919420093,
+              -0.026437458631907454
+            ],
+            "mean_diff": -0.14875862843667934,
+            "sessions": 12
+          },
+          "first_3_days": {
+            "better_share": 0.99625,
+            "ci95": [
+              -0.1397367332124988,
+              -0.026448573564453515
+            ],
+            "mean_diff": -0.08501561237087782,
+            "sessions": 29
+          },
+          "established": {
+            "better_share": 1.0,
+            "ci95": [
+              -0.054210444678246386,
+              -0.029702164765035507
+            ],
+            "mean_diff": -0.04172283065259848,
+            "sessions": 91
+          }
+        },
+        "is_best": {
+          "no_history": false,
+          "first_3_days": false,
+          "established": false
+        }
+      },
+      "R-GCN (mean decoder) | GNN: player graph | 14-class score | base": {
+        "model": "R-GCN (mean decoder)",
+        "architecture": "GNN: player graph",
+        "details": [
+          "14-class score",
+          "base"
+        ],
+        "seeds": 5,
+        "no_history": {
+          "n": 78,
+          "seeds": 5,
+          "mae_score": {
+            "mean": 1.7435064115548626,
+            "std": 0.02589792953983201
+          },
+          "mae_team_a_games": {
+            "mean": 1.941383685751274,
+            "std": 0.027511717003647067
+          },
+          "mae_team_b_games": {
+            "mean": 1.545629137358451,
+            "std": 0.032407809924326327
+          },
+          "a_games_spearman": {
+            "mean": 0.13000828686503035,
+            "std": 0.009111233778135924
+          },
+          "winner_accuracy": {
+            "mean": 0.5846153846153845,
+            "std": 0.01307440900921227
+          },
+          "winner_auc": {
+            "mean": 0.6261700725115359,
+            "std": 0.012914854999349731
+          },
+          "win_log_loss": {
+            "mean": 0.8279929428930897,
+            "std": 0.020481406479554935
+          }
+        },
+        "first_3_days": {
+          "n": 246,
+          "seeds": 5,
+          "mae_score": {
+            "mean": 1.5138496788386901,
+            "std": 0.009364748393422322
+          },
+          "mae_team_a_games": {
+            "mean": 1.5780525294126644,
+            "std": 0.01549915134045276
+          },
+          "mae_team_b_games": {
+            "mean": 1.4496468282647164,
+            "std": 0.006454148870452713
+          },
+          "a_games_spearman": {
+            "mean": 0.3567896935138616,
+            "std": 0.009583789978405276
+          },
+          "winner_accuracy": {
+            "mean": 0.6609756097560975,
+            "std": 0.011382113821138193
+          },
+          "winner_auc": {
+            "mean": 0.7313524590163935,
+            "std": 0.003956801944351185
+          },
+          "win_log_loss": {
+            "mean": 0.6707029250770706,
+            "std": 0.006714897524489592
+          }
+        },
+        "established": {
+          "n": 2145,
+          "seeds": 5,
+          "mae_score": {
+            "mean": 1.250473402276724,
+            "std": 0.0035699944446328114
+          },
+          "mae_team_a_games": {
+            "mean": 1.2641233424999363,
+            "std": 0.003377609809042697
+          },
+          "mae_team_b_games": {
+            "mean": 1.236823462053512,
+            "std": 0.004292954779679518
+          },
+          "a_games_spearman": {
+            "mean": 0.5503485865120297,
+            "std": 0.002620047072350944
+          },
+          "winner_accuracy": {
+            "mean": 0.7633566433566432,
+            "std": 0.0010873569967077656
+          },
+          "winner_auc": {
+            "mean": 0.8444035066976395,
+            "std": 0.0023202126343343107
+          },
+          "win_log_loss": {
+            "mean": 0.49104289766758863,
+            "std": 0.00448780622910689
+          }
+        },
+        "vs_best": {
+          "no_history": {
+            "better_share": 0.97825,
+            "ci95": [
+              -0.22384997959319178,
+              -0.004020189807929486
+            ],
+            "mean_diff": -0.11280489301455254,
+            "sessions": 12
+          },
+          "first_3_days": {
+            "better_share": 0.8645,
+            "ci95": [
+              -0.09033445582599124,
+              0.02466543426858407
+            ],
+            "mean_diff": -0.03276341688594473,
+            "sessions": 29
+          },
+          "established": null
+        },
+        "is_best": {
+          "no_history": false,
+          "first_3_days": false,
+          "established": true
+        }
+      },
+      "GraphSAGE (mean decoder) | GNN: player graph | 14-class score | base": {
+        "model": "GraphSAGE (mean decoder)",
+        "architecture": "GNN: player graph",
+        "details": [
+          "14-class score",
+          "base"
+        ],
+        "seeds": 5,
+        "no_history": {
+          "n": 78,
+          "seeds": 5,
+          "mae_score": {
+            "mean": 1.774397385229755,
+            "std": 0.09245838594250555
+          },
+          "mae_team_a_games": {
+            "mean": 1.9459520695376948,
+            "std": 0.07654952112331409
+          },
+          "mae_team_b_games": {
+            "mean": 1.6028427009218156,
+            "std": 0.12923753908483251
+          },
+          "a_games_spearman": {
+            "mean": 0.08357011334542715,
+            "std": 0.08204862311503598
+          },
+          "winner_accuracy": {
+            "mean": 0.5461538461538462,
+            "std": 0.07003333478844954
+          },
+          "winner_auc": {
+            "mean": 0.584640738299275,
+            "std": 0.09478547690656364
+          },
+          "win_log_loss": {
+            "mean": 0.7859095279349029,
+            "std": 0.02482840457750782
+          }
+        },
+        "first_3_days": {
+          "n": 246,
+          "seeds": 5,
+          "mae_score": {
+            "mean": 1.5987838994371097,
+            "std": 0.15179435435346025
+          },
+          "mae_team_a_games": {
+            "mean": 1.6625628190835695,
+            "std": 0.14931715571768883
+          },
+          "mae_team_b_games": {
+            "mean": 1.53500497979065,
+            "std": 0.15439208710751418
+          },
+          "a_games_spearman": {
+            "mean": 0.27049227981616364,
+            "std": 0.15056759235427128
+          },
+          "winner_accuracy": {
+            "mean": 0.6357723577235772,
+            "std": 0.03258124375530713
+          },
+          "winner_auc": {
+            "mean": 0.6886634056054998,
+            "std": 0.06828424677291732
+          },
+          "win_log_loss": {
+            "mean": 0.6674138510664661,
+            "std": 0.026161010945824813
+          }
+        },
+        "established": {
+          "n": 2145,
+          "seeds": 5,
+          "mae_score": {
+            "mean": 1.3566515839991227,
+            "std": 0.1643385759385316
+          },
+          "mae_team_a_games": {
+            "mean": 1.372595821354995,
+            "std": 0.16490238487598105
+          },
+          "mae_team_b_games": {
+            "mean": 1.3407073466432504,
+            "std": 0.16384343424564143
+          },
+          "a_games_spearman": {
+            "mean": 0.47477984036201715,
+            "std": 0.13913004601305856
+          },
+          "winner_accuracy": {
+            "mean": 0.7420979020979022,
+            "std": 0.02865733924445471
+          },
+          "winner_auc": {
+            "mean": 0.815749624431431,
+            "std": 0.04639421035404179
+          },
+          "win_log_loss": {
+            "mean": 0.5254144507609381,
+            "std": 0.0610269555193806
+          }
+        },
+        "vs_best": {
+          "no_history": {
+            "better_share": 0.99325,
+            "ci95": [
+              -0.2646570727764661,
+              -0.027340120906549324
+            ],
+            "mean_diff": -0.14369586668944512,
+            "sessions": 12
+          },
+          "first_3_days": {
+            "better_share": 0.99925,
+            "ci95": [
+              -0.1846726637814503,
+              -0.045296849304668714
+            ],
+            "mean_diff": -0.11769763748436422,
+            "sessions": 29
+          },
+          "established": {
+            "better_share": 1.0,
+            "ci95": [
+              -0.12154366586760165,
+              -0.09136366892195562
+            ],
+            "mean_diff": -0.10617818172239833,
+            "sessions": 91
+          }
+        },
+        "is_best": {
+          "no_history": false,
+          "first_3_days": false,
+          "established": false
+        }
+      },
+      "R-GCN | GNN: player\u2013set graph | 14-class score | base": {
+        "model": "R-GCN",
+        "architecture": "GNN: player\u2013set graph",
+        "details": [
+          "14-class score",
+          "base"
+        ],
+        "seeds": 5,
+        "no_history": {
+          "n": 78,
+          "seeds": 5,
+          "mae_score": {
+            "mean": 1.7240334547032758,
+            "std": 0.04178316866854922
+          },
+          "mae_team_a_games": {
+            "mean": 1.8921122978726437,
+            "std": 0.055237581778616936
+          },
+          "mae_team_b_games": {
+            "mean": 1.5559546115339078,
+            "std": 0.029924020941372337
+          },
+          "a_games_spearman": {
+            "mean": 0.15523822093419024,
+            "std": 0.039582282495839075
+          },
+          "winner_accuracy": {
+            "mean": 0.5974358974358974,
+            "std": 0.010256410256410265
+          },
+          "winner_auc": {
+            "mean": 0.6324983520105472,
+            "std": 0.012416701044663012
+          },
+          "win_log_loss": {
+            "mean": 0.788911494564014,
+            "std": 0.05740546683146765
+          }
+        },
+        "first_3_days": {
+          "n": 246,
+          "seeds": 5,
+          "mae_score": {
+            "mean": 1.4826442055481244,
+            "std": 0.03230595875698978
+          },
+          "mae_team_a_games": {
+            "mean": 1.5382018191342008,
+            "std": 0.032122750115407835
+          },
+          "mae_team_b_games": {
+            "mean": 1.4270865919620477,
+            "std": 0.03628494823803593
+          },
+          "a_games_spearman": {
+            "mean": 0.37691429937342413,
+            "std": 0.03174895218557491
+          },
+          "winner_accuracy": {
+            "mean": 0.7,
+            "std": 0.011323892908279783
+          },
+          "winner_auc": {
+            "mean": 0.7456570597567426,
+            "std": 0.018988429279499508
+          },
+          "win_log_loss": {
+            "mean": 0.6385110885326963,
+            "std": 0.04509780484135851
+          }
+        },
+        "established": {
+          "n": 2145,
+          "seeds": 5,
+          "mae_score": {
+            "mean": 1.2596164561819048,
+            "std": 0.010261377514837564
+          },
+          "mae_team_a_games": {
+            "mean": 1.2757592444115835,
+            "std": 0.009171134695257765
+          },
+          "mae_team_b_games": {
+            "mean": 1.2434736679522262,
+            "std": 0.01363001242121403
+          },
+          "a_games_spearman": {
+            "mean": 0.5449658601675516,
+            "std": 0.003921732377447897
+          },
+          "winner_accuracy": {
+            "mean": 0.7594405594405595,
+            "std": 0.0037179304498604583
+          },
+          "winner_auc": {
+            "mean": 0.8399977048587445,
+            "std": 0.0022105213277572745
+          },
+          "win_log_loss": {
+            "mean": 0.49548346494254314,
+            "std": 0.00338169401379373
+          }
+        },
+        "vs_best": {
+          "no_history": {
+            "better_share": 0.98225,
+            "ci95": [
+              -0.18073497329142094,
+              -0.005849891270191687
+            ],
+            "mean_diff": -0.09333193616296578,
+            "sessions": 12
+          },
+          "first_3_days": {
+            "better_share": 0.52625,
+            "ci95": [
+              -0.04781487618451677,
+              0.03993109358587771
+            ],
+            "mean_diff": -0.0015579435953785826,
+            "sessions": 29
+          },
+          "established": {
+            "better_share": 0.986,
+            "ci95": [
+              -0.01708545592763146,
+              -0.001173974504171073
+            ],
+            "mean_diff": -0.009143053905180542,
+            "sessions": 91
+          }
+        },
+        "is_best": {
+          "no_history": false,
+          "first_3_days": false,
+          "established": false
+        }
+      },
+      "GraphSAGE | GNN: player\u2013set graph | 14-class score | base": {
+        "model": "GraphSAGE",
+        "architecture": "GNN: player\u2013set graph",
+        "details": [
+          "14-class score",
+          "base"
+        ],
+        "seeds": 5,
+        "no_history": {
+          "n": 78,
+          "seeds": 5,
+          "mae_score": {
+            "mean": 1.6948979625074092,
+            "std": 0.027508004232545635
+          },
+          "mae_team_a_games": {
+            "mean": 1.8413755758114931,
+            "std": 0.04049817196033511
+          },
+          "mae_team_b_games": {
+            "mean": 1.5484203492033255,
+            "std": 0.021182674263447054
+          },
+          "a_games_spearman": {
+            "mean": 0.17662975477744375,
+            "std": 0.021634578385554423
+          },
+          "winner_accuracy": {
+            "mean": 0.5974358974358975,
+            "std": 0.010256410256410258
+          },
+          "winner_auc": {
+            "mean": 0.6379037574159525,
+            "std": 0.009807628167908922
+          },
+          "win_log_loss": {
+            "mean": 0.7613624409597171,
+            "std": 0.027910579045578608
+          }
+        },
+        "first_3_days": {
+          "n": 246,
+          "seeds": 5,
+          "mae_score": {
+            "mean": 1.4868220556261762,
+            "std": 0.034807755034853054
+          },
+          "mae_team_a_games": {
+            "mean": 1.5465579838414447,
+            "std": 0.036446455598200964
+          },
+          "mae_team_b_games": {
+            "mean": 1.4270861274109077,
+            "std": 0.034497333398671406
+          },
+          "a_games_spearman": {
+            "mean": 0.3729654631491333,
+            "std": 0.02002870600307697
+          },
+          "winner_accuracy": {
+            "mean": 0.6739837398373985,
+            "std": 0.016937127362601365
+          },
+          "winner_auc": {
+            "mean": 0.7438987308302485,
+            "std": 0.013168419291199681
+          },
+          "win_log_loss": {
+            "mean": 0.6254767842088207,
+            "std": 0.01911804086989036
+          }
+        },
+        "established": {
+          "n": 2145,
+          "seeds": 5,
+          "mae_score": {
+            "mean": 1.2688966482112014,
+            "std": 0.009345653425635592
+          },
+          "mae_team_a_games": {
+            "mean": 1.2857450858119854,
+            "std": 0.0077149098341442015
+          },
+          "mae_team_b_games": {
+            "mean": 1.2520482106104176,
+            "std": 0.011764892154116469
+          },
+          "a_games_spearman": {
+            "mean": 0.5400346895328856,
+            "std": 0.0032401610110579285
+          },
+          "winner_accuracy": {
+            "mean": 0.7573892773892774,
+            "std": 0.004379307623614872
+          },
+          "winner_auc": {
+            "mean": 0.8367359961608546,
+            "std": 0.0028007683256116313
+          },
+          "win_log_loss": {
+            "mean": 0.5003343058758951,
+            "std": 0.0034800707306604467
+          }
+        },
+        "vs_best": {
+          "no_history": {
+            "better_share": 0.9395,
+            "ci95": [
+              -0.1469910220007336,
+              0.016690202356524735
+            ],
+            "mean_diff": -0.06419644396709932,
+            "sessions": 12
+          },
+          "first_3_days": {
+            "better_share": 0.61525,
+            "ci95": [
+              -0.04621494264494172,
+              0.03149240474193877
+            ],
+            "mean_diff": -0.005735793673430695,
+            "sessions": 29
+          },
+          "established": {
+            "better_share": 1.0,
+            "ci95": [
+              -0.026803384911328495,
+              -0.010020307263749494
+            ],
+            "mean_diff": -0.018423245934477125,
+            "sessions": 91
+          }
+        },
+        "is_best": {
+          "no_history": false,
+          "first_3_days": false,
+          "established": false
+        }
+      },
+      "GATv2 | GNN: player\u2013set graph | 14-class score | base": {
+        "model": "GATv2",
+        "architecture": "GNN: player\u2013set graph",
+        "details": [
+          "14-class score",
+          "base"
+        ],
+        "seeds": 5,
+        "no_history": {
+          "n": 78,
+          "seeds": 5,
+          "mae_score": {
+            "mean": 1.7279914533363772,
+            "std": 0.010306903225729802
+          },
+          "mae_team_a_games": {
+            "mean": 1.875876203757842,
+            "std": 0.030863460209503576
+          },
+          "mae_team_b_games": {
+            "mean": 1.5801067029149123,
+            "std": 0.03263606955356969
+          },
+          "a_games_spearman": {
+            "mean": 0.13758265809733156,
+            "std": 0.012232546751140877
+          },
+          "winner_accuracy": {
+            "mean": 0.5846153846153845,
+            "std": 0.01307440900921227
+          },
+          "winner_auc": {
+            "mean": 0.6154911008569546,
+            "std": 0.00726193242131597
+          },
+          "win_log_loss": {
+            "mean": 0.753032417187033,
+            "std": 0.02385941215089408
+          }
+        },
+        "first_3_days": {
+          "n": 246,
+          "seeds": 5,
+          "mae_score": {
+            "mean": 1.5180389013985987,
+            "std": 0.032801301478737416
+          },
+          "mae_team_a_games": {
+            "mean": 1.575742006511327,
+            "std": 0.031648904619095454
+          },
+          "mae_team_b_games": {
+            "mean": 1.4603357962858698,
+            "std": 0.037485932639022224
+          },
+          "a_games_spearman": {
+            "mean": 0.36169387950878595,
+            "std": 0.012498905011374068
+          },
+          "winner_accuracy": {
+            "mean": 0.6772357723577237,
+            "std": 0.01638165990212183
+          },
+          "winner_auc": {
+            "mean": 0.7383196721311476,
+            "std": 0.01236047048842868
+          },
+          "win_log_loss": {
+            "mean": 0.6235968183635668,
+            "std": 0.016871960253812407
+          }
+        },
+        "established": {
+          "n": 2145,
+          "seeds": 5,
+          "mae_score": {
+            "mean": 1.2930670309452732,
+            "std": 0.035081233130378135
+          },
+          "mae_team_a_games": {
+            "mean": 1.312185627981741,
+            "std": 0.038345578489447224
+          },
+          "mae_team_b_games": {
+            "mean": 1.2739484339088054,
+            "std": 0.03206914773043773
+          },
+          "a_games_spearman": {
+            "mean": 0.5290013928529943,
+            "std": 0.019049315311101735
+          },
+          "winner_accuracy": {
+            "mean": 0.7517016317016316,
+            "std": 0.00728586465103453
+          },
+          "winner_auc": {
+            "mean": 0.8313987494957644,
+            "std": 0.010175978508160871
+          },
+          "win_log_loss": {
+            "mean": 0.506319412279763,
+            "std": 0.011751734056120783
+          }
+        },
+        "vs_best": {
+          "no_history": {
+            "better_share": 0.9835,
+            "ci95": [
+              -0.1817586787606456,
+              -0.008815374559318414
+            ],
+            "mean_diff": -0.0972899347960673,
+            "sessions": 12
+          },
+          "first_3_days": {
+            "better_share": 0.953,
+            "ci95": [
+              -0.08126160465502918,
+              0.007717834733128086
+            ],
+            "mean_diff": -0.036952639445852906,
+            "sessions": 29
+          },
+          "established": {
+            "better_share": 1.0,
+            "ci95": [
+              -0.05563693777436045,
+              -0.029870278954814034
+            ],
+            "mean_diff": -0.042593628668548954,
+            "sessions": 91
+          }
+        },
+        "is_best": {
+          "no_history": false,
+          "first_3_days": false,
+          "established": false
+        }
+      },
+      "R-GCN | GNN: player\u2013set graph | 14-class score | + NTRP + weather": {
+        "model": "R-GCN",
+        "architecture": "GNN: player\u2013set graph",
+        "details": [
+          "14-class score",
+          "+ NTRP + weather"
+        ],
+        "seeds": 5,
+        "no_history": {
+          "n": 78,
+          "seeds": 5,
+          "mae_score": {
+            "mean": 1.6715033323506472,
+            "std": 0.042861152926901555
+          },
+          "mae_team_a_games": {
+            "mean": 1.8358768395805374,
+            "std": 0.056035272738327896
+          },
+          "mae_team_b_games": {
+            "mean": 1.5071298251207572,
+            "std": 0.03307206683717218
+          },
+          "a_games_spearman": {
+            "mean": 0.1887492115951177,
+            "std": 0.04068751423211099
+          },
+          "winner_accuracy": {
+            "mean": 0.6205128205128205,
+            "std": 0.017390589700321205
+          },
+          "winner_auc": {
+            "mean": 0.6600527356624918,
+            "std": 0.016325712505422436
+          },
+          "win_log_loss": {
+            "mean": 0.7586166083717453,
+            "std": 0.040077120122129536
+          }
+        },
+        "first_3_days": {
+          "n": 246,
+          "seeds": 5,
+          "mae_score": {
+            "mean": 1.4850247531415517,
+            "std": 0.04609559203699329
+          },
+          "mae_team_a_games": {
+            "mean": 1.5521780630017914,
+            "std": 0.04619263369623807
+          },
+          "mae_team_b_games": {
+            "mean": 1.4178714432813124,
+            "std": 0.04639882491877288
+          },
+          "a_games_spearman": {
+            "mean": 0.367464861854506,
+            "std": 0.034644737956144096
+          },
+          "winner_accuracy": {
+            "mean": 0.6861788617886179,
+            "std": 0.008680551424415667
+          },
+          "winner_auc": {
+            "mean": 0.7426031200423056,
+            "std": 0.02185958221844084
+          },
+          "win_log_loss": {
+            "mean": 0.6421474331204629,
+            "std": 0.04154075064010508
+          }
+        },
+        "established": {
+          "n": 2145,
+          "seeds": 5,
+          "mae_score": {
+            "mean": 1.2697189199229357,
+            "std": 0.017282239920976324
+          },
+          "mae_team_a_games": {
+            "mean": 1.2874292821778255,
+            "std": 0.01769669087421791
+          },
+          "mae_team_b_games": {
+            "mean": 1.252008557668046,
+            "std": 0.017611496538873984
+          },
+          "a_games_spearman": {
+            "mean": 0.5396787218840924,
+            "std": 0.00863582954120672
+          },
+          "winner_accuracy": {
+            "mean": 0.7541258741258742,
+            "std": 0.00799149737518551
+          },
+          "winner_auc": {
+            "mean": 0.8365139586318175,
+            "std": 0.005588061077993374
+          },
+          "win_log_loss": {
+            "mean": 0.5000953001878905,
+            "std": 0.008119672907199595
+          }
+        },
+        "vs_best": {
+          "no_history": {
+            "better_share": 0.94925,
+            "ci95": [
+              -0.09097529018948117,
+              0.007995034983445438
+            ],
+            "mean_diff": -0.04080181381033732,
+            "sessions": 12
+          },
+          "first_3_days": {
+            "better_share": 0.60075,
+            "ci95": [
+              -0.03376150179173944,
+              0.02467853483444749
+            ],
+            "mean_diff": -0.0039384911888061674,
+            "sessions": 29
+          },
+          "established": {
+            "better_share": 1.0,
+            "ci95": [
+              -0.02793480832283293,
+              -0.010916598067155423
+            ],
+            "mean_diff": -0.019245517646211453,
+            "sessions": 91
+          }
+        },
+        "is_best": {
+          "no_history": false,
+          "first_3_days": false,
+          "established": false
+        }
+      },
+      "GraphSAGE | GNN: player\u2013set graph | 14-class score | + NTRP + weather": {
+        "model": "GraphSAGE",
+        "architecture": "GNN: player\u2013set graph",
+        "details": [
+          "14-class score",
+          "+ NTRP + weather"
+        ],
+        "seeds": 5,
+        "no_history": {
+          "n": 78,
+          "seeds": 5,
+          "mae_score": {
+            "mean": 1.6416397378788368,
+            "std": 0.020570854086626143
+          },
+          "mae_team_a_games": {
+            "mean": 1.809061321619685,
+            "std": 0.02688588064973116
+          },
+          "mae_team_b_games": {
+            "mean": 1.4742181541379882,
+            "std": 0.02344705209891534
+          },
+          "a_games_spearman": {
+            "mean": 0.20596238496529154,
+            "std": 0.02089920268828753
+          },
+          "winner_accuracy": {
+            "mean": 0.6128205128205129,
+            "std": 0.014951158704731538
+          },
+          "winner_auc": {
+            "mean": 0.667699406723797,
+            "std": 0.004925917387546322
+          },
+          "win_log_loss": {
+            "mean": 0.7315714329886791,
+            "std": 0.012268526454937242
+          }
+        },
+        "first_3_days": {
+          "n": 246,
+          "seeds": 5,
+          "mae_score": {
+            "mean": 1.4810862619527456,
+            "std": 0.014214872837427032
+          },
+          "mae_team_a_games": {
+            "mean": 1.5450410721215604,
+            "std": 0.014966148378537759
+          },
+          "mae_team_b_games": {
+            "mean": 1.4171314517839309,
+            "std": 0.018747441915886662
+          },
+          "a_games_spearman": {
+            "mean": 0.3742264015113873,
+            "std": 0.009916513054995664
+          },
+          "winner_accuracy": {
+            "mean": 0.6699186991869919,
+            "std": 0.00539288583797626
+          },
+          "winner_auc": {
+            "mean": 0.7406993654151244,
+            "std": 0.005751669991980482
+          },
+          "win_log_loss": {
+            "mean": 0.6347392456512416,
+            "std": 0.012145736912463704
+          }
+        },
+        "established": {
+          "n": 2145,
+          "seeds": 5,
+          "mae_score": {
+            "mean": 1.2711006444846078,
+            "std": 0.005390686851247938
+          },
+          "mae_team_a_games": {
+            "mean": 1.2858184534690686,
+            "std": 0.004730684836166739
+          },
+          "mae_team_b_games": {
+            "mean": 1.2563828355001472,
+            "std": 0.007865292045052274
+          },
+          "a_games_spearman": {
+            "mean": 0.540576878740235,
+            "std": 0.0024076395618444664
+          },
+          "winner_accuracy": {
+            "mean": 0.7548717948717949,
+            "std": 0.005958618296940004
+          },
+          "winner_auc": {
+            "mean": 0.8351584342963655,
+            "std": 0.0023386618077085148
+          },
+          "win_log_loss": {
+            "mean": 0.5030338196342984,
+            "std": 0.004035955264773348
+          }
+        },
+        "vs_best": {
+          "no_history": {
+            "better_share": 0.73425,
+            "ci95": [
+              -0.05124720321769236,
+              0.028457990013537347
+            ],
+            "mean_diff": -0.010938219338526654,
+            "sessions": 12
+          },
+          "first_3_days": null,
+          "established": {
+            "better_share": 1.0,
+            "ci95": [
+              -0.02996281115186374,
+              -0.01118967668423323
+            ],
+            "mean_diff": -0.0206272422078836,
+            "sessions": 91
+          }
+        },
+        "is_best": {
+          "no_history": false,
+          "first_3_days": true,
+          "established": false
+        }
+      },
+      "GATv2 | GNN: player\u2013set graph | 14-class score | + NTRP + weather": {
+        "model": "GATv2",
+        "architecture": "GNN: player\u2013set graph",
+        "details": [
+          "14-class score",
+          "+ NTRP + weather"
+        ],
+        "seeds": 5,
+        "no_history": {
+          "n": 78,
+          "seeds": 5,
+          "mae_score": {
+            "mean": 1.63070151854031,
+            "std": 0.039979022608369226
+          },
+          "mae_team_a_games": {
+            "mean": 1.7587037743891134,
+            "std": 0.04720511417153881
+          },
+          "mae_team_b_games": {
+            "mean": 1.5026992626915063,
+            "std": 0.07031580985830213
+          },
+          "a_games_spearman": {
+            "mean": 0.2110379260639507,
+            "std": 0.06048908946086835
+          },
+          "winner_accuracy": {
+            "mean": 0.6153846153846154,
+            "std": 0.02293403053845939
+          },
+          "winner_auc": {
+            "mean": 0.6678312458800264,
+            "std": 0.02815499187418579
+          },
+          "win_log_loss": {
+            "mean": 0.7020142634126243,
+            "std": 0.01559415612347393
+          }
+        },
+        "first_3_days": {
+          "n": 246,
+          "seeds": 5,
+          "mae_score": {
+            "mean": 1.5295939070526416,
+            "std": 0.0422121741454901
+          },
+          "mae_team_a_games": {
+            "mean": 1.5839067067020753,
+            "std": 0.0358427005748411
+          },
+          "mae_team_b_games": {
+            "mean": 1.4752811074032082,
+            "std": 0.05499439846606382
+          },
+          "a_games_spearman": {
+            "mean": 0.3534661661471427,
+            "std": 0.020207985138740416
+          },
+          "winner_accuracy": {
+            "mean": 0.659349593495935,
+            "std": 0.017322988416798777
+          },
+          "winner_auc": {
+            "mean": 0.7275052882072977,
+            "std": 0.015495970148775361
+          },
+          "win_log_loss": {
+            "mean": 0.6207925715790336,
+            "std": 0.012797539598988987
+          }
+        },
+        "established": {
+          "n": 2145,
+          "seeds": 5,
+          "mae_score": {
+            "mean": 1.3304570349236702,
+            "std": 0.03732123526071337
+          },
+          "mae_team_a_games": {
+            "mean": 1.3520510521346678,
+            "std": 0.0407861961929275
+          },
+          "mae_team_b_games": {
+            "mean": 1.3088630177126723,
+            "std": 0.03394377850109507
+          },
+          "a_games_spearman": {
+            "mean": 0.5027920517730229,
+            "std": 0.02473992110763368
+          },
+          "winner_accuracy": {
+            "mean": 0.7451748251748251,
+            "std": 0.006436943811316823
+          },
+          "winner_auc": {
+            "mean": 0.8171645268531526,
+            "std": 0.010712992828555893
+          },
+          "win_log_loss": {
+            "mean": 0.524431667833461,
+            "std": 0.013591504981343887
+          }
+        },
+        "vs_best": {
+          "no_history": null,
+          "first_3_days": {
+            "better_share": 0.971,
+            "ci95": [
+              -0.1125417924829183,
+              0.001625593317719591
+            ],
+            "mean_diff": -0.0485076450998961,
+            "sessions": 29
+          },
+          "established": {
+            "better_share": 1.0,
+            "ci95": [
+              -0.10429770327928807,
+              -0.05880971199159888
+            ],
+            "mean_diff": -0.07998363264694583,
+            "sessions": 91
+          }
+        },
+        "is_best": {
+          "no_history": true,
+          "first_3_days": false,
+          "established": false
+        }
+      }
+    }
+  }
+}

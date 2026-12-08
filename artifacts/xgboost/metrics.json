@@ -1,10 +1,10 @@
 {
   "model": "xgboost",
-  "run_at": "2026-11-09 00:28",
+  "run_at": "2026-12-04 02:31",
   "seed": 42,
   "audit": {
     "players": 113,
-    "raw_sets": 3518,
+    "raw_sets": 3563,
     "flagged_sets": 41,
     "flag_counts": {
       "weekly_sets_won_mismatch": 30,
@@ -15,7 +15,7 @@
     "excluded_sets": 41,
     "policy": "exclude_all_flagged",
     "time_resolution": "session_date; all sets on a date predicted together",
-    "used_sets": 3477,
+    "used_sets": 3522,
     "seasons": {
       "2023-Jul-Dec": 285,
       "2024-Jan-Jun": 441,
@@ -23,7 +23,7 @@
       "2025-Jan-Jun": 630,
       "2025-Jul-Dec": 609,
       "2026-Jan-Jun": 723,
-      "2026-Jul-Dec": 360
+      "2026-Jul-Dec": 405
     }
   },
   "splits": {
@@ -134,10 +134,10 @@
       }
     },
     "test": {
-      "n": 360,
-      "accuracy": 0.7472222222222222,
-      "roc_auc": 0.8309663046505152,
-      "log_loss": 0.5081199790735695,
+      "n": 405,
+      "accuracy": 0.7555555555555555,
+      "roc_auc": 0.835390243902439,
+      "log_loss": 0.5023175239455573,
       "cold_start": {
         "n": 0,
         "accuracy": null,
@@ -145,10 +145,10 @@
         "log_loss": null
       },
       "established": {
-        "n": 360,
-        "accuracy": 0.7472222222222222,
-        "roc_auc": 0.8309663046505152,
-        "log_loss": 0.5081199790735695
+        "n": 405,
+        "accuracy": 0.7555555555555555,
+        "roc_auc": 0.835390243902439,
+        "log_loss": 0.5023175239455573
       }
     }
   }

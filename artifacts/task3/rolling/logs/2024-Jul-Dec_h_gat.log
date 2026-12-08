@@ -1,0 +1,23 @@
+{
+  "model": "hetero_gat",
+  "device": "cpu",
+  "runtime_seconds": 336.1,
+  "selected_epochs": {
+    "42": 26,
+    "43": 26,
+    "44": 18,
+    "45": 27,
+    "46": 25
+  },
+  "validation": {
+    "accuracy": 0.7682539682539682,
+    "roc_auc": 0.8419298897559766,
+    "log_loss": 0.4929856862131544
+  },
+  "test": {
+    "accuracy": 0.7524475524475525,
+    "roc_auc": 0.8124722765818657,
+    "log_loss": 0.5358638823728313
+  }
+}
+exit=0 secs=344

@@ -1,0 +1,56 @@
+{
+  "output": "artifacts/task3/rolling/2025-Jul-Dec/main_mean_score",
+  "selected_epochs": {
+    "rgcn": {
+      "42": 60,
+      "43": 60,
+      "44": 60,
+      "45": 60,
+      "46": 60
+    },
+    "sage": {
+      "42": 60,
+      "43": 60,
+      "44": 60,
+      "45": 60,
+      "46": 60
+    }
+  },
+  "Player-graph R-GCN (mean decoder)": {
+    "validation": {
+      "mae_games": 1.2566923362111289,
+      "mae_share": 0.15516889722446447,
+      "rmse_games": 1.5042816133633108,
+      "cold_mae_games": 1.8064414037598506,
+      "total_spearman": 0.9822829813472467,
+      "per_set_spearman": 0.8575364823348695
+    },
+    "test": {
+      "mae_games": 1.2608583508600744,
+      "mae_share": 0.15067842036535684,
+      "rmse_games": 1.5337458536489552,
+      "cold_mae_games": 3.139970405896505,
+      "total_spearman": 0.9709687667922766,
+      "per_set_spearman": 0.8844451159628315
+    }
+  },
+  "Player-graph GraphSAGE (mean decoder)": {
+    "validation": {
+      "mae_games": 1.270933861552723,
+      "mae_share": 0.15700538112795057,
+      "rmse_games": 1.5209934476022489,
+      "cold_mae_games": 1.8482379337151844,
+      "total_spearman": 0.9830654971623485,
+      "per_set_spearman": 0.8460925499231952
+    },
+    "test": {
+      "mae_games": 1.2562404110464946,
+      "mae_share": 0.15078905965643713,
+      "rmse_games": 1.51795845687146,
+      "cold_mae_games": 2.990425340334575,
+      "total_spearman": 0.9804989327297493,
+      "per_set_spearman": 0.8932285764649593
+    }
+  }
+}
+exit=0 secs=14

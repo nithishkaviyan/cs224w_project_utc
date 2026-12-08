@@ -1,0 +1,16 @@
+{
+  "model": "Player-graph GraphSAGE, 14-class",
+  "selected_epochs": {
+    "42": 50,
+    "43": 54,
+    "44": 60,
+    "45": 32,
+    "46": 35
+  },
+  "masked_sets": {
+    "train": 1143,
+    "validation": 366
+  },
+  "train_sets": 2394,
+  "validation_sets": 723
+}

@@ -1,0 +1,23 @@
+{
+  "model": "hetero_sage",
+  "device": "cpu",
+  "runtime_seconds": 309.4,
+  "selected_epochs": {
+    "42": 40,
+    "43": 29,
+    "44": 33,
+    "45": 24,
+    "46": 48
+  },
+  "validation": {
+    "accuracy": 0.7658456486042693,
+    "roc_auc": 0.8353144891574065,
+    "log_loss": 0.5073259711608252
+  },
+  "test": {
+    "accuracy": 0.7460580912863071,
+    "roc_auc": 0.8279837154488965,
+    "log_loss": 0.5089273046644912
+  }
+}
+exit=0 secs=313

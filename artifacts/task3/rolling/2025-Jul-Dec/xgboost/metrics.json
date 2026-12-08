@@ -1,0 +1,152 @@
+{
+  "model": "xgboost",
+  "run_at": "2026-12-04 11:18",
+  "seed": 42,
+  "audit": {
+    "players": 113,
+    "raw_sets": 3563,
+    "flagged_sets": 41,
+    "flag_counts": {
+      "weekly_sets_won_mismatch": 30,
+      "incomplete_court_results": 5,
+      "weekly_games_mismatch": 3,
+      "attendance_award_with_scores": 3
+    },
+    "excluded_sets": 41,
+    "policy": "exclude_all_flagged",
+    "time_resolution": "session_date; all sets on a date predicted together",
+    "used_sets": 2394,
+    "seasons": {
+      "2023-Jul-Dec": 285,
+      "2024-Jan-Jun": 441,
+      "2024-Jul-Dec": 429,
+      "2025-Jan-Jun": 630,
+      "2025-Jul-Dec": 609
+    },
+    "through_season": "2025-Jul-Dec"
+  },
+  "splits": {
+    "train": [
+      "2023-Jul-Dec",
+      "2024-Jan-Jun",
+      "2024-Jul-Dec"
+    ],
+    "validation": [
+      "2025-Jan-Jun"
+    ],
+    "test": [
+      "2025-Jul-Dec"
+    ]
+  },
+  "features": [
+    "team_a_sum_log_sets",
+    "team_a_sum_smoothed_win_rate",
+    "team_a_sum_game_share",
+    "team_a_sum_elo_scaled",
+    "team_a_sum_log_games_per_set",
+    "team_a_min_log_sets",
+    "team_a_min_smoothed_win_rate",
+    "team_a_min_game_share",
+    "team_a_min_elo_scaled",
+    "team_a_min_log_games_per_set",
+    "team_a_max_log_sets",
+    "team_a_max_smoothed_win_rate",
+    "team_a_max_game_share",
+    "team_a_max_elo_scaled",
+    "team_a_max_log_games_per_set",
+    "team_b_sum_log_sets",
+    "team_b_sum_smoothed_win_rate",
+    "team_b_sum_game_share",
+    "team_b_sum_elo_scaled",
+    "team_b_sum_log_games_per_set",
+    "team_b_min_log_sets",
+    "team_b_min_smoothed_win_rate",
+    "team_b_min_game_share",
+    "team_b_min_elo_scaled",
+    "team_b_min_log_games_per_set",
+    "team_b_max_log_sets",
+    "team_b_max_smoothed_win_rate",
+    "team_b_max_game_share",
+    "team_b_max_elo_scaled",
+    "team_b_max_log_games_per_set",
+    "diff_sum_log_sets",
+    "diff_sum_smoothed_win_rate",
+    "diff_sum_game_share",
+    "diff_sum_elo_scaled",
+    "diff_sum_log_games_per_set"
+  ],
+  "tuning": {
+    "method": "RandomizedSearchCV",
+    "n_iter": 60,
+    "cv": "GroupKFold(3) by session date",
+    "scoring": "log loss on swap-augmented training rows",
+    "best_cv_log_loss": 0.5386054726293567,
+    "cv_log_loss_std": 0.016730467879519137,
+    "best_params": {
+      "colsample_bytree": 0.8317508845540279,
+      "gamma": 0.010123167692437374,
+      "learning_rate": 0.017279572377986996,
+      "max_depth": 3,
+      "min_child_weight": 6.6841040375937535,
+      "n_estimators": 212,
+      "reg_lambda": 3.1636061718162805,
+      "subsample": 0.689707723784224
+    }
+  },
+  "metrics": {
+    "train": {
+      "n": 1155,
+      "accuracy": 0.7636363636363637,
+      "roc_auc": 0.8472246381592758,
+      "log_loss": 0.49216065479377596,
+      "cold_start": {
+        "n": 141,
+        "accuracy": 0.6808510638297872,
+        "roc_auc": 0.75040338846309,
+        "log_loss": 0.5892699489042447
+      },
+      "established": {
+        "n": 1014,
+        "accuracy": 0.7751479289940828,
+        "roc_auc": 0.8580876199373308,
+        "log_loss": 0.4786572914115509
+      }
+    },
+    "validation": {
+      "n": 630,
+      "accuracy": 0.753968253968254,
+      "roc_auc": 0.8288114411263745,
+      "log_loss": 0.5153549772962656,
+      "cold_start": {
+        "n": 18,
+        "accuracy": 0.7222222222222222,
+        "roc_auc": 0.7708333333333334,
+        "log_loss": 0.5882652301029795
+      },
+      "established": {
+        "n": 612,
+        "accuracy": 0.7549019607843137,
+        "roc_auc": 0.8314514319898303,
+        "log_loss": 0.5132105580960681
+      }
+    },
+    "test": {
+      "n": 609,
+      "accuracy": 0.7274220032840722,
+      "roc_auc": 0.8090840435861474,
+      "log_loss": 0.5353383705893101,
+      "cold_start": {
+        "n": 3,
+        "accuracy": 0.3333333333333333,
+        "roc_auc": 0.0,
+        "log_loss": 1.2945518544309906
+      },
+      "established": {
+        "n": 606,
+        "accuracy": 0.7293729372937293,
+        "roc_auc": 0.8126246281586087,
+        "log_loss": 0.5315798879960345
+      }
+    }
+  }
+}

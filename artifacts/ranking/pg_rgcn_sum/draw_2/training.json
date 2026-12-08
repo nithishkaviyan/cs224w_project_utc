@@ -1,0 +1,16 @@
+{
+  "model": "Player-graph R-GCN, 14-class",
+  "selected_epochs": {
+    "42": 57,
+    "43": 36,
+    "44": 60,
+    "45": 56,
+    "46": 37
+  },
+  "masked_sets": {
+    "train": 1116,
+    "validation": 375
+  },
+  "train_sets": 2394,
+  "validation_sets": 723
+}

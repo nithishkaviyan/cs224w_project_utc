@@ -1,0 +1,23 @@
+{
+  "model": "hetero_rgcn",
+  "device": "cpu",
+  "runtime_seconds": 167.3,
+  "selected_epochs": {
+    "42": 14,
+    "43": 12,
+    "44": 10,
+    "45": 18,
+    "46": 28
+  },
+  "validation": {
+    "accuracy": 0.7790209790209791,
+    "roc_auc": 0.8392694063926941,
+    "log_loss": 0.49887332482894314
+  },
+  "test": {
+    "accuracy": 0.7673015873015873,
+    "roc_auc": 0.8547192630592315,
+    "log_loss": 0.47357680482603115
+  }
+}
+exit=0 secs=172

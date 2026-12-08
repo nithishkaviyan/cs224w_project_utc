@@ -1,0 +1,720 @@
+{
+  "test_season": "2026-Jul-Dec",
+  "players_ranked": 63,
+  "models": {
+    "ps_rgcn_nw": {
+      "label": "Player\u2013set R-GCN + NTRP + weather, 14-class",
+      "held_out": {
+        "per_draw": [
+          {
+            "draw": 0,
+            "chosen": [
+              "P0004",
+              "P0023",
+              "P0041",
+              "P0044",
+              "P0055",
+              "P0061",
+              "P0064",
+              "P0073",
+              "P0092",
+              "P0102"
+            ],
+            "rho_points": 0.9636363636363635,
+            "rho_per_set": 0.9030303030303028,
+            "rho_all_players": 0.9827172392873716,
+            "rank_error": 3.5,
+            "points_error": 9.794823316054602,
+            "career_rank_error": 0.9
+          },
+          {
+            "draw": 1,
+            "chosen": [
+              "P0008",
+              "P0035",
+              "P0042",
+              "P0051",
+              "P0055",
+              "P0058",
+              "P0063",
+              "P0080",
+              "P0089",
+              "P0093"
+            ],
+            "rho_points": 0.8787878787878788,
+            "rho_per_set": 0.7818181818181817,
+            "rho_all_players": 0.9825012047208453,
+            "rank_error": 3.8,
+            "points_error": 11.593113221452203,
+            "career_rank_error": 1.05
+          },
+          {
+            "draw": 2,
+            "chosen": [
+              "P0022",
+              "P0034",
+              "P0043",
+              "P0044",
+              "P0056",
+              "P0057",
+              "P0073",
+              "P0080",
+              "P0090",
+              "P0112"
+            ],
+            "rho_points": 0.9636363636363635,
+            "rho_per_set": 0.8424242424242423,
+            "rho_all_players": 0.9850456118377106,
+            "rank_error": 3.3,
+            "points_error": 10.216830521173,
+            "career_rank_error": 0.65
+          },
+          {
+            "draw": 3,
+            "chosen": [
+              "P0007",
+              "P0031",
+              "P0040",
+              "P0043",
+              "P0050",
+              "P0066",
+              "P0093",
+              "P0097",
+              "P0098",
+              "P0102"
+            ],
+            "rho_points": 0.9757575757575757,
+            "rho_per_set": 0.7575757575757575,
+            "rho_all_players": 0.9846135427046582,
+            "rank_error": 2.2,
+            "points_error": 10.715858573577,
+            "career_rank_error": 0.5
+          },
+          {
+            "draw": 4,
+            "chosen": [
+              "P0007",
+              "P0008",
+              "P0024",
+              "P0027",
+              "P0030",
+              "P0055",
+              "P0056",
+              "P0058",
+              "P0078",
+              "P0090"
+            ],
+            "rho_points": 0.9393939393939393,
+            "rho_per_set": 0.7696969696969697,
+            "rho_all_players": 0.9853336579264123,
+            "rank_error": 2.5,
+            "points_error": 8.379817062245,
+            "career_rank_error": 0.6
+          }
+        ],
+        "summary": {
+          "rho_points": {
+            "mean": 0.9442424242424241,
+            "std": 0.03479442447129045
+          },
+          "rho_per_set": {
+            "mean": 0.8109090909090908,
+            "std": 0.0545319848688581
+          },
+          "rho_all_players": {
+            "mean": 0.9840422512953996,
+            "std": 0.0011942628441968968
+          },
+          "rank_error": {
+            "mean": 3.06,
+            "std": 0.6086049621881174
+          },
+          "points_error": {
+            "mean": 10.140088538900361,
+            "std": 1.0645604668982154
+          },
+          "career_rank_error": {
+            "mean": 0.74,
+            "std": 0.20346989949375807
+          }
+        }
+      },
+      "full_history": {
+        "per_draw": [
+          {
+            "draw": 0,
+            "rho_points": 0.9878787878787878,
+            "rho_per_set": 0.9636363636363635,
+            "rho_all_players": 0.9841574697308804,
+            "rank_error": 2.2,
+            "points_error": 4.9655783903214115,
+            "career_rank_error": 0.6
+          },
+          {
+            "draw": 1,
+            "rho_points": 0.9757575757575757,
+            "rho_per_set": 0.8424242424242423,
+            "rho_all_players": 0.9841574697308804,
+            "rank_error": 2.4,
+            "points_error": 7.447725221599834,
+            "career_rank_error": 0.95
+          },
+          {
+            "draw": 2,
+            "rho_points": 0.9515151515151514,
+            "rho_per_set": 0.8303030303030302,
+            "rho_all_players": 0.9841574697308804,
+            "rank_error": 2.3,
+            "points_error": 7.557531862882399,
+            "career_rank_error": 0.55
+          },
+          {
+            "draw": 3,
+            "rho_points": 0.8909090909090909,
+            "rho_per_set": 0.8545454545454544,
+            "rho_all_players": 0.9841574697308804,
+            "rank_error": 2.9,
+            "points_error": 8.251433912280495,
+            "career_rank_error": 0.5
+          },
+          {
+            "draw": 4,
+            "rho_points": 0.9636363636363635,
+            "rho_per_set": 0.7333333333333332,
+            "rho_all_players": 0.9841574697308804,
+            "rank_error": 2.4,
+            "points_error": 8.295569219964813,
+            "career_rank_error": 0.7
+          }
+        ],
+        "summary": {
+          "rho_points": {
+            "mean": 0.9539393939393939,
+            "std": 0.03376578976287058
+          },
+          "rho_per_set": {
+            "mean": 0.8448484848484847,
+            "std": 0.07329074646221079
+          },
+          "rho_all_players": {
+            "mean": 0.9841574697308804,
+            "std": 0.0
+          },
+          "rank_error": {
+            "mean": 2.44,
+            "std": 0.2416609194718914
+          },
+          "points_error": {
+            "mean": 7.30356772140979,
+            "std": 1.219343312708049
+          },
+          "career_rank_error": {
+            "mean": 0.6599999999999999,
+            "std": 0.15937377450509224
+          }
+        }
+      }
+    },
+    "pg_sage_sum": {
+      "label": "Player-graph GraphSAGE, 14-class",
+      "held_out": {
+        "per_draw": [
+          {
+            "draw": 0,
+            "chosen": [
+              "P0004",
+              "P0023",
+              "P0041",
+              "P0044",
+              "P0055",
+              "P0061",
+              "P0064",
+              "P0073",
+              "P0092",
+              "P0102"
+            ],
+            "rho_points": 0.9878787878787878,
+            "rho_per_set": 0.9515151515151514,
+            "rho_all_players": 0.987277969025149,
+            "rank_error": 3.2,
+            "points_error": 8.1330005560786,
+            "career_rank_error": 0.6
+          },
+          {
+            "draw": 1,
+            "chosen": [
+              "P0008",
+              "P0035",
+              "P0042",
+              "P0051",
+              "P0055",
+              "P0058",
+              "P0063",
+              "P0080",
+              "P0089",
+              "P0093"
+            ],
+            "rho_points": 0.9515151515151514,
+            "rho_per_set": 0.9151515151515152,
+            "rho_all_players": 0.9852856502449621,
+            "rank_error": 3.3,
+            "points_error": 11.116913202975999,
+            "career_rank_error": 0.95
+          },
+          {
+            "draw": 2,
+            "chosen": [
+              "P0022",
+              "P0034",
+              "P0043",
+              "P0044",
+              "P0056",
+              "P0057",
+              "P0073",
+              "P0080",
+              "P0090",
+              "P0112"
+            ],
+            "rho_points": 0.9272727272727272,
+            "rho_per_set": 0.8181818181818182,
+            "rho_all_players": 0.9797167591967287,
+            "rank_error": 4.9,
+            "points_error": 13.180319014421002,
+            "career_rank_error": 0.75
+          },
+          {
+            "draw": 3,
+            "chosen": [
+              "P0007",
+              "P0031",
+              "P0040",
+              "P0043",
+              "P0050",
+              "P0066",
+              "P0093",
+              "P0097",
+              "P0098",
+              "P0102"
+            ],
+            "rho_points": 0.9515151515151514,
+            "rho_per_set": 0.7696969696969697,
+            "rho_all_players": 0.9857177193780147,
+            "rank_error": 2.4,
+            "points_error": 10.604936359027999,
+            "career_rank_error": 0.4
+          },
+          {
+            "draw": 4,
+            "chosen": [
+              "P0007",
+              "P0008",
+              "P0024",
+              "P0027",
+              "P0030",
+              "P0055",
+              "P0056",
+              "P0058",
+              "P0078",
+              "P0090"
+            ],
+            "rho_points": 0.9636363636363635,
+            "rho_per_set": 0.9272727272727272,
+            "rho_all_players": 0.985141627200611,
+            "rank_error": 2.4,
+            "points_error": 9.968277958086,
+            "career_rank_error": 0.6
+          }
+        ],
+        "summary": {
+          "rho_points": {
+            "mean": 0.9563636363636363,
+            "std": 0.01969463855669322
+          },
+          "rho_per_set": {
+            "mean": 0.8763636363636363,
+            "std": 0.07000983795487829
+          },
+          "rho_all_players": {
+            "mean": 0.9846279450090931,
+            "std": 0.002570074983947839
+          },
+          "rank_error": {
+            "mean": 3.2399999999999998,
+            "std": 0.9134549797335391
+          },
+          "points_error": {
+            "mean": 10.60068941811792,
+            "std": 1.637707328022667
+          },
+          "career_rank_error": {
+            "mean": 0.6599999999999999,
+            "std": 0.18275666882497066
+          }
+        }
+      },
+      "full_history": {
+        "per_draw": [
+          {
+            "draw": 0,
+            "rho_points": 0.9999999999999999,
+            "rho_per_set": 0.9636363636363635,
+            "rho_all_players": 0.9862458038739678,
+            "rank_error": 2.2,
+            "points_error": 4.608768199087484,
+            "career_rank_error": 0.4
+          },
+          {
+            "draw": 1,
+            "rho_points": 0.9757575757575757,
+            "rho_per_set": 0.7818181818181817,
+            "rho_all_players": 0.9862458038739678,
+            "rank_error": 2.4,
+            "points_error": 6.350426029498513,
+            "career_rank_error": 0.75
+          },
+          {
+            "draw": 2,
+            "rho_points": 0.9636363636363635,
+            "rho_per_set": 0.8787878787878788,
+            "rho_all_players": 0.9862458038739678,
+            "rank_error": 2.3,
+            "points_error": 6.9822459710827305,
+            "career_rank_error": 0.55
+          },
+          {
+            "draw": 3,
+            "rho_points": 0.9636363636363635,
+            "rho_per_set": 0.8181818181818182,
+            "rho_all_players": 0.9862458038739678,
+            "rank_error": 2.5,
+            "points_error": 6.340010550648329,
+            "career_rank_error": 0.6
+          },
+          {
+            "draw": 4,
+            "rho_points": 0.9636363636363635,
+            "rho_per_set": 0.7454545454545454,
+            "rho_all_players": 0.9862458038739678,
+            "rank_error": 2.0,
+            "points_error": 6.343859659810716,
+            "career_rank_error": 0.5
+          }
+        ],
+        "summary": {
+          "rho_points": {
+            "mean": 0.9733333333333333,
+            "std": 0.014135640957200737
+          },
+          "rho_per_set": {
+            "mean": 0.8375757575757575,
+            "std": 0.07689091649529069
+          },
+          "rho_all_players": {
+            "mean": 0.9862458038739679,
+            "std": 1.1102230246251565e-16
+          },
+          "rank_error": {
+            "mean": 2.28,
+            "std": 0.1720465053408525
+          },
+          "points_error": {
+            "mean": 6.125062082025555,
+            "std": 0.7973425226492215
+          },
+          "career_rank_error": {
+            "mean": 0.5599999999999999,
+            "std": 0.11575836902790224
+          }
+        }
+      }
+    },
+    "ps_rgcn": {
+      "label": "Player\u2013set R-GCN, 14-class",
+      "held_out": {
+        "per_draw": [
+          {
+            "draw": 0,
+            "chosen": [
+              "P0004",
+              "P0023",
+              "P0041",
+              "P0044",
+              "P0055",
+              "P0061",
+              "P0064",
+              "P0073",
+              "P0092",
+              "P0102"
+            ],
+            "rho_points": 0.9757575757575757,
+            "rho_per_set": 0.9030303030303028,
+            "rho_all_players": 0.984085458208705,
+            "rank_error": 3.2,
+            "points_error": 9.086883222225996,
+            "career_rank_error": 0.9
+          },
+          {
+            "draw": 1,
+            "chosen": [
+              "P0008",
+              "P0035",
+              "P0042",
+              "P0051",
+              "P0055",
+              "P0058",
+              "P0063",
+              "P0080",
+              "P0089",
+              "P0093"
+            ],
+            "rho_points": 0.9030303030303028,
+            "rho_per_set": 0.9272727272727272,
+            "rho_all_players": 0.9820211279063427,
+            "rank_error": 3.8,
+            "points_error": 11.532682576055398,
+            "career_rank_error": 0.95
+          },
+          {
+            "draw": 2,
+            "chosen": [
+              "P0022",
+              "P0034",
+              "P0043",
+              "P0044",
+              "P0056",
+              "P0057",
+              "P0073",
+              "P0080",
+              "P0090",
+              "P0112"
+            ],
+            "rho_points": 0.9636363636363635,
+            "rho_per_set": 0.8424242424242423,
+            "rho_all_players": 0.9831493084204244,
+            "rank_error": 3.8,
+            "points_error": 11.481171870550003,
+            "career_rank_error": 0.65
+          },
+          {
+            "draw": 3,
+            "chosen": [
+              "P0007",
+              "P0031",
+              "P0040",
+              "P0043",
+              "P0050",
+              "P0066",
+              "P0093",
+              "P0097",
+              "P0098",
+              "P0102"
+            ],
+            "rho_points": 0.9515151515151514,
+            "rho_per_set": 0.7818181818181817,
+            "rho_all_players": 0.9820931394285181,
+            "rank_error": 2.8,
+            "points_error": 9.697449756304,
+            "career_rank_error": 0.7
+          },
+          {
+            "draw": 4,
+            "chosen": [
+              "P0007",
+              "P0008",
+              "P0024",
+              "P0027",
+              "P0030",
+              "P0055",
+              "P0056",
+              "P0058",
+              "P0078",
+              "P0090"
+            ],
+            "rho_points": 0.9393939393939393,
+            "rho_per_set": 0.6848484848484848,
+            "rho_all_players": 0.9850216079969855,
+            "rank_error": 3.1,
+            "points_error": 9.563519511885001,
+            "career_rank_error": 0.6
+          }
+        ],
+        "summary": {
+          "rho_points": {
+            "mean": 0.9466666666666665,
+            "std": 0.024959103372089734
+          },
+          "rho_per_set": {
+            "mean": 0.8278787878787878,
+            "std": 0.08754167314069228
+          },
+          "rho_all_players": {
+            "mean": 0.9832741283921951,
+            "std": 0.0011569154001518412
+          },
+          "rank_error": {
+            "mean": 3.3400000000000007,
+            "std": 0.39799497484264795
+          },
+          "points_error": {
+            "mean": 10.27234138740408,
+            "std": 1.028393985679079
+          },
+          "career_rank_error": {
+            "mean": 0.76,
+            "std": 0.1392838827718412
+          }
+        }
+      },
+      "full_history": {
+        "per_draw": [
+          {
+            "draw": 0,
+            "rho_points": 0.9878787878787878,
+            "rho_per_set": 0.9636363636363635,
+            "rho_all_players": 0.9847815695897342,
+            "rank_error": 2.2,
+            "points_error": 4.614963777793683,
+            "career_rank_error": 0.5
+          },
+          {
+            "draw": 1,
+            "rho_points": 0.9757575757575757,
+            "rho_per_set": 0.7939393939393938,
+            "rho_all_players": 0.9847815695897342,
+            "rank_error": 2.6,
+            "points_error": 7.769979682270245,
+            "career_rank_error": 0.95
+          },
+          {
+            "draw": 2,
+            "rho_points": 0.9515151515151514,
+            "rho_per_set": 0.8303030303030302,
+            "rho_all_players": 0.9847815695897342,
+            "rank_error": 2.8,
+            "points_error": 7.387794358051193,
+            "career_rank_error": 0.55
+          },
+          {
+            "draw": 3,
+            "rho_points": 0.8909090909090909,
+            "rho_per_set": 0.8545454545454544,
+            "rho_all_players": 0.9847815695897342,
+            "rank_error": 3.2,
+            "points_error": 8.444028930529914,
+            "career_rank_error": 0.5
+          },
+          {
+            "draw": 4,
+            "rho_points": 0.9636363636363635,
+            "rho_per_set": 0.7454545454545454,
+            "rho_all_players": 0.9847815695897342,
+            "rank_error": 2.4,
+            "points_error": 8.384050401661986,
+            "career_rank_error": 0.7
+          }
+        ],
+        "summary": {
+          "rho_points": {
+            "mean": 0.9539393939393939,
+            "std": 0.03376578976287058
+          },
+          "rho_per_set": {
+            "mean": 0.8375757575757575,
+            "std": 0.07296929427050865
+          },
+          "rho_all_players": {
+            "mean": 0.9847815695897342,
+            "std": 0.0
+          },
+          "rank_error": {
+            "mean": 2.64,
+            "std": 0.34409301068170506
+          },
+          "points_error": {
+            "mean": 7.320163430061404,
+            "std": 1.4085412960425518
+          },
+          "career_rank_error": {
+            "mean": 0.64,
+            "std": 0.17146428199482244
+          }
+        }
+      }
+    }
+  },
+  "attendance": {
+    "per_draw": [
+      {
+        "draw": 0,
+        "rho_points": 0.8475767323135548,
+        "rho_per_set": null,
+        "rho_all_players": 0.9500380416208083,
+        "rank_error": 5.8,
+        "points_error": 16.058229066410007,
+        "career_rank_error": 1.4
+      },
+      {
+        "draw": 1,
+        "rho_points": 0.8719674296463189,
+        "rho_per_set": null,
+        "rho_all_players": 0.9500380416208083,
+        "rank_error": 5.4,
+        "points_error": 16.114340712223296,
+        "career_rank_error": 1.15
+      },
+      {
+        "draw": 2,
+        "rho_points": 0.8454034957977584,
+        "rho_per_set": null,
+        "rho_all_players": 0.9500380416208083,
+        "rank_error": 5.05,
+        "points_error": 13.648508180943214,
+        "career_rank_error": 1.15
+      },
+      {
+        "draw": 3,
+        "rho_points": 0.9085534756454652,
+        "rho_per_set": null,
+        "rho_all_players": 0.9500380416208083,
+        "rank_error": 4.5,
+        "points_error": 13.676804619826749,
+        "career_rank_error": 0.9
+      },
+      {
+        "draw": 4,
+        "rho_points": 0.9354953314429287,
+        "rho_per_set": null,
+        "rho_all_players": 0.9500380416208083,
+        "rank_error": 3.7,
+        "points_error": 12.932050048123193,
+        "career_rank_error": 1.0
+      }
+    ],
+    "summary": {
+      "rho_points": {
+        "mean": 0.8817992929692051,
+        "std": 0.035189640760942616
+      },
+      "rho_per_set": {
+        "mean": null,
+        "std": null
+      },
+      "rho_all_players": {
+        "mean": 0.9500380416208083,
+        "std": 0.0
+      },
+      "rank_error": {
+        "mean": 4.89,
+        "std": 0.7323933369440221
+      },
+      "points_error": {
+        "mean": 14.485986525505291,
+        "std": 1.3337426944249218
+      },
+      "career_rank_error": {
+        "mean": 1.1199999999999999,
+        "std": 0.16911534525287758
+      }
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "output": "artifacts/task3/rolling/2025-Jul-Dec/score_baselines",
+  "Constant 0.5": {
+    "train": {
+      "mae_games": 1.6670995670995672,
+      "mae_share": 0.21438291866863293,
+      "rmse_games": 1.8334907449148228,
+      "cold_mae_games": 1.7163120567375887,
+      "total_spearman": 0.9757664207565162,
+      "per_set_spearman": null
+    },
+    "validation": {
+      "mae_games": 1.6896825396825397,
+      "mae_share": 0.2168535961393104,
+      "rmse_games": 1.8470267828344928,
+      "cold_mae_games": 2.111111111111111,
+      "total_spearman": 0.9669111062554933,
+      "per_set_spearman": null
+    },
+    "test": {
+      "mae_games": 1.6773399014778325,
+      "mae_share": 0.21352213741376302,
+      "rmse_games": 1.8269780876290003,
+      "cold_mae_games": 1.5,
+      "total_spearman": 0.9555340136173395,
+      "per_set_spearman": null
+    }
+  },
+  "Logistic regression (binomial)": {
+    "train": {
+      "mae_games": 1.330847061555546,
+      "mae_share": 0.16586240411823788,
+      "rmse_games": 1.5884668645582956,
+      "cold_mae_games": 1.6026378096663798,
+      "total_spearman": 0.9956631826780721,
+      "per_set_spearman": 0.8625644631973746
+    },
+    "validation": {
+      "mae_games": 1.3293143930315527,
+      "mae_share": 0.16458216098660705,
+      "rmse_games": 1.575277012376652,
+      "cold_mae_games": 1.8983397192048075,
+      "total_spearman": 0.9762484882209713,
+      "per_set_spearman": 0.8264688940092166
+    },
+    "test": {
+      "mae_games": 1.3230187183836206,
+      "mae_share": 0.15868361342995427,
+      "rmse_games": 1.593770117861784,
+      "cold_mae_games": 2.618629654073119,
+      "total_spearman": 0.9685811882223178,
+      "per_set_spearman": 0.8431165168341267
+    }
+  }
+}
+exit=0 secs=4

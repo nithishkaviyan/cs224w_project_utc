@@ -1,0 +1,31 @@
+{
+  "output": "artifacts/task3/rolling/2025-Jul-Dec/xgboost_score",
+  "best_params": {
+    "n_estimators": 303,
+    "max_depth": 5,
+    "learning_rate": 0.013313275850595153,
+    "subsample": 0.6405886171464128,
+    "colsample_bytree": 0.8899377729288119,
+    "min_child_weight": 33.62146348225421,
+    "reg_lambda": 0.10499356728091463,
+    "gamma": 1.2840632923085755
+  },
+  "cv_mae_games": 1.3406987167855933,
+  "validation": {
+    "mae_games": 1.313580383999007,
+    "mae_share": 0.16456682484699853,
+    "rmse_games": 1.551165482969485,
+    "cold_mae_games": 1.8827208793825574,
+    "total_spearman": 0.9817453017687718,
+    "per_set_spearman": 0.8214285714285714
+  },
+  "test": {
+    "mae_games": 1.3192976371603842,
+    "mae_share": 0.16149808311635633,
+    "rmse_games": 1.5551423714945973,
+    "cold_mae_games": 2.646648426850637,
+    "total_spearman": 0.978353134268141,
+    "per_set_spearman": 0.8567147641711363
+  }
+}
+exit=0 secs=65

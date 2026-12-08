@@ -1,0 +1,23 @@
+{
+  "model": "hetero_gat_ntrp_weather",
+  "device": "cpu",
+  "runtime_seconds": 5916.7,
+  "selected_epochs": {
+    "42": 41,
+    "43": 45,
+    "44": 41,
+    "45": 56,
+    "46": 50
+  },
+  "validation": {
+    "accuracy": 0.7589490968801315,
+    "roc_auc": 0.8311878304024166,
+    "log_loss": 0.510653552225482
+  },
+  "test": {
+    "accuracy": 0.7405255878284924,
+    "roc_auc": 0.8234916893691266,
+    "log_loss": 0.5141476928149015
+  }
+}
+exit=0 secs=5923

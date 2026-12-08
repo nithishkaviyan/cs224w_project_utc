@@ -1,0 +1,41 @@
+{
+  "model": "hetero_gat_score_class",
+  "device": "cpu",
+  "runtime_seconds": 2038.0,
+  "selected_epochs": {
+    "42": 75,
+    "43": 71,
+    "44": 74,
+    "45": 77,
+    "46": 60
+  },
+  "validation": {
+    "class_log_loss": 2.3135144961804377,
+    "rps": 0.12793117162160977,
+    "class_accuracy": 0.1839080459770115,
+    "within_one": 0.4555008210180624,
+    "win_accuracy": 0.7559934318555008,
+    "win_roc_auc": 0.8326335095479556,
+    "win_log_loss": 0.5135126713451087,
+    "mae_team_a_games": 1.2414082205289314,
+    "cold_class_log_loss": 3.6645019512845947,
+    "points_rho": 0.9773899769521733,
+    "points_rho_top": 0.9535759215592634,
+    "points_rho_min_sets": 0.976277855004801
+  },
+  "test": {
+    "class_log_loss": 2.3345872767380587,
+    "rps": 0.1278124114397947,
+    "class_accuracy": 0.16542185338865836,
+    "within_one": 0.44260027662517293,
+    "win_accuracy": 0.7374827109266944,
+    "win_roc_auc": 0.8259925311457346,
+    "win_log_loss": 0.5090629977666248,
+    "mae_team_a_games": 1.3043225148021809,
+    "cold_class_log_loss": 2.5140994060349824,
+    "points_rho": 0.9822964526577735,
+    "points_rho_top": 0.9721253409897196,
+    "points_rho_min_sets": 0.9782202095156679
+  }
+}
+exit=0 secs=2042

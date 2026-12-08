@@ -1,0 +1,29 @@
+{
+  "model": "hetero_sage_score",
+  "device": "cpu",
+  "runtime_seconds": 56.1,
+  "selected_epochs": {
+    "42": 19,
+    "43": 11,
+    "44": 28,
+    "45": 13,
+    "46": 18
+  },
+  "validation": {
+    "mae_games": 1.2944902595749248,
+    "mae_share": 0.16263322942405037,
+    "rmse_games": 1.5706050980357986,
+    "cold_mae_games": 1.6685929919282594,
+    "total_spearman": 0.9776121688486847,
+    "per_set_spearman": 0.7976154295733491
+  },
+  "test": {
+    "mae_games": 1.297677069346666,
+    "mae_share": 0.15560371602434392,
+    "rmse_games": 1.599872080263959,
+    "cold_mae_games": 1.6689625465508662,
+    "total_spearman": 0.9714419450653832,
+    "per_set_spearman": 0.8006078316773818
+  }
+}
+exit=0 secs=60

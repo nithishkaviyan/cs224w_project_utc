@@ -1,0 +1,148 @@
+{
+  "model": "xgboost",
+  "run_at": "2026-12-04 11:19",
+  "seed": 42,
+  "audit": {
+    "players": 113,
+    "raw_sets": 3563,
+    "flagged_sets": 41,
+    "flag_counts": {
+      "weekly_sets_won_mismatch": 30,
+      "incomplete_court_results": 5,
+      "weekly_games_mismatch": 3,
+      "attendance_award_with_scores": 3
+    },
+    "excluded_sets": 41,
+    "policy": "exclude_all_flagged",
+    "time_resolution": "session_date; all sets on a date predicted together",
+    "used_sets": 1155,
+    "seasons": {
+      "2023-Jul-Dec": 285,
+      "2024-Jan-Jun": 441,
+      "2024-Jul-Dec": 429
+    },
+    "through_season": "2024-Jul-Dec"
+  },
+  "splits": {
+    "train": [
+      "2023-Jul-Dec"
+    ],
+    "validation": [
+      "2024-Jan-Jun"
+    ],
+    "test": [
+      "2024-Jul-Dec"
+    ]
+  },
+  "features": [
+    "team_a_sum_log_sets",
+    "team_a_sum_smoothed_win_rate",
+    "team_a_sum_game_share",
+    "team_a_sum_elo_scaled",
+    "team_a_sum_log_games_per_set",
+    "team_a_min_log_sets",
+    "team_a_min_smoothed_win_rate",
+    "team_a_min_game_share",
+    "team_a_min_elo_scaled",
+    "team_a_min_log_games_per_set",
+    "team_a_max_log_sets",
+    "team_a_max_smoothed_win_rate",
+    "team_a_max_game_share",
+    "team_a_max_elo_scaled",
+    "team_a_max_log_games_per_set",
+    "team_b_sum_log_sets",
+    "team_b_sum_smoothed_win_rate",
+    "team_b_sum_game_share",
+    "team_b_sum_elo_scaled",
+    "team_b_sum_log_games_per_set",
+    "team_b_min_log_sets",
+    "team_b_min_smoothed_win_rate",
+    "team_b_min_game_share",
+    "team_b_min_elo_scaled",
+    "team_b_min_log_games_per_set",
+    "team_b_max_log_sets",
+    "team_b_max_smoothed_win_rate",
+    "team_b_max_game_share",
+    "team_b_max_elo_scaled",
+    "team_b_max_log_games_per_set",
+    "diff_sum_log_sets",
+    "diff_sum_smoothed_win_rate",
+    "diff_sum_game_share",
+    "diff_sum_elo_scaled",
+    "diff_sum_log_games_per_set"
+  ],
+  "tuning": {
+    "method": "RandomizedSearchCV",
+    "n_iter": 60,
+    "cv": "GroupKFold(3) by session date",
+    "scoring": "log loss on swap-augmented training rows",
+    "best_cv_log_loss": 0.601247367312088,
+    "cv_log_loss_std": 0.009835468168445884,
+    "best_params": {
+      "colsample_bytree": 0.7879622876290423,
+      "gamma": 1.4632955105992804,
+      "learning_rate": 0.015438788343739431,
+      "max_depth": 2,
+      "min_child_weight": 20.849821022084296,
+      "n_estimators": 239,
+      "reg_lambda": 1.9627822062045872,
+      "subsample": 0.695438743916136
+    }
+  },
+  "metrics": {
+    "train": {
+      "n": 285,
+      "accuracy": 0.7017543859649122,
+      "roc_auc": 0.7902344134738503,
+      "log_loss": 0.5624492419435808,
+      "cold_start": {
+        "n": 72,
+        "accuracy": 0.6388888888888888,
+        "roc_auc": 0.713671875,
+        "log_loss": 0.6090286291904612
+      },
+      "established": {
+        "n": 213,
+        "accuracy": 0.7230046948356808,
+        "roc_auc": 0.8104148278905562,
+        "log_loss": 0.5467040969587199
+      }
+    },
+    "validation": {
+      "n": 441,
+      "accuracy": 0.7596371882086168,
+      "roc_auc": 0.7896073330855938,
+      "log_loss": 0.5563424036214348,
+      "cold_start": {
+        "n": 36,
+        "accuracy": 0.6944444444444444,
+        "roc_auc": 0.6435185185185186,
+        "log_loss": 0.671909991313501
+      },
+      "established": {
+        "n": 405,
+        "accuracy": 0.7654320987654321,
+        "roc_auc": 0.8025793650793651,
+        "log_loss": 0.5460697291599178
+      }
+    },
+    "test": {
+      "n": 429,
+      "accuracy": 0.7272727272727273,
+      "roc_auc": 0.7455316373124592,
+      "log_loss": 0.597531909511924,
+      "cold_start": {
+        "n": 33,
+        "accuracy": 0.6363636363636364,
+        "roc_auc": 0.6691176470588236,
+        "log_loss": 0.6589094213463003
+      },
+      "established": {
+        "n": 396,
+        "accuracy": 0.7348484848484849,
+        "roc_auc": 0.7528012455652263,
+        "log_loss": 0.5924171168590592
+      }
+    }
+  }
+}

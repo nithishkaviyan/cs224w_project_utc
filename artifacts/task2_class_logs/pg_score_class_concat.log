@@ -1,0 +1,40 @@
+{
+  "output": "artifacts/main_concat_score_class",
+  "selected_epochs": {
+    "rgcn": {
+      "42": 59,
+      "43": 53,
+      "44": 60,
+      "45": 48,
+      "46": 40
+    },
+    "sage": {
+      "42": 60,
+      "43": 52,
+      "44": 57,
+      "45": 59,
+      "46": 54
+    }
+  },
+  "rgcn": {
+    "validation": {
+      "class_log_loss": 2.3310982816920713,
+      "mae_team_a_games": 1.3032762915146225
+    },
+    "test": {
+      "class_log_loss": 2.2868038216911417,
+      "mae_team_a_games": 1.1727464217542054
+    }
+  },
+  "sage": {
+    "validation": {
+      "class_log_loss": 2.3221853941151034,
+      "mae_team_a_games": 1.3150795719058581
+    },
+    "test": {
+      "class_log_loss": 2.2691060052322825,
+      "mae_team_a_games": 1.1815686359228232
+    }
+  }
+}
+exit=0

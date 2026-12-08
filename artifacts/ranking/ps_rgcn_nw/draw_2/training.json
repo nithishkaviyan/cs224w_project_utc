@@ -1,0 +1,16 @@
+{
+  "model": "Player\u2013set R-GCN + NTRP + weather, 14-class",
+  "selected_epochs": {
+    "42": 34,
+    "43": 32,
+    "44": 30,
+    "45": 24,
+    "46": 39
+  },
+  "masked_sets": {
+    "train": 1116,
+    "validation": 375
+  },
+  "train_sets": 2394,
+  "validation_sets": 723
+}
